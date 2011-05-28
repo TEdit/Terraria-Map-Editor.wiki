@@ -1,6 +1,6 @@
 #TODO List
 
-This is a list of requested and planned features. See [[http://github.com/BinaryConstruct/Terraria-Map-Editor/issues]] for latest issues.
+This is a list of requested and planned features. See [[http://github.com/BinaryConstruct/Terraria-Map-Editor/issues]]
 
 ## Planned Features
 * Fill patterns
