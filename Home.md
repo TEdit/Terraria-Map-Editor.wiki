@@ -1,1 +1,3 @@
-Welcome to the Terraria-Map-Editor wiki!
+Welcome to the Terraria-Map-Editor wiki! 
+
+If anyone wants to offer to write this, let me know.
