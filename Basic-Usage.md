@@ -9,7 +9,7 @@
 ### Brush
 ### Selection
 ### Fill
-Only fills selection rectangle
+Fills the selection rectangle with the selected tile.
 
 ## World Settings Editor
 
