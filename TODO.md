@@ -10,6 +10,6 @@ This is a list of requested and planned features. See [[http://github.com/Binary
 * NPC Editor
 
 ## Accepted Requested Features (from the issues list)
-Mouse Ctrl+Wheel Zoom
-Copy/Paste
-Import/Export
+* Mouse Ctrl+Wheel Zoom
+* Copy/Paste
+* Import/Export
