@@ -12,7 +12,5 @@ This is a list of requested and planned features. See [[http://github.com/Binary
 ## Accepted Requested Features (from the issues list)
 * Copy/Paste
 * Import/Export
-* Error Logging
 * Spawn Point Tool
-* <del>Right</del> Middle click drag pan tool (Completed)
 * Chest Click Edit
