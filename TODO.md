@@ -14,4 +14,5 @@ This is a list of requested and planned features. See [[http://github.com/Binary
 * Import/Export
 * Error Logging
 * Spawn Point Tool
-* Right click pan tool
+* Right click pan tool (Completed)
+* Chest Click Edit
