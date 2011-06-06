@@ -10,10 +10,11 @@
 
 
 ## Masks and Block Chooser
-This works much like a color picker in a paint program. Use the drop-downs to select the tile and wall type you wish to paint. The check boxes enable the wall and tile painting, and unchecked will clear the area. For example, if you check tile and select dirt, but uncheck wall and paint over existing tiles, walls will be removed and dirt will be placed.
-<br>
+<p>This works much like a color picker in a paint program. Use the drop-downs to select the tile and wall type you wish to paint. The check boxes enable the wall and tile painting, and unchecked will clear the area. For example, if you check tile and select dirt, but uncheck wall and paint over existing tiles, walls will be removed and dirt will be placed.
+</p>
+<p>
 If the mask is enabled, you can only paint over the selected mask tile. For example, if you select Iron as the mask you will only be able to paint over iron. This is useful using the brush and fill tools.
-
+</p>
 ## Tools
 
 
