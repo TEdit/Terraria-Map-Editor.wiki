@@ -10,6 +10,8 @@
 ### Selection
 ### Fill
 Fills the selection rectangle with the selected tile.
+### Copy/Paste
+### Import/Export
 
 ## World Settings Editor
 
