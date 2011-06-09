@@ -14,3 +14,4 @@ This is a list of requested and planned features. See [[http://github.com/Binary
 * Import/Export
 * Spawn Point Tool
 * Chest Click Edit
+* World file analysis
