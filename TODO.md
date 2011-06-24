@@ -4,7 +4,8 @@ This is a list of requested and planned features. See [[http://github.com/Binary
 
 ## Planned Features
 * Fill patterns
-* Improving the Mouse Hover Status Bar with tile types, wall types etc.
+* Point Placer and Icons (Spawn, Dungeon, npc homes, etc.)
+* Done - Improving the Mouse Hover Status Bar with tile types, wall types etc.
 * Improved chest editor with the ability to pick items (vs typing them in).
 * Sign Editor
 * NPC Editor
@@ -12,6 +13,5 @@ This is a list of requested and planned features. See [[http://github.com/Binary
 ## Accepted Requested Features (from the issues list)
 * Copy/Paste
 * Import/Export
-* Spawn Point Tool
 * Chest Click Edit
 * World file analysis
