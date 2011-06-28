@@ -1,11 +1,11 @@
 # TEdit Wiki Contents
 
-[[Getting-Started]]
+[Getting Started](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Getting-Started)
 
-[[Painting]]
+[Painting](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Painting)
 
-[[Masks]]
+[Masks](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Masks)
 
-[[Tools]]
+[Tools](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools)
 
-[[World-Settings]]
+[World Settings](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/World-Settings)
