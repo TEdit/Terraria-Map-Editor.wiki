@@ -27,7 +27,9 @@ This simply places the spawn point (where people first load up) to wherever you 
 This tool is useful if your town is not near the spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
 
 ## Dungeon Point tool
-This places the position that the 'Old Man' will patrol around. You may need to wait a day or night for the Old Man to appear there ingame.
+This places the position that the 'Old Man' will patrol around. You may need to wait a day or night for the Old Man to appear there ingame. Note that the Old Man will not spawn there if Skeletron has already been defeated.
+
+This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose!
 
 ## Fill
 ## Fill Pattern
