@@ -29,7 +29,7 @@ This tool is useful if your town is not near the spawn point, or you are doing a
 ## Dungeon Point tool
 This places the position that the 'Old Man' will patrol around. You may need to wait a day or night for the Old Man to appear there ingame. Note that the Old Man will not spawn there if Skeletron has already been defeated.
 
-This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose!
+This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
 
 ## Fill
 ## Fill Pattern
