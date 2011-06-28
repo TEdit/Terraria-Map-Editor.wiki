@@ -1,19 +1,25 @@
 # Tools
 Tools are used to change the map. To use the tools you must click on their individual icons. The tools will not do anything if there is none of the 'Enable Painting' checkboxes are checked.
 
+## Eraser
+This tool is located at the top middle and looks like a white and pink eraser. It removes tiles and walls, but only if the 'Enable Painting' checkboxes are checked (just like when you normally paint). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
+
 ## Arrow
-With the arrow tool selected it is impossible to make any accidental changes to the map. The arrow cursor which is displayed when using this tool is easier to point at tiles with. This tool should also display no painting template. These properties make the arrow tool useful for getting information on individual tiles, which is displayed in the bottom left corner. 
-
-## Pencil
-The pencil tool paints only one tile at a time. This makes it exceptionally useful for painting fine details or irregular shapes.
-
-## Brush
-The brush tool can paint a wide area of blocks. Change the width and height to suit the size you wish to paint. The width and height can be changed individually if the square-locking button to the right is clicked. The shape list currently allows you to choose round or square styles of painting. 
-
-This tool also allows you to paint shapes that have a border, useful for painting rooms and liquid containers. To do this click the black rectangle with a yellow border located underneath the square-locking button on the row called 'Wall
-
+With the arrow tool selected it is impossible to make any accidental changes to the map. The arrow cursor which is displayed when using this tool can be easier to point at tiles with. This tool should also display no painting template. These properties make the arrow tool useful for getting information on individual tiles, which are displayed in the bottom left corner.
 
 ## Selection
+The selection tool looks like a blue square. When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking. While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle with the right-click.
+
+## Pencil
+The pencil tool paints only one tile at a time. This makes it exceptionally useful for painting fine details or irregular shapes. If you holding down left-click you have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal like, perfect for bridges and tunnels. If you hold down left **and** right-click at the same time you can draw vertical straight lines, useful for making vertical tunnels.
+
+## Brush
+The brush tool can paint a wide area of blocks. You can change the width and height to suit the size you wish to paint (located top left). The width and height can be changed individually if the square-locking button to the right is not highlighted (click on this to change it). The shape list currently allows you to choose round or square styles of painting. 
+
+This tool also allows you to paint shapes that have a border, useful for painting rooms and liquid containers. To do this click the black rectangle with a yellow border. It is located underneath the square-locking button, on the 'Wall' row. Once this is enabled a border will be created on the inner edge of your template, while the center tiles will be erased. The thickness of the border can be changed via the text box or slider, both located on the 'Wall' row. Note that this wall is **not** the same as a background wall and the labels may change in the future to show this.
+
+Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
+
 ## Fill
 ## Fill Pattern
 ## Copy/Paste
