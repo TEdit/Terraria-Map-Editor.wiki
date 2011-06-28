@@ -3,9 +3,13 @@ Welcome to the Terraria-Map-Editor (TEdit 2) wiki!
 # TEdit Wiki Contents
 
 *[[Getting Started]]
+
 *[[Painting]]
+
 *[[Masks]]
+
 *[[Tools]]
+
 *[[World Settings]]
 
 Current [[TODO]] List.
