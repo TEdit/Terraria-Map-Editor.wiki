@@ -1,6 +1,5 @@
 [Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/TEdit-Wiki-Contents)
 
-# Tools
 Tools are used to change the map. To use the tools you must click on their individual icons. The tools will not do anything if there is none of the 'Enable Painting' checkboxes are checked.
 
 ## Eraser
