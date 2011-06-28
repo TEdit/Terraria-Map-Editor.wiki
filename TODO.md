@@ -15,4 +15,4 @@ This is a list of requested and planned features. See [[http://github.com/Binary
 * Import/Export
 * Chest Click Edit
 * World file analysis
-* Shapes and lines
+* Shapes and lines - horizontal and vertical painting implemented
