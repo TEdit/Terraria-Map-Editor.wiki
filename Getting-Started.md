@@ -11,7 +11,7 @@ Once you have downloaded the file, open it up and extract the contents to somewh
 To load up the editor, navigate to where you extracted it and double-click on the TEdit application (it may appear as TEdit.exe if you have file extensions shown).
 
 ## Open and Save Worlds
-To start using the editor you must first select a world to edit. This can be done by clicking the Load World button in the top left corner. The editor is currently able to open .wld files.
+To start using the editor you must first select a world to edit. This can be done by clicking the Load World button in the top left corner. The location terraria saves the worlds to might be different for different operating systems, but for Windows 7 it should be C:\Users\YOURNAME\Documents\My Games\Terraria\Worlds. The editor is currently able to open .wld files.
 
 To save the world you have edited click the Save World button, located next to the Load World button.
 
