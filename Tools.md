@@ -12,22 +12,22 @@ With the arrow tool selected it is impossible to make any accidental changes to 
 The selection tool looks like a blue square. When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking. While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle with the right-click.
 
 ## Pencil
-The pencil tool paints only one tile at a time. This makes it exceptionally useful for painting fine details or irregular shapes. If you holding down left-click you have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal like, perfect for bridges and tunnels. If you hold down left **and** right-click at the same time you can draw vertical straight lines, useful for making vertical tunnels.
+The pencil tool paints only one tile at a time. This makes it exceptionally useful for painting fine details or irregular shapes. If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges and tunnels. If you hold down left **and** right-click at the same time you can draw vertical straight lines, useful for making vertical tunnels.
 
 ## Brush
 The brush tool can paint a wide area of blocks. You can change the width and height to suit the size you wish to paint (located top left). The width and height can be changed individually if the square-locking button to the right is not highlighted (click on this to change it). The shape list currently allows you to choose round or square styles of painting. 
 
-This tool also allows you to paint shapes that have a border, useful for painting rooms and liquid containers. To do this click the black rectangle with a yellow border. It is located underneath the square-locking button, on the 'Wall' row. Once this is enabled a border will be created on the inner edge of your template, while the center tiles will be erased. The thickness of the border can be changed via the text box or slider, both located on the 'Wall' row. Note that this wall is **not** the same as a background wall and the labels may change in the future to show this.
+This tool also allows you to paint shapes that have a border, useful for painting rooms and liquid containers. To do this click the black rectangle with a yellow border. It is located underneath the square-locking button, on the 'Wall' row. Once this is enabled a border will be created on the inner edge of your template, while the center tiles will be erased. The thickness of the border can be changed via the text box or slider, both located on the 'Wall' row. Note that this 'wall' is **not** the same as a background wall and the labels may change in the future to show this.
 
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
 
 ## Spawn Point tool
 This simply places the spawn point (where people first load up) to wherever you place it via left-click. Note that if you set your individual spawn point to a bed ingame that is where you will appear instead, as you would normally expect.
 
-This tool is useful if your town is not near the spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
+This tool is useful if your town is not near the default spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
 
 ## Dungeon Point tool
-This places the position that the 'Old Man' will patrol around. You may need to wait a day or night for the Old Man to appear there ingame. Note that the Old Man will not spawn there if Skeletron has already been defeated.
+This places the position that the 'Old Man' will patrol around. You may need to wait a day or night ingame for the Old Man to appear there. Note that the Old Man will not spawn there (or anywhere) if Skeletron has already been defeated.
 
 This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
 
