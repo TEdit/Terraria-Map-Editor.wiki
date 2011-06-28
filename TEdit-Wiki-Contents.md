@@ -1,4 +1,4 @@
-# TEdit Wiki Content List
+# TEdit Wiki Contents
 
 [[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Getting-Started]]
 
