@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/TEdit-Wiki-Contents)
+[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
 Masks allow you to paint only over whatever the mask type chosen is. An example would be a stone tile mask; you could paint dirt, or mud, or copper, or gold, or whatever, **only** where there is stone tiles.
 
