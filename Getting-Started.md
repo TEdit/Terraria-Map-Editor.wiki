@@ -20,5 +20,3 @@ To make choosing the right world easier, you can rename any .wld file to the nam
 ## Navigating the Editor
 * Roll the middle mouse to zoom in/out. The zoom will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display.
 * Use scrollbars or click and drag the middle mouse to pan the view, or use the navigator in the bottom right corner.
-
-[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/TEdit-Wiki-Contents)
