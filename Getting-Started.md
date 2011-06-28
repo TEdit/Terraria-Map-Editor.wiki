@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/TEdit-Wiki-Contents)
+[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
 ## Downloading TEdit
 You can download the editor from [[https://github.com/BinaryConstruct/Terraria-Map-Editor]] and selecting Downloads (near the top, on the right), or from [[https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads]]. Please choose the latest package available, which should be located at the top of the list.
