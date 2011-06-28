@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/TEdit-Wiki-Contents)
+[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
 *Nothing to see here... move along now...*
 
