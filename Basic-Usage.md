@@ -37,7 +37,7 @@ Once you have enabled wall painting you can then choose the type of background w
 To paint the walls you must choose a tool. Tool use will be explained in the tool section.
 
 
-## Tools
+# Tools
 ### Arrow
 With the arrow tool selected it is impossible to make any accidental changes to the map. The arrow cursor which is displayed when using this tool is easier to point at tiles with. This tool also displays no painting template. These properties make the arrow tool useful for getting the information of individual tiles, displayed in the bottom left corner. 
 
