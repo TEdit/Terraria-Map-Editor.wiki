@@ -2,11 +2,11 @@ Welcome to the Terraria-Map-Editor (TEdit 2) wiki!
 
 # TEdit Wiki Contents
 
-####[[Getting Started]]
-####[[Painting]]
-####[[Masks]]
-####[[Tools]]
-####[[World Settings]]
+1. [[Getting Started]]
+1. [[Painting]]
+1. [[Masks]]
+1. [[Tools]]
+1. [[World Settings]]
 
 Current [[TODO]] List.
 
