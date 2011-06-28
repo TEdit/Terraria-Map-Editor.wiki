@@ -3,7 +3,7 @@
 Tools are used to change the map. To use the tools you must click on their individual icons. The tools will not do anything if there is none of the 'Enable Painting' checkboxes are checked.
 
 ## Eraser
-This tool is located at the top middle and looks like a white and pink eraser. It removes tiles and walls, but only if the 'Enable Painting' checkboxes are checked (just like when you normally paint). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
+This tool is located at the top middle and looks like a white and pink eraser. It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (just like when you normally paint). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
 
 ## Arrow
 With the arrow tool selected it is impossible to make any accidental changes to the map. The arrow cursor which is displayed when using this tool can be easier to point at tiles with. This tool should also display no painting template. These properties make the arrow tool useful for getting information on individual tiles, which are displayed in the bottom left corner.
