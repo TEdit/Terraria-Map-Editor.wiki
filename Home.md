@@ -1,6 +1,6 @@
 Welcome to the Terraria-Map-Editor (TEdit 2) wiki! 
 
-For usage instructions see [[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/TEdit-Wiki-Content-List]].
+For usage instructions see [TEdit Wiki Contents[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/TEdit-Wiki-Contents]].
 
 Current [[TODO]] List.
 
