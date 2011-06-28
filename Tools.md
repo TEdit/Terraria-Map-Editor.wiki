@@ -21,6 +21,14 @@ This tool also allows you to paint shapes that have a border, useful for paintin
 
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
 
+## Spawn Point tool
+This simply places the spawn point (where people first load up) to wherever you place it via left-click. Note that if you set your individual spawn point to a bed ingame that is where you will appear instead, as you would normally expect.
+
+This tool is useful if your town is not near the spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
+
+## Dungeon Point tool
+This places the position that the 'Old Man' will patrol around. You may need to wait a day or night for the Old Man to appear there ingame.
+
 ## Fill
 ## Fill Pattern
 ## Copy/Paste
