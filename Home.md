@@ -7,12 +7,13 @@ Welcome to the Terraria-Map-Editor (TEdit 2) wiki!
 1. [[Masks]]
 1. [[Tools]]
 1. [[World Settings]]
+1. Current [[TODO]] List
 
-Current [[TODO]] List.
 
+## Want to help on development?
+Fork the master branch and create a pull request. Be sure to request merging into the "Master" branch. Read this for more info: http://help.github.com/pull-requests/.
 
-Want to help on development? Fork the master branch and create a pull request. Be sure to request merging into the "Master" branch. Read this for more info: http://help.github.com/pull-requests/.
-
+## Issues? Crashes?
 If you have an issue or crash log, create a gist http://gist.github.com/ and link it in the http://github.com/BinaryConstruct/Terraria-Map-Editor/issues ticket.
 
 
