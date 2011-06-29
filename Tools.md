@@ -9,7 +9,7 @@ This tool is located at the top middle and looks like a white and pink eraser.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Eraser.png]]
 
-It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (just like when you normally paint). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
+It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (like any tool). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
 
 ## Arrow
 The Arrow tool looks like an arrow cursor, the same as the one your used to using when using your computer.
