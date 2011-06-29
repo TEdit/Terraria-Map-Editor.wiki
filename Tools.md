@@ -28,11 +28,11 @@ The selection tool looks like a blue square.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Selection%20Tool.png]]
 
-When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking. Here is a selection rectangle drawn in some empty space/air:
+When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected. Here is a selection rectangle drawn in some empty space/air:
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Selection%20Area.png]]
 
-While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle with the right-click.
+While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle with the right-click. Note that right-clicking when you have another tool selected, like the pencil or brush, will not remove the rectangle.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Selection%20Drawing.png]]
 
