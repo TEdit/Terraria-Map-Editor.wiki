@@ -20,7 +20,7 @@ With the arrow tool selected it is impossible to make any accidental changes to 
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Info%20Bar.png]]
 
-With the arrow tool selected you can also left-click on chests to find out what is inside them.
+With the arrow tool selected you can also click on chests to find out what is inside them. Works for signs too. 
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Chest%20Contents.png]]
 
