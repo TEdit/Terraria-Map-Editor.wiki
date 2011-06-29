@@ -25,7 +25,7 @@ Like before, liquids must be enabled to be painted. You can choose water or lava
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Enable%20Painting%20Liquids.png]]
 
-Liquids can only be painted where there are no tiles. Note how in this picture the tiles have not been changed when the liquids have been drawn over and around them.
+Liquids can only be painted where there are no tiles. Liquids will draw over other liquids. Note how in this picture the tiles have not been changed when the liquids have been drawn over and around them but the liquids have:
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Liquid%20Painting.png]]
 
