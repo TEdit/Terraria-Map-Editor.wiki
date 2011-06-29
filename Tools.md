@@ -60,7 +60,7 @@ You can change the width and height to suit the size you wish to paint (located 
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Size.png]]
 
-The shape list currently allows you to choose round or square styles of painting. 
+The shape list currently allows you to choose round or square styles of painting. An anchor list allows you to set where the template draws in relation to where the cursor is - for most people this should be fine to just leave at 'Center'.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Shape.png]]
 
