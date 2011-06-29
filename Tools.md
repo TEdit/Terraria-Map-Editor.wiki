@@ -1,12 +1,27 @@
 [Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20top%20section%20and%20tools.png]]
+
 Tools are used to change the map. To use the tools you must click on their individual icons. The tools will not do anything if there is none of the 'Enable Painting' checkboxes are checked.
 
 ## Eraser
-This tool is located at the top middle and looks like a white and pink eraser. It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (just like when you normally paint). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
+This tool is located at the top middle and looks like a white and pink eraser. 
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Eraser.png]]
+
+It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (just like when you normally paint). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
 
 ## Arrow
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Arrow%20Tool.png]]
+
 With the arrow tool selected it is impossible to make any accidental changes to the map. The arrow cursor which is displayed when using this tool can be easier to point at tiles with. This tool should also display no painting template. These properties make the arrow tool useful for getting information on individual tiles, which is displayed in the bottom left corner.
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Info%20Bar.png]]
+
+With the arrow tool selected you can also left-click on chests to find out what is inside them.
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Chest%20Contents.png]]
 
 ## Selection
 The selection tool looks like a blue square. When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking. While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle with the right-click.
