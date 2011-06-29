@@ -21,9 +21,15 @@ As with walls, you must enable painting in order to paint tiles and this is done
 Note: For the moment, some sprites may exist in this list and not all tiles are currently implemented.
 
 ## Liquids
-Like before, liquids must be enabled to be painted. You can choose water or lava by clicking on the name of the liquid you want to paint or the radio button next to it. Liquids can only be painted where there are no tiles. If tile painting is enabled it will override the liquid painting, i.e. you will paint the tile and not the liquid. To paint the liquid you must uncheck the 'Enable Tile Painting' checkbox. 
+Like before, liquids must be enabled to be painted. You can choose water or lava by clicking on the name of the liquid you want to paint or the radio button next to it. 
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Enable%20Painting%20Liquids.png]]
+
+Liquids can only be painted where there are no tiles. Note how in this picture the tiles have not been changed when the liquids have been drawn over and around it.
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Liquid%20Drawing.png]]
+
+If tile painting is enabled it will override the liquid painting, i.e. you will paint the tile and not the liquid. To paint the liquid you **must** uncheck the 'Enable Tile Painting' checkbox. 
 
 ## Sprites
 A sprite is an object in the game that you can usually walk through, like tables and chairs. They can also share space with a liquid, commonly seen with underwater chests. Currently sprite painting has not been implemented. Check the TODO list for information on when this will occur. Some sprites may currently be in the tile list instead, but you will not be able to paint liquids with them as you would normally with a sprite.
