@@ -21,7 +21,7 @@ To start using the editor you must first select a world to edit. This can be don
 
 The location terraria saves the worlds to might be different for different operating systems, but for Windows 7 it should be C:\Users\YOURNAME\Documents\My Games\Terraria\Worlds. The editor is currently able to open .wld files.
 
-To save the world you have edited click the Save World button, located next to the Load World button.
+Once you have edited your world click the Save World button to save the changes, located next to the Load World button.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Save.png]]
 
