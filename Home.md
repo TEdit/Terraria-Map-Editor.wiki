@@ -1,4 +1,4 @@
-[[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
+[[https://http://www.binaryconstruct.com/teditwiki/tedit23.png]]
 
 Welcome to the Terraria-Map-Editor (TEdit 2) wiki! 
 
