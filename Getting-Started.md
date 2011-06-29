@@ -10,17 +10,26 @@ Once you have downloaded the file, open it up and extract the contents to somewh
 ## Loading up the Editor
 To load up the editor, navigate to where you extracted it and double-click on the TEdit application (it may appear as TEdit.exe if you have file extensions shown).
 
+The editor currently looks like this:
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit.png]]
+
 ## Open and Save Worlds
 To start using the editor you must first select a world to edit. This can be done by clicking the Load World button in the top left corner. 
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit%20top%20section.png]]
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Load.png]]
 
 The location terraria saves the worlds to might be different for different operating systems, but for Windows 7 it should be C:\Users\YOURNAME\Documents\My Games\Terraria\Worlds. The editor is currently able to open .wld files.
 
 To save the world you have edited click the Save World button, located next to the Load World button.
 
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Save.png]]
+
 To make choosing the right world easier, you can rename any .wld file to the name of your world (or to anything else you so choose as long as it uses standard lettering and numbers).
 
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Worlds.png]]
+
 ## Navigating the Editor
-* Roll the middle mouse to zoom in/out. The zoom will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display.
-* Use scrollbars or click and drag the middle mouse to pan the view, or use the navigator in the bottom right corner.
+To pan (move around) the view of your world use the scrollbars located at the bottom and side or hold down the middle-mouse button and move your mouse around. Alternatively, you can click on the minimap/navigator in the bottom right corner.
+
+To zoom in or out of the map roll you mouse wheel. The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display.
