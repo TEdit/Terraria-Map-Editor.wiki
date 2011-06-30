@@ -11,6 +11,8 @@ This tool is located at the top middle and looks like a white and pink eraser.
 
 It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (like any other tool). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
 
+Because this tool is used in conjunction with pencil and brush the mouse buttons will work the same; left-click free form erasing, right-click horizontal erasing, left+right vertical.
+
 ## Arrow
 The Arrow tool looks like an arrow cursor, the same as the one your used to using when using your computer.
 
