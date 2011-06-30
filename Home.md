@@ -8,7 +8,7 @@ Welcome to the Terraria-Map-Editor (TEdit 2) wiki!
 1. [[Painting]]
 1. [[Masks]]
 1. [[Tools]]
-1. [[World Settings]]
+1. [[World Properties]]
 1. [Current ToDo List](https://github.com/BinaryConstruct/Terraria-Map-Editor/issues?sort=created&direction=asc&state=open&page=1)
 
 
