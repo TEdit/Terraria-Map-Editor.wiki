@@ -22,9 +22,13 @@ With the arrow tool selected it is impossible to make any accidental changes to 
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Info%20Bar.png]]
 
-With the arrow tool selected you can also click on chests to find out what is inside them. Works for signs too. 
+With the arrow tool selected you can also click on chests to find out what is inside them.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Chest%20Contents.png]]
+
+You can also click on signs to not only show them, but to edit them too!
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Sign%20Editor.png]]
 
 ## Selection
 The selection tool looks like a blue square. 
@@ -38,6 +42,17 @@ When using this tool you can select a section of the map (as a rectangle) by hol
 While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle with the right-click. Note that right-clicking when you have another tool selected, like the pencil or brush, will not remove the rectangle.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Selection%20Drawing.png]]
+
+This tool is also used to copy part of the map! To do this press ctrl+c to copy anything within the selection area.
+
+## Paste
+If you have copied something with selection tool you can paste it using the paste tool. To do this first select the paste tool. Then, when you move your cursor over the map you will see a slightly faded template of the exact thing you copied. To place the template simply left click.
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Pasting.png]]
+
+Note that you copy **everything** inside the selection area, including empty space. Also, if your pasting template goes over tiles that already exist those tiles will become ghostly to show they will be replaced. You can see this in the picture.
+
+Also, you wont be able to select the paste tool if you haven't copied anything!
 
 ## Pencil
 The pencil tool looks like a pencil.
@@ -101,5 +116,4 @@ This tool is useful if you want him to spawn near an arena you have built especi
 
 ## Fill
 ## Fill Pattern
-## Copy/Paste
 ## Import/Export
