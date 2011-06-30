@@ -5,6 +5,8 @@
 The terraria world is made up of background walls, tiles, liquids and sprites. Tiles and liquids can **not** share the same space. Tiles and sprites can **not** share the same space. Liquids and sprites **can** share the same space in the game, but not currently in the editor. Background walls can share space with everything.
 
 ## Background Walls
+Background walls are the walls that are present in the background of a house, dungeon, or in the dirt layer. For a house to be considered a house (for npcs to move in, to stop mob spawns, and to set a bed) (certain background walls)[http://wiki.terrariaonline.com/Wall] must be present. Background walls share space with everything.
+
 In order to begin painting background walls the 'Enable Painting Walls' checkbox must be checked (enabled). This means it must have a tick in it. You can do this by clicking on the checkbox or the label itself to the right of the checkbox.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Enable%20Painting%20Walls.png]]
@@ -14,6 +16,8 @@ Once you have enabled wall painting you can then choose the type of background w
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Wall%20Choice.png]]
 
 ## Tiles
+Tiles are the solid blocks that make up the world. They can not share space with anything other than a background wall.
+
 As with walls, you must enable painting in order to paint tiles and this is done in the exact same way i.e. by checking the checkbox. You can also choose the tile type, again the same as wall choosing. Tile painting overrides liquid painting.
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Enable%20Painting%20Tiles.png]]
@@ -21,11 +25,13 @@ As with walls, you must enable painting in order to paint tiles and this is done
 Note: For the moment, some sprites may exist in this list and not all tiles are currently implemented.
 
 ## Liquids
+In the editor you can place liquids anywhere there is not a tile and they will stay there. However, once you load up the map in the game they will adhere to gravity and fall down if they can. If you want them to stay where you placed them in the editor you must contain them there.
+
 Like before, liquids must be enabled to be painted. You can choose water or lava by clicking on the name of the liquid you want to paint or the radio button next to it. 
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Enable%20Painting%20Liquids.png]]
 
-Liquids can only be painted where there are no tiles. Liquids will draw over other liquids. Note how in this picture the tiles have not been changed when the liquids have been drawn over and around them but the liquids have:
+Liquids can only be painted where there are no tiles. Liquids will draw over other liquids. Note how in this picture the tiles have not been changed when painted over with liquids:
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit%20Liquid%20Painting.png]]
 
