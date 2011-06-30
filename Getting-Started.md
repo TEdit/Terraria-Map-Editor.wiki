@@ -12,7 +12,7 @@ To load up the editor, navigate to where you extracted it and double-click on th
 
 The editor currently looks like this:
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit.png]]
+[[http://www.binaryconstruct.com/teditwiki/TEdit2.5RC1.png]]
 
 ## Open and Save Worlds
 To start using the editor you must first select a world to edit. This can be done by clicking the Load World button in the top left corner. 
