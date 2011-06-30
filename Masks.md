@@ -7,7 +7,7 @@ Masks allow you to paint only over whatever the mask type chosen is. An example 
 ## Wall Mask
 To enable wall masking you must check the 'Enable Wall Mask' checkbox or the label itself to the right of the checkbox.
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit%20Enable%20Wall%20Mask.png]]
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Enable%20Wall.png]]
 
 Enabling this option will make wall painting (but not currently tile painting) only able to paint on walls of the chosen mask type. To paint walls, painting walls must still be enabled (see Background Walls) whether the wall mask (or any mask) is enabled or not.
 
