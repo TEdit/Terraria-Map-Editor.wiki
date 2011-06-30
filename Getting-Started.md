@@ -10,7 +10,7 @@ Once you have downloaded the file, open it up and extract the contents to somewh
 ## Loading up the Editor
 To load up the editor, navigate to where you extracted it and double-click on the TEdit application (it may appear as TEdit.exe if you have file extensions shown).
 
-The editor currently looks like this:
+The editor currently looks like this (ctrl+mousewheel to zoom in/out, ctrl+0 to reset view):
 
 [[http://www.binaryconstruct.com/teditwiki/TEdit2.5RC1.png]]
 
