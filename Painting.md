@@ -5,7 +5,7 @@
 The terraria world is made up of background walls, tiles, liquids and sprites. Tiles and liquids can **not** share the same space. Tiles and sprites can **not** share the same space. Liquids and sprites **can** share the same space in the game, but not currently in the editor. Background walls can share space with everything.
 
 ## Background Walls
-Background walls are the walls that are present in the background of a house, dungeon, or in the dirt layer. For a house to be considered a house (for npcs to move in, to stop mob spawns, and to set a bed) (certain background walls)[http://wiki.terrariaonline.com/Wall] must be present. Background walls share space with everything.
+Background walls are the walls that are present in the background of a house, dungeon, or in the dirt layer. For a house to be considered a house (for npcs to move in, to stop mob spawns, and to set a bed) [certain background walls](http://wiki.terrariaonline.com/Wall) must be present. Background walls share space with everything.
 
 In order to begin painting background walls the 'Enable Painting Walls' checkbox must be checked (enabled). This means it must have a tick in it. You can do this by clicking on the checkbox or the label itself to the right of the checkbox.
 
