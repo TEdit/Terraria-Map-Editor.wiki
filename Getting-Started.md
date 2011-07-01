@@ -3,9 +3,15 @@
 ## Downloading TEdit
 You can download the editor from [[https://github.com/BinaryConstruct/Terraria-Map-Editor]] and selecting Downloads (near the top, on the right), or from [[https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads]]. Please choose the latest package available, which should be located at the top of the list.
 
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Download%20Package.png]]
+
 The download is a .zip file, so you need to be able to open .zip files.
 
 Once you have downloaded the file, open it up and extract the contents to somewhere you will be able to easily find.
+
+Note to developers, you can download the source file by clicking on one of the buttons instead:
+
+[[http://www.binaryconstruct.com/teditwiki/TEdit%20Download%20Source.png]]
 
 ## Loading up the Editor
 To load up the editor, navigate to where you extracted it and double-click on the TEdit application (it may appear as TEdit.exe if you have file extensions shown).
