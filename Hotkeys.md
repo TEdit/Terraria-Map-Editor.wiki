@@ -1,13 +1,16 @@
-This is a list of hotkeys that may be useful to know:
+This is a list of hotkeys that may be useful to know
 
+##General Usage
 Ctrl+C - Copy  
 Ctrl+V - Paste  
 Del - Delete contents of selection rectangle (much faster than eraser)  
 
-Tool Hotkeys:  
+##Tool Selection 
+A - Arrow 
 S - Select  
-A - Arrow  
+E - Pencil 
+B - Brush
 P - Spawn Point  
 D - Dungeon Point  
-E - Pencil  
-B - Brush  
+  
+  
