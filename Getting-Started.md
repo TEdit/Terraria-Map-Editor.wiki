@@ -5,8 +5,7 @@ These are the first steps you should take towards beginning your epic map editin
 ## Downloading TEdit
 You can download the editor from [[https://github.com/BinaryConstruct/Terraria-Map-Editor]] and selecting Downloads (near the top, on the right), or from [[https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads]]. Please choose the latest package available, which should be located at the top of the list.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki 
-%20Pictures/TEdit%20Download%20Package.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Download%20Package.png]]
 
 The download is a .zip file, so you need to be able to open .zip files.
 
