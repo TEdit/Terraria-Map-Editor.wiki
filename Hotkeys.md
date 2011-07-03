@@ -6,11 +6,11 @@ Ctrl+V - Paste
 Del - Delete contents of selection rectangle (much faster than eraser)  
 
 ##Tool Selection 
-A - Arrow 
-S - Select  
-E - Pencil 
-B - Brush
-P - Spawn Point  
-D - Dungeon Point  
+A - Arrow   
+S - Select   
+E - Pencil  
+B - Brush  
+P - Spawn Point   
+D - Dungeon Point   
   
   
