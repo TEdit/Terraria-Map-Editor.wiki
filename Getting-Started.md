@@ -5,7 +5,7 @@ These are the first steps you should take towards beginning your epic map editin
 ## Downloading TEdit
 You can download the editor from [[https://github.com/BinaryConstruct/Terraria-Map-Editor]] and selecting Downloads (near the top, on the right), or from [[https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads]]. Please choose the latest package available, which should be located at the top of the list.
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit%20Download%20Package.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Download%20Package.png]]
 
 The download is a .zip file, so you need to be able to open .zip files.
 
@@ -13,29 +13,29 @@ Once you have downloaded the file, open it up and extract the contents to somewh
 
 Note to developers, you can download the source file by clicking on one of the buttons instead:
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit%20Download%20Source.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Download%20Source.png]]
 
 ## Loading up the Editor
 To load up the editor, navigate to where you extracted it and double-click on the TEdit application (it may appear as TEdit.exe if you have file extensions shown).
 
 The editor currently looks like this (firefox: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view):
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit2.5RC1.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit2.5RC1.png]]
 
 ## Open and Save Worlds
 To start using the editor you must first select a world to edit. This can be done by clicking the Load World button in the top left corner. 
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit%20Load.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Load.png]]
 
 The location terraria saves the worlds to might be different for different operating systems, but for Windows 7 it should be C:\Users\YOURNAME\Documents\My Games\Terraria\Worlds. The editor is currently able to open .wld files.
 
 Once you have edited your world click the Save World button to save the changes, located next to the Load World button.
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit%20Save.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Save.png]]
 
 To make choosing the right world easier, you can rename any .wld file to the name of your world (or to anything else you so choose as long as it uses standard lettering and numbers).
 
-[[http://www.binaryconstruct.com/teditwiki/TEdit%20Worlds.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Worlds.png]]
 
 ## Navigating the Editor
 To pan (move around) the view of your world use the scrollbars located at the bottom and side or hold down the middle-mouse button and move your mouse around. Alternatively, you can click on the minimap/navigator in the bottom right corner.
