@@ -1,13 +1,13 @@
 [Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20top%20section%20and%20tools.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20top%20section%20and%20tools.png]]
 
 Tools are used to change the map. To use the tools you must click on their individual icons. The tools will not do anything if there is none of the 'Enable Painting' checkboxes are checked.
 
 ## Eraser
 This tool is located at the top middle and looks like a white and pink eraser. 
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Eraser.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Eraser.png]]
 
 It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (like any other tool). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
 
@@ -16,39 +16,39 @@ Because this tool is used in conjunction with the pencil and brush tool the mous
 ## Arrow
 The Arrow tool looks like an arrow cursor, the same as the one your used to using when using your computer.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Arrow%20Tool.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Arrow%20Tool.png]]
 
 With the arrow tool selected it is impossible to make any accidental changes to the map. The arrow cursor which is displayed when using this tool can be easier to point at tiles with. This tool should also display no painting template. These properties make the arrow tool useful for getting information on individual tiles, which is displayed in the bottom left corner.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Info%20Bar.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Info%20Bar.png]]
 
 With the arrow tool selected you can also click on chests to find out what is inside them.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Chest%20Contents.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Chest%20Contents.png]]
 
 You can also click on signs to not only show them, but to edit them too!
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Sign%20Editor.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Sign%20Editor.png]]
 
 ## Selection
 The selection tool looks like a blue square. 
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Selection%20Tool.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Selection%20Tool.png]]
 
 When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected. Here is a selection rectangle drawn in some empty space/air:
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Selection%20Area.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Selection%20Area.png]]
 
 While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle with the right-click. Note that right-clicking when you have another tool selected, like the pencil or brush, will not remove the rectangle.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Selection%20Drawing.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Selection%20Drawing.png]]
 
 This tool is also used to copy part of the map! To do this press ctrl+c to copy anything within the selection area.
 
 ## Paste
 If you have copied something with selection tool you can paste it using the paste tool. To do this first select the paste tool. Then, when you move your cursor over the map you will see a slightly faded template of the exact thing you copied. To place the template simply left click.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki Pictures/TEdit%20Pasting.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Pasting.png]]
 
 Note that you copy **everything** inside the selection area, including empty space. Also, if your pasting template goes over tiles that already exist those tiles will become ghostly to show they will be replaced. You can see this in the picture.
 
