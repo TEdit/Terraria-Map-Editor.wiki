@@ -33,9 +33,11 @@ Once you have edited your world click the Save World button to save the changes,
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Save.png]]
 
-To make choosing the right world easier, you can rename any .wld file to the name of your world (or to anything else you so choose as long as it uses standard lettering and numbers).
-
 Alternatively you can click the Save World As button and specify what you want the world to be saved as. This is useful for saving the world as a backup version, but remember to switch back to the original afterwards by reloading the original world (or resaving as the original).
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Save%20World%20As.png]]
+
+To make choosing the right world easier, you can rename any .wld file to the name of your world (or to anything else you so choose as long as it uses standard lettering and numbers).
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Worlds.png]]
 
