@@ -20,7 +20,7 @@ To load up the editor, navigate to where you extracted it and double-click on th
 
 The editor currently looks like this (firefox: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view):
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit2.5RC1.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit2.6.3%20RC2.png]]
 
 ## Open and Save Worlds
 To start using the editor you must first select a world to edit. This can be done by clicking the Load World button in the top left corner. 
@@ -34,6 +34,8 @@ Once you have edited your world click the Save World button to save the changes,
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Save.png]]
 
 To make choosing the right world easier, you can rename any .wld file to the name of your world (or to anything else you so choose as long as it uses standard lettering and numbers).
+
+Alternatively you can click the Save World As button and specify what you want the world to be saved as. This is useful for saving the world as a backup version, but remember to switch back to the original afterwards by reloading the original world (or resaving as the original).
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Worlds.png]]
 
