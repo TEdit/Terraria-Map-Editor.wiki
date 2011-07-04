@@ -1,8 +1,12 @@
 [Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
+The tool section is located on the left, underneath the top section:
+
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20top%20section%20and%20tools.png]]
 
 Tools are used to change the map. To use the tools you must click on their individual icons. The tools will not do anything if there is none of the 'Enable Painting' checkboxes are checked.
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20tools.png]]
 
 ## Eraser
 This tool is located at the top middle and looks like a white and pink eraser. 
