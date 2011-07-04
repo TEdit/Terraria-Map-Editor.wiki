@@ -2,6 +2,8 @@
 
 The tool section is located on the left, underneath the top section:
 
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20top%20section%20and%20tools.png]]
+
 Tools are used to change the map. To use the tools you must click on their individual icons. The tools will not do anything if there is none of the 'Enable Painting' checkboxes are checked.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20tools.png]]
@@ -41,7 +43,7 @@ When using this tool you can select a section of the map (as a rectangle) by hol
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Selection%20Area.png]]
 
-While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle with the right-click. Note that right-clicking when you have another tool selected, like the pencil or brush, will not remove the rectangle.
+While there is a selection rectangle present painting can only be done inside that area including fill; if you want to paint elsewhere you must first remove the rectangle with the right-click. Note that right-clicking when you have another tool selected, like the pencil or brush, will not remove the rectangle.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Selection%20Drawing.png]]
 
@@ -54,7 +56,7 @@ If you have copied something with selection tool you can paste it using the past
 
 Note that you copy **everything** inside the selection area, including empty space. Also, if your pasting template goes over tiles that already exist those tiles will become ghostly to show they will be replaced. You can see this in the picture.
 
-Also, you wont be able to select the paste tool if you haven't copied anything!
+Also, you wont be able to select the paste tool if you haven't copied anything! Check out the schematic section of the world properties for pasting history and imports.
 
 ## Pencil
 The pencil tool looks like a pencil.
@@ -94,6 +96,27 @@ Once this is enabled a border will be created on the inner edge of your template
 
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
 
+## Fill
+The fill tool looks like tipped bucket with paint coming out.
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Tool.png]]
+
+The fill tool replaces tiles/walls with other tiles/walls. There are ywo different types of fill: contiguous, and whole. You can also apply either of these to a selection.
+
+Left-click does a contiguous fill of the area. This means that any block of the type you have clicked on will be replaced as long as there is a connection to the original tile.
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Contiguous%20Before.png]]
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Contiguous%20After.png]]
+
+You can also use the selection tool to contain a fill action.
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Selection.png]]
+
+Whole fill means replacing ALL tiles. Currently I am not sure how to do this, if it has been implemented. I'll update when I know (or someone else update this!).
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Whole.png]]
+
 ## Spawn Point tool
 This tool looks like a black square with an 's' in the middle.
 
@@ -116,6 +139,6 @@ This places the position that the 'Old Man' will patrol around. You may need to 
 
 This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
 
-## Fill
+
 ## Fill Pattern
 ## Import/Export
