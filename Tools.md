@@ -101,7 +101,7 @@ The fill tool looks like tipped bucket with paint coming out.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Tool.png]]
 
-The fill tool replaces tiles/walls with other tiles/walls. There are ywo different types of fill: contiguous, and whole. You can also apply either of these to a selection.
+The fill tool replaces tiles/walls with other tiles/walls. There are currently two different types of fill: contiguous, and whole. You can also apply either of these to a selection.
 
 Left-click does a contiguous fill of the area. This means that any block of the type you have clicked on will be replaced as long as there is a connection to the original tile.
 
