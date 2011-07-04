@@ -2,7 +2,7 @@
 
 The tool section is located on the left, underneath the top section:
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20top%20section%20and%20tools.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20top%20section%20and%20tool.png]]
 
 Tools are used to change the map. To use the tools you must click on their individual icons. The tools will not do anything if there is none of the 'Enable Painting' checkboxes are checked.
 
