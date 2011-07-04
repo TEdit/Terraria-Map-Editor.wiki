@@ -101,9 +101,7 @@ The fill tool looks like tipped bucket with paint coming out.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Tool.png]]
 
-The fill tool replaces tiles/walls with other tiles/walls. There are currently two different types of fill: contiguous, and whole. You can also apply either of these to a selection.
-
-Left-click does a contiguous fill of the area. This means that any block of the type you have clicked on will be replaced as long as there is a connection to the original tile.
+The fill tool replaces tiles/walls/air with other tiles/walls. Currently you can do a contiguous fill. This means that any tile/wall of the type you have clicked on will be replaced as long as there is a connection to the original.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Contiguous%20Before.png]]
 
@@ -113,9 +111,7 @@ You can also use the selection tool to contain a fill action.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Selection.png]]
 
-Whole fill means replacing ALL tiles. Currently I am not sure how to do this, if it has been implemented. I'll update when I know (or someone else update this!).
-
-[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20Fill%20Whole.png]]
+Tip: If you want to replace ALL the tiles in an area with one type of tile one way you can do this is to use the selection tool to select that area, press Delete to get rid of any tiles, then use the fill tool to fill that area in.
 
 ## Spawn Point tool
 This tool looks like a black square with an 's' in the middle.
