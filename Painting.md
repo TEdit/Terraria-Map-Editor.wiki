@@ -22,8 +22,6 @@ As with walls, you must enable painting in order to paint tiles and this is done
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Enable_Painting_Tiles.png]]
 
-Note: For the moment, some sprites may exist in this list and not all tiles are currently implemented.
-
 ## Liquids
 In the editor you can place liquids anywhere there is not a tile and they will stay there. However, once you load up the map in the game they will adhere to gravity and fall down if they can. If you want them to stay where you placed them in the editor you must contain them there.
 
