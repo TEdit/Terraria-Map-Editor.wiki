@@ -2,7 +2,7 @@
 
 The world properties panel currently looks like this:
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki%20Pictures/TEdit%20World%20Properties.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_World_Properties.png]]
 
 ## World Name and ID
 The world name is simply whatever you called your world. This is handy because if you haven't renamed the .wld file it can be easy to open the wrong world. Furthermore, you can edit it with the editor if you want to change it.
