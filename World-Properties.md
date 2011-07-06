@@ -41,8 +41,3 @@ Invasion Position specifies the x-coordinate (the horizontal point) at which the
 
 ## Refresh Entire World
 Not entirely sure what this does... helps resolve graphical problems maybe? I'll get back to this later.
-
-## Schematics
-Schematics are stored here temporarily when you press ctrl+c while using the selection tool. You can them export the schematic to make a permanent save of it (and share it with others) by clicking on the Export button located underneath the schematic portrait. You can also import schematics by clicking the Import Schematic button and selecting the schematic from wherever you saved it.
-
-You can paste schematics by clicking the Paste button underneath the schematic.
