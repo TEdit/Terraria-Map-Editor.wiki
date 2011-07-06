@@ -38,6 +38,3 @@ The Invasion options are for goblin related mischief. The Invasion Type can be s
 The Invasion Size can range from 0 to 1000 in the editor. This represents how many goblins are left in the invasion. Set it to the number of goblins you wish to fight. Note that because of the way the game handles goblin invasions this number wont be exact, and you'll probably end up with a small minus number after the invasion is finished. This is normal and nothing to be worried about.
 
 Invasion Position specifies the x-coordinate (the horizontal point) at which the invasion will focus on. Usually this is set at the original spawn point. This can be useful to change because this is usually where you will build a house with your npcs in, and may want to fight the invasion at an arena you have prepared somewhere else.
-
-## Refresh Entire World
-Not entirely sure what this does... helps resolve graphical problems maybe? I'll get back to this later.
