@@ -10,22 +10,22 @@ This button removes all loaded schematics. Handy!
 ## Import Schematic
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Import_Schematic.png]]
 
-By clicking the Import Schematic button you can load up schematics you have made permanent copies of. It is a good idea to save your schematics in their own folder inside the My Games/Terraria/World folder as this will allow easy access to them.
+By clicking the Import Schematic button you can load up schematics you have made permanent copies of. Once you have clicked the button just navigate to where you put the .TEditSch file(s). You can load multiple schematics into the clipboard at the same time.
 
 ## Schematic Viewing Area
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Clipboard_Loaded.png]]
 
-Schematics are stored here temporarily when you press ctrl+c while using the selection tool. 
+Schematics are stored here temporarily when you press Ctrl+C while using the selection tool. 
 
 You can export the schematics to make permanent saves of them (and share them with others) by clicking on the Export button located underneath the schematic portrait.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Schematic_Export.png]]
 
-You can paste the schematic by clicking the Paste button underneath the schematic, or using ctrl+v to paste the last schematic in the copy history.
+You can paste the schematic by clicking the Paste button underneath the schematic, or using Ctrl+V to paste the last schematic in the copy history.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Schematic_Paste.png]]
 
-If you want to paste multiple copies of the same schematic you can use ctrl+v to do this rapidly. If using ctrl+v brings up the wrong schematic try clicking the paste button for the right schematic, the one you want. This will place it as the last item in the copy history and so ctrl+v will now paste it instead.
+If you want to paste multiple copies of the same schematic you can use Ctrl+V to do this rapidly. If using Ctrl+V brings up the wrong schematic try clicking the paste button for the right schematic; the one you want paste. This will place it as the last item in the copy history making Ctrl+V paste that instead.
 
 You can also remove individual schematics from the clipboard by clicking the remove button.
 
