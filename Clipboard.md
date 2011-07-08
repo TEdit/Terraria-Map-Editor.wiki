@@ -10,7 +10,7 @@ This button removes all loaded schematics. Handy!
 ## Import Schematic
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Import_Schematic.png]]
 
-By clicking the Import Schematic button you can load up schematics you have stored. It is a good idea to save your/other's schematics in their own folder inside the world folder as this will allow easy access to them.
+By clicking the Import Schematic button you can load up schematics you have made permanent copies of. It is a good idea to save your schematics in their own folder inside the My Games/Terraria/World folder as this will allow easy access to them.
 
 ## Schematic Viewing Area
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Clipboard_Loaded.png]]
