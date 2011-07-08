@@ -53,7 +53,7 @@ While there is a selection rectangle present painting can only be done inside th
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Selection_Drawing.png]]
 
-This tool is also used to copy part of the map! To do this press ctrl+c to copy anything within the selection area.
+This tool is also used to copy part of the map! To do this press Ctrl+C to copy anything within the selection area.
 
 ## Paste Tool
 Shortcut: Ctrl+Z
