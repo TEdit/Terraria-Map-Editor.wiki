@@ -24,11 +24,11 @@ Shortcut: A
 
 The arrow tool looks like an arrow cursor, the same as the one your used to using when using your computer.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Arrow_Tol.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Arrow_Tool_Selected.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Arrow_Tool.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Arrow_Tool_Selected.png]]
 
 With the arrow tool selected it is impossible to make any accidental changes to the map. The arrow cursor which is displayed when using this tool can be easier to point at tiles with. This tool should also display no painting template. These properties make the arrow tool useful for getting information on individual tiles, which is displayed in the bottom left corner.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Info_Ba.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Info_Bar.png]]
 
 With the arrow tool selected you can also right-click on chests to find out what is inside them.
 
@@ -43,7 +43,7 @@ Shortcut: S
 
 The selection tool looks like a blue square. 
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Selection_Tol.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Selection_Tool_Selected.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Selection_Tool.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Selection_Tool_Selected.png]]
 
 When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected. Here is a selection rectangle drawn in some empty space/air:
 
@@ -75,7 +75,7 @@ Shortcut: E
 
 The pencil tool looks like a pencil.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Pencil_Tol.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Pencil_Tool_Selected.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Pencil_Tool.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Pencil_Tool_Selected.png]]
 
 The pencil tool paints only one tile at a time. This makes it exceptionally useful for painting fine details or irregular shapes. 
 
@@ -88,7 +88,7 @@ Shortcut: B
 
 The brush tool looks like a brush.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Brush_Tol.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Brush_Tool_Selected.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Brush_Tool.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Brush_Tool_Selected.png]]
 
 The brush tool can paint a wide area of blocks.
 
@@ -136,7 +136,7 @@ Shortcut: {None}
 
 This tool looks like a black square with an 'S' in the middle.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Spawn_Point_Tol.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Spawn_Point_Tool_Selected.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Spawn_Point_Tool.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Spawn_Point_Tool_Selected.png]]
 
 This simply places the spawn point (where people first load up) to wherever you place it via left-click. Note that if you set your individual spawn point to a bed ingame that is where you will appear instead, as you would normally expect.
 
@@ -149,7 +149,7 @@ Shortcut: {None}
 
 The dungeon point tool looks like a black square with a 'D' in the middle.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Dungeon_Point_Tol.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Dungeon_Point_Tool_Selected.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Dungeon_Point_Tool.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Dungeon_Point_Tool_Selected.png]]
 
 This places the position that the 'Old Man' will patrol around. You may need to wait a day or night ingame for the Old Man to appear there. Note that the Old Man will not spawn there (or anywhere) if Skeletron has already been defeated.
 
