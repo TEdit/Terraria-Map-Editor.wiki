@@ -20,7 +20,7 @@ To load up the editor, navigate to where you extracted it and double-click on th
 
 The editor currently looks like this (firefox: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view):
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit2.6.3_RC2.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit2.7.1_RC3.png]]
 
 ## Open and Save Worlds
 To start using the editor you must first select a world to edit. This can be done by clicking the Load World button in the top left corner. 
@@ -41,7 +41,11 @@ To make choosing the right world easier, you can rename any .wld file to the nam
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Worlds.png]]
 
-## Navigating the Editor
+## Using the Editor
 To pan (move around) the view of your world use the scrollbars located at the bottom and side or hold down the middle-mouse button and move your mouse around. Alternatively, you can click on the minimap/navigator in the bottom right corner.
 
 To zoom in or out of the map roll you mouse wheel. The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display.
+
+To undo or redo an action use the common shortcuts, Ctrl+Z and Ctrl+Y respectively, or click the buttons at the top of the editor.
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Undo.png]][[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Redo.png]]
