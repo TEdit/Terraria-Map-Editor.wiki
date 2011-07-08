@@ -48,4 +48,4 @@ To zoom in or out of the map roll you mouse wheel. The zooming will occur at the
 
 To undo or redo an action use the common shortcuts, Ctrl+Z and Ctrl+Y respectively, or click the buttons at the top of the editor.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Undo.png]][[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Redo.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Undo_Redo.png]]
