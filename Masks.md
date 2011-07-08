@@ -2,7 +2,7 @@
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Top_Section.png]]
 
-Masks allow you to paint only over whatever the mask type chosen is. An example would be a stone tile mask; you could paint dirt, or mud, or copper, or gold, or whatever tile you wan, but you will **only** be able to paint it where there are stone tiles.
+Masks allow you to paint only over whatever the mask type chosen is. An example would be a stone tile mask; you could paint dirt, or mud, or copper, or gold, or whatever tile you want, but you will be able to paint them **only** over stone tiles.
 
 Currently, masks only work for their individual types. For example, in the previous example of the stone tile mask you can only paint tiles on stone tiles, however you could paint walls anywhere because the wall mask isn't enabled. This feature may be changed/improved so if you need to paint walls only on certain tiles you should be able to in the not too distant future.
 
