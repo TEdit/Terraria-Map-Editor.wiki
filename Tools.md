@@ -8,7 +8,7 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
-## Eraser
+## Eraser Tool
 Shortcut: {None}
 
 This tool is located at the top middle and looks like a white and pink eraser.
@@ -19,7 +19,7 @@ It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxe
 
 Because this tool is used in conjunction with the pencil and brush tool the mouse buttons will work the same; left-click free-form erasing, right-click horizontal erasing, left+right vertical erasing.
 
-## Arrow
+## Arrow Tool
 Shortcut: A
 
 The arrow tool looks like an arrow cursor, the same as the one your used to using when using your computer.
@@ -38,7 +38,7 @@ You can also right-click on signs to not only show them, but to edit them too!
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Sign_Editor.png]]
 
-## Selection
+## Selection Tool
 Shortcut: S
 
 The selection tool looks like a blue square. 
@@ -55,7 +55,7 @@ While there is a selection rectangle present painting can only be done inside th
 
 This tool is also used to copy part of the map! To do this press ctrl+c to copy anything within the selection area.
 
-## Paste
+## Paste Tool
 Shortcut: Ctrl+Z
 
 The paste tool looks like a clipboard with a piece of paper stuck to it.
@@ -70,7 +70,7 @@ Note that you copy **everything** inside the selection area, including empty spa
 
 Also, you wont be able to select the paste tool if you haven't copied anything! Check out the schematic section of the world properties for pasting history and imports.
 
-## Pencil
+## Pencil Tool
 Shortcut: E
 
 The pencil tool looks like a pencil.
@@ -83,7 +83,7 @@ The pencil tool paints only one tile at a time. This makes it exceptionally usef
 
 If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges and tunnels. If you hold down left **and** right-click at the same time you can draw vertical straight lines, useful for making vertical tunnels.
 
-## Brush
+## Brush Tool
 Shortcut: B
 
 The brush tool looks like a brush.
@@ -112,7 +112,7 @@ Once this is enabled a border will be created on the inner edge of your template
 
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
 
-## Fill
+## Fill Tool
 Shortcut: {None}
 
 The fill tool looks like tipped bucket with paint coming out.
