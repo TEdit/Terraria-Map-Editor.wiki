@@ -38,4 +38,4 @@ If tile painting is enabled it will override the liquid painting, i.e. you will 
 ## Sprites
 A sprite is an object in the game that you can usually walk through, like tables and chairs. They can also share space with a liquid, commonly seen with underwater chests. Currently sprite painting has not been fully implemented. Check the TODO list for information on when this will occur. Some sprites may currently be in the tile list instead, but you will not be able to paint liquids with them as you would normally with a sprite.
 
-If you download a schematic package you should be able to import and paste sprites from that. These packages should be available in the download section.
+If you download a schematic package you should be able to import and paste sprites from that. These packages should be available in the download section. You can paste them using the (Clipboard)[[Clipboard]].
