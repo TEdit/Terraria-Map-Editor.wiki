@@ -26,11 +26,11 @@ With the arrow tool selected it is impossible to make any accidental changes to 
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Info_Bar.png]]
 
-With the arrow tool selected you can also click on chests to find out what is inside them.
+With the arrow tool selected you can also right-click on chests to find out what is inside them.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Chest_Contents.png]]
 
-You can also click on signs to not only show them, but to edit them too!
+You can also right-click on signs to not only show them, but to edit them too!
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Sign_Editor.png]]
 
