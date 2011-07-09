@@ -156,3 +156,7 @@ This places the position that the 'Old Man' will patrol around. You may need to 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Dungeon_Point_Drawing.png]]
 
 This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
+
+## Sprite Placer Tool
+
+Currently this is just really a placeholder. You can create chests with it but its more for testing purposes I believe. The icon will change and everything about it will probably change so for now just ignore it!
