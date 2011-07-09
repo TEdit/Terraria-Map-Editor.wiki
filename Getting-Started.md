@@ -16,9 +16,9 @@ Note to developers, you can download the source file by clicking on one of the b
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Download_Source.png]]
 
 ## Loading up the Editor
-To load up the editor, navigate to where you extracted it and double-click on the TEdit application (it may appear as TEdit.exe if you have file extensions shown).
+To load up the editor, navigate to where you extracted it and double-click on the TEdit application (it should have a custom icon which looks different from the rest).
 
-The editor currently looks like this (firefox: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view):
+The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view, other internet browsers can probably do this too but may use different key combinations):
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit2.7.1_RC3.png]]
 
@@ -37,14 +37,14 @@ Alternatively you can click the Save World As button and specify what you want t
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Save_World_As.png]]
 
-To make choosing the right world easier, you can rename any .wld file to the name of your world (or to anything else you so choose as long as it uses standard lettering and numbers).
+To make choosing the right world easier, you can rename any .wld file to the name of your world (or to anything else you so choose as long as it uses standard lettering and numbers). Remember to keep the file extension as a .wld file though.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Worlds.png]]
 
 ## Using the Editor
 To pan (move around) the view of your world use the scrollbars located at the bottom and side or hold down the middle-mouse button and move your mouse around. Alternatively, you can click on the minimap/navigator in the bottom right corner.
 
-To zoom in or out of the map roll you mouse wheel. The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display.
+To zoom in or out of the map roll you mouse wheel. The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display. You can also set the zoom level in the box located in the bottom left corner of the editor.
 
 To undo or redo an action use the common shortcuts, Ctrl+Z and Ctrl+Y respectively, or click the buttons at the top of the editor.
 
