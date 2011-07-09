@@ -68,7 +68,7 @@ If you have copied something with selection tool you can paste it using the past
 
 Note that you copy **everything** inside the selection area, including empty space. Also, if your pasting template goes over tiles that already exist those tiles will become ghostly to show they will be replaced. You can see this in the picture.
 
-Also, you wont be able to select the paste tool if you haven't copied anything! Check out the schematic section of the world properties for pasting history and imports.
+Also, you wont be able to select the paste tool if you haven't copied anything! Check out the [Clipboard](Clipboard) section for pasting history and imports.
 
 ## Pencil Tool
 Shortcut: E
