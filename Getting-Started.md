@@ -7,7 +7,7 @@ You can download the editor from [[https://github.com/BinaryConstruct/Terraria-M
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Download_Package.png]]
 
-The download is a .zip file, so you need to be able to open .zip files.
+The download is a .zip file, so you need to be able to open .zip files. You also need .Net Framework 4.0 installed on your computer; http://www.microsoft.com/download/en/details.aspx?id=17851.
 
 Once you have downloaded the file, open it up and extract the contents to somewhere you will be able to easily find.
 
