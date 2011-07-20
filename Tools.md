@@ -159,4 +159,4 @@ This tool is useful if you want him to spawn near an arena you have built especi
 
 ## Sprite Placer Tool
 
-Currently this is just really a placeholder. You can create chests with it but its more for testing purposes I believe. The icon will change and everything about it will probably change so for now just ignore it!
+The sprite placer tool doesn't really do anything at the moment. You can create chests with it but its more for testing purposes I believe. The icon will eventually be changed and everything about it will probably be changed so for now you might as well just ignore it!
