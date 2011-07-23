@@ -4,6 +4,11 @@ The world properties panel currently looks like this:
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_World_Properties.png]]
 
+Note: If you do not see the world properties panel (located on the right-hand side of the editor) you may have to click the utilities button (also located on the right) to make it 'pop out'.
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Utilities_Button.png]]
+
+
 ## World Name and ID
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_World_Name.png]]
 
