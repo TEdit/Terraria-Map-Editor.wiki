@@ -8,7 +8,18 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
+## Contents
+
+[Eraser Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools/#anchor)  
+
+
+
+
+
 ## Eraser Tool
+
+<a href="https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools/#anchor"></a> 
+
 <div id="Eraser"></div>  
 Shortcut: {None}
 
