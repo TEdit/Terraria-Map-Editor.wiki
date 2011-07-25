@@ -1,7 +1,5 @@
 [Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
-[[#Eraser|Eraser Tool]]
-
 The tool section is located on the left, underneath the top section.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Tools.png]]
