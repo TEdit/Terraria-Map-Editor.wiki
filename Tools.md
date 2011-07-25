@@ -10,7 +10,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 ## Contents
 
-[[#Eraser_Tool]]
+[[#eraser|eraser]]
  
 [Arrow Tool](#Arrow)  
 [Selection Tool](#Selection)  
@@ -24,7 +24,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 ## Eraser Tool
 
-<span id="Eraser_Tool"></span>
+{{anchor|eraser}}
 
 Shortcut: {None}
 
