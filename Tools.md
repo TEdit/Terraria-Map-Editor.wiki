@@ -21,7 +21,9 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 [Sprite Placer Tool](#Sprite)  
 
 ## Eraser Tool
+
 <A NAME="eraser">
+
 Shortcut: {None}
 
 This tool is located at the top middle and looks like a white and pink eraser.
