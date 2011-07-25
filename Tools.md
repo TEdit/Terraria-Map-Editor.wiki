@@ -18,7 +18,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 ## Eraser Tool
 
-<a href="https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools/#anchor"></a> 
+<a href="Tools/#anchor"></a>  
 
 <div id="Eraser"></div>  
 Shortcut: {None}
