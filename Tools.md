@@ -9,16 +9,16 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
 # Contents
-[Eraser Tool](#Eraser)
-[Arrow Tool](#Arrow)
-[Selection Tool](#Selection)
-[Paste Tool](#Paste)
-[Pencil Tool](#Pencil)
-[Brush Tool](#Brush)
-[Fill](#Fill)
-[Spawn Point Tool](#Spawn)
-[Dungeon Point Tool](#Dungeon)
-[Sprite Placer Tool](#Sprite)
+[Eraser Tool](#Eraser)  
+[Arrow Tool](#Arrow)  
+[Selection Tool](#Selection)  
+[Paste Tool](#Paste)  
+[Pencil Tool](#Pencil)  
+[Brush Tool](#Brush)  
+[Fill](#Fill)  
+[Spawn Point Tool](#Spawn)  
+[Dungeon Point Tool](#Dungeon)  
+[Sprite Placer Tool](#Sprite)  
 
 ## Eraser Tool
 <div id="Eraser" />
