@@ -9,7 +9,7 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
 ## Contents
-[Eraser Tool](#Eraser)  
+<A HREF="#eraser">Eraser Tool</a>  
 [Arrow Tool](#Arrow)  
 [Selection Tool](#Selection)  
 [Paste Tool](#Paste)  
@@ -21,7 +21,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 [Sprite Placer Tool](#Sprite)  
 
 ## Eraser Tool
-<div id="Eraser" />
+<A NAME="eraser">
 Shortcut: {None}
 
 This tool is located at the top middle and looks like a white and pink eraser.
