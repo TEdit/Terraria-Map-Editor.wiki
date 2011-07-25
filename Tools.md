@@ -10,7 +10,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 ## Contents
 
-[[#Eraser_Tool|Eraser Tool]]
+[[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools/#Eraser_Tool|Eraser Tool]]
  
 [Arrow Tool](#Arrow)  
 [Selection Tool](#Selection)  
