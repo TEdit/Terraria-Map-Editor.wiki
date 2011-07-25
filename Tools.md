@@ -10,7 +10,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 ## Contents
 
-<A HREF="#eraser">Eraser Tool</a>
+<A HREF="#eraser">"Eraser Tool"</a>
  
 [Arrow Tool](#Arrow)  
 [Selection Tool](#Selection)  
