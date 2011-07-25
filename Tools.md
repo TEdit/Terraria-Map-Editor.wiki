@@ -22,7 +22,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 ## Eraser Tool
 
-<div id="Eraser" /div>
+<p id="Eraser" /p>
 
 Shortcut: {None}
 
