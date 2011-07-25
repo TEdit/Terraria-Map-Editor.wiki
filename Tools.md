@@ -21,7 +21,8 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 [Sprite Placer Tool](#Sprite)  
 
 ## Eraser Tool
-<div id="eraser">Shortcut: {None}  
+<div id="eraser">
+Shortcut: {None}  
 
 This tool is located at the top middle and looks like a white and pink eraser.
 
@@ -29,7 +30,8 @@ This tool is located at the top middle and looks like a white and pink eraser.
 
 It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (like any other tool). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
 
-Because this tool is used in conjunction with the pencil and brush tool the mouse buttons will work the same; left-click free-form erasing, right-click horizontal erasing, left+right vertical erasing.</div>
+Because this tool is used in conjunction with the pencil and brush tool the mouse buttons will work the same; left-click free-form erasing, right-click horizontal erasing, left+right vertical erasing.
+</div>
 
 ## Arrow Tool
 <div id="Arrow" />
