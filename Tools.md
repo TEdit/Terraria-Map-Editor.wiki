@@ -8,7 +8,7 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
-# Contents
+## Contents
 [Eraser Tool](#Eraser)  
 [Arrow Tool](#Arrow)  
 [Selection Tool](#Selection)  
