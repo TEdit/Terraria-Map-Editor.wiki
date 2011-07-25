@@ -12,7 +12,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 [Eraser Tool](#Eraser)
 
 ## Eraser Tool
-<id="Eraser">
+<div id="Eraser" />
 Shortcut: {None}
 
 This tool is located at the top middle and looks like a white and pink eraser.
