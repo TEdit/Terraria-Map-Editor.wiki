@@ -10,6 +10,15 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 # Contents
 [Eraser Tool](#Eraser)
+[Arrow Tool](#Arrow)
+[Selection Tool](#Selection)
+[Paste Tool](#Paste)
+[Pencil Tool](#Pencil)
+[Brush Tool](#Brush)
+[Fill](#Fill)
+[Spawn Point Tool](#Spawn)
+[Dungeon Point Tool](#Dungeon)
+[Sprite Placer Tool](#Sprite)
 
 ## Eraser Tool
 <div id="Eraser" />
@@ -24,6 +33,7 @@ It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxe
 Because this tool is used in conjunction with the pencil and brush tool the mouse buttons will work the same; left-click free-form erasing, right-click horizontal erasing, left+right vertical erasing.
 
 ## Arrow Tool
+<div id="Arrow" />
 Shortcut: A
 
 The arrow tool looks like an arrow cursor, the same as the one your used to using when using your computer.
@@ -43,6 +53,7 @@ You can also right-click on signs to not only show them, but to edit them too!
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Sign_Editor.png]]
 
 ## Selection Tool
+<div id="Selection" />
 Shortcut: S
 
 The selection tool looks like a blue square. 
@@ -60,6 +71,7 @@ While there is a selection rectangle present painting can only be done inside th
 This tool is also used to copy part of the map! To do this press Ctrl+C to copy anything within the selection area.
 
 ## Paste Tool
+<div id="Paste" />
 Shortcut: Ctrl+Z
 
 The paste tool looks like a clipboard with a piece of paper stuck to it.
@@ -77,6 +89,7 @@ While you copy everything you see (and don't see in the case of air), you do not
 Lastly, you wont be able to select the paste tool if you haven't copied anything! Check out the [Clipboard](Clipboard) section for pasting history and imports.
 
 ## Pencil Tool
+<div id="Pencil" />
 Shortcut: E
 
 The pencil tool looks like a pencil.
@@ -90,6 +103,7 @@ The pencil tool paints only one tile at a time. This makes it exceptionally usef
 If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges and tunnels. If you hold down left **and** right-click at the same time you can draw vertical straight lines, useful for making vertical tunnels.
 
 ## Brush Tool
+<div id="Brush" />
 Shortcut: B
 
 The brush tool looks like a brush.
@@ -119,6 +133,7 @@ Once this is enabled a border will be created on the inner edge of your template
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
 
 ## Fill Tool
+<div id="Fill" />
 Shortcut: {None}
 
 The fill tool looks like tipped bucket with paint coming out.
@@ -138,6 +153,7 @@ You can also use the selection tool to contain a fill action.
 Tip: If you want to replace ALL the tiles in an area with one type of tile one way you can do this is to use the selection tool to select that area, press Delete to get rid of any tiles, then use the fill tool to fill that area in.
 
 ## Spawn Point Tool
+<div id="Spawn" />
 Shortcut: {None}
 
 This tool looks like a black square with an 'S' in the middle.
@@ -151,6 +167,7 @@ This simply places the spawn point (where people first load up) to wherever you 
 This tool is useful if your town is not near the default spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
 
 ## Dungeon Point Tool
+<div id="Dungeon" />
 Shortcut: {None}
 
 The dungeon point tool looks like a black square with a 'D' in the middle.
@@ -164,5 +181,7 @@ This places the position that the 'Old Man' will patrol around. You may need to 
 This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
 
 ## Sprite Placer Tool
+<div id="Sprite" />
+Shortcut: {None}
 
 The sprite placer tool doesn't really do anything at the moment. You can create chests with it but its more for testing purposes I believe. The icon will eventually be changed and everything about it will probably be changed so for now you might as well just ignore it!
