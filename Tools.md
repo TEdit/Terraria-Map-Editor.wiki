@@ -10,7 +10,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 ## Contents
 
-[Tools#Eraser_Tool]
+[Eraser Tools](Tools#Eraser_Tool)
  
 [Arrow Tool](#Arrow)  
 [Selection Tool](#Selection)  
