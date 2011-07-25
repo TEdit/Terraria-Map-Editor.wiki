@@ -9,7 +9,9 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
 ## Contents
-<A HREF="#eraser">Eraser Tool</a>  
+
+<A HREF="#eraser">Eraser Tool</a>
+ 
 [Arrow Tool](#Arrow)  
 [Selection Tool](#Selection)  
 [Paste Tool](#Paste)  
