@@ -18,7 +18,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 [Fill Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Fill)  
 [Spawn Point Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Spawn)  
 [Dungeon Point Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Dungeon)  
-[Sprite Placer Tool](/Tools#Sprite)  
+[Sprite Placer Tool](#Sprite)  
 
 ## Eraser Tool
 <a name="Eraser"></a>  
