@@ -8,6 +8,18 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
+## Tools Contents
+[Eraser Tool](#Eraser)
+[Arrow Tool](#Arrow)
+[Selection Tool](#Selection)
+[Paste Tool](#Paste)
+[Pencil Tool](#Pencil)
+[Brush Tool](#Brush)
+[Fill Tool](#Fill)
+[Spawn Point Tool](#Spawn)
+[Dungeon Point Tool](#Dungeon)
+[Sprite Placer Tool](#Sprite)
+
 ## Eraser Tool
 <a name="Eraser"></a>  
 Shortcut: {None}
@@ -120,9 +132,9 @@ Once this is enabled a border will be created on the inner edge of your template
 
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
 
-<a name="Fill"></a>
-## Fill Tool
 
+## Fill Tool
+<a name="Fill"></a>
 Shortcut: {None}
 
 The fill tool looks like tipped bucket with paint coming out.
