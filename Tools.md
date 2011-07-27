@@ -121,7 +121,7 @@ Once this is enabled a border will be created on the inner edge of your template
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
 
 ## Fill Tool
-<div id="Fill"></div>  
+<a name="Fill></a>
 Shortcut: {None}
 
 The fill tool looks like tipped bucket with paint coming out.
