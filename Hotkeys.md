@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
+[Back to Homepage](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
 This is a list of hotkeys that may be useful to know.
 
