@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
+[Back to Homepage](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
 The world properties panel currently looks like this:
 
