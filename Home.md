@@ -21,6 +21,6 @@ Fork the master branch and create a pull request. Be sure to request merging int
 If you have an issue or crash log, create a gist http://gist.github.com/ and link it in the http://github.com/BinaryConstruct/Terraria-Map-Editor/issues ticket.
 
 ## Misc
-Thread for TEdit on the official forums can be found at http://www.terrariaonline.com/threads/tedit-2-terraria-map-editor.35394/.
+The official forum thread for TEdit can be found at http://www.terrariaonline.com/threads/tedit-2-terraria-map-editor.35394/.
 
 
