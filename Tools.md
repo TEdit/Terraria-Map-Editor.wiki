@@ -1,4 +1,4 @@
-[Home](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
+[Back to Homepage](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
 The tool section is located on the left, underneath the top section.
 
