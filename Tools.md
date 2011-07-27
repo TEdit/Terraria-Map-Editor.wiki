@@ -9,16 +9,16 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
 ## Tools Contents
-[Eraser Tool](#Eraser)  
-[Arrow Tool](#Arrow)  
-[Selection Tool](#Selection)  
-[Paste Tool](#Paste)  
-[Pencil Tool](#Pencil)  
-[Brush Tool](#Brush)  
-[Fill Tool](#Fill)  
-[Spawn Point Tool](#Spawn)  
-[Dungeon Point Tool](#Dungeon)  
-[Sprite Placer Tool](#Sprite)  
+[Eraser Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Eraser)  
+[Arrow Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Arrow)  
+[Selection Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Selection)  
+[Paste Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Paste)  
+[Pencil Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Pencil)  
+[Brush Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Brush)  
+[Fill Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Fill)  
+[Spawn Point Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Spawn)  
+[Dungeon Point Tool](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Tools#Dungeon)  
+[Sprite Placer Tool](/Tools#Sprite)  
 
 ## Eraser Tool
 <a name="Eraser"></a>  
