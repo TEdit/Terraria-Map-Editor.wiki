@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
+[Back to Homepage](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
 These are the first steps you should take towards beginning your epic map editing journey.
 
