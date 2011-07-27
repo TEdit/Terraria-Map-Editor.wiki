@@ -33,7 +33,7 @@ It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxe
 
 Because this tool is used in conjunction with the pencil and brush tool the mouse buttons will work the same; left-click free-form erasing, right-click horizontal erasing, left+right vertical erasing.
 
-[Top](Tools#Top)
+[Top](Tools#top)
 
 <a name="Arrow"></a>  
 ## Arrow Tool
