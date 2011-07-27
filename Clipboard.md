@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
+[Back to Homepage](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Clipboard_Empty.png]]
 
