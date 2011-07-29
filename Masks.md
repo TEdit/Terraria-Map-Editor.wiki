@@ -27,9 +27,9 @@ Tile masking works in the exact same way as wall masking does except it works fo
 ## Tips
 You can use the masks to easily replace all tiles of one type in your world. 
 
-1. Use the brush tool
+1. Use the [brush tool](Tools#Brush)
 1. Unlock the ratio
-1. Set height to maximum
+1. Set Height to maximum
 1. Set Width to minimum
 1. Zoom out
-1. Swipe the brush across the map a few time and all tiles of the mask type will be replace wit the brush type.
+1. Swipe the brush across the map a few time and all tiles of the mask type will be replace with the brush type.
