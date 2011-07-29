@@ -131,7 +131,7 @@ The brush tool can paint a wide area of blocks.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Brush_Drawing.png]]
 
-You can change the width and height to suit the size you wish to paint (located top left). The width and height can be changed individually if the square-locking button to the right is not highlighted (click on this to change it).
+You can change the width and height to suit the size you wish to paint (located top left). The width and height can be changed individually if the 'square-locking', or ratio, button to the right is not highlighted (click on the button to toggle it).
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Size.png]]
 
