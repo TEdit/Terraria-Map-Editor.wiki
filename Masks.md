@@ -33,3 +33,5 @@ You can use the masks to easily replace all tiles of one type in your world.
 1. Set Width to minimum
 1. Zoom out
 1. Swipe the brush across the map a few time and all tiles of the mask type will be replace with the brush type.
+
+You may want to disable the undo function if you find it starts to get slow or you get an out of memory error.
