@@ -12,7 +12,7 @@ The Tips page can be used to share any general tips with others on how to use th
 
 You can use masks to easily replace all tiles of one type in your world. 
 
-1. Use the [brush tool](#Brush)
+1. Use the [brush tool](Tools#Brush)
 1. Unlock the ratio
 1. Set Height to maximum
 1. Set Width to minimum
