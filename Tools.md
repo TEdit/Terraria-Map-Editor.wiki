@@ -97,7 +97,7 @@ Note that you copy everything you can see inside the selection area, including e
 
 While you copy everything you see (and don't see in the case of air), you do not copy chest contents and so you will paste empty chests. This is because item duplication (weapons, ammo, armor, potions, ect) would be too easy to do, and is not what the map editor is about. This is one of the conditions of the game's developers for TEdit to be accepted by them. If you want to move items from one chest to another (perhaps you are moving world?) you will have to do this manually unless a solution is worked out in the future.
 
-Lastly, you wont be able to select the paste tool if you haven't copied anything! Check out the [Clipboard](Clipboard) section for pasting history and imports.
+Lastly, you wont be able to select the paste tool if you haven't copied anything! Check out the [Clipboard](Clipboard) section for pasting history and imports (schematics).
 
 [Back to Contents](Tools#Contents)
 
