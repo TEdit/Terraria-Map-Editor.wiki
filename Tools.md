@@ -10,7 +10,7 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 
 <a name="Contents"></a>  
 ## Tools Contents
-[Eraser Tool](Eraser)  
+[Eraser Tool](#Eraser)  
 [Arrow Tool](Tools#Arrow)  
 [Selection Tool](Tools#Selection)  
 [Paste Tool](Tools#Paste)  
