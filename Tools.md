@@ -11,15 +11,15 @@ Remember though, the tools will not be able to do anything if none of the 'Enabl
 <a name="Contents"></a>  
 ## Tools Contents
 [Eraser Tool](#Eraser)  
-[Arrow Tool](Tools#Arrow)  
-[Selection Tool](Tools#Selection)  
-[Paste Tool](Tools#Paste)  
-[Pencil Tool](Tools#Pencil)  
-[Brush Tool](Tools#Brush)  
-[Fill Tool](Tools#Fill)  
-[Spawn Point Tool](Tools#Spawn)  
-[Dungeon Point Tool](Tools#Dungeon)  
-[Sprite Placer Tool](Tools#Sprite)  
+[Arrow Tool](#Arrow)  
+[Selection Tool](#Selection)  
+[Paste Tool](#Paste)  
+[Pencil Tool](#Pencil)  
+[Brush Tool](#Brush)  
+[Fill Tool](#Fill)  
+[Spawn Point Tool](#Spawn)  
+[Dungeon Point Tool](#Dungeon)  
+[Sprite Placer Tool](#Sprite)  
 
 <a name="Eraser"></a>  
 ## Eraser Tool
