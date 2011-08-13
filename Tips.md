@@ -31,7 +31,7 @@ Check out the [Clipboard](Clipboard) page for precise information on how to use 
 
 ## <a name="Chests"></a> Using Chests
 
-Chests can be used to control progress in adventure maps. You can put down chests along a player's journey with better gear in as a reward for passing a trap/puzzle/maze.
+Chests can be used to control progress in adventure maps. You can put down chests along a player's journey with better gear in as a reward for passing a trap/puzzle/maze. To edit a chest right-click on it while the [arrow tool](Tools#Arrow) is selected.
 
 If the map requires that the pickaxe (and/or other tools) are thrown away you could use chests at puzzles with limited amount of blocks stored inside, requiring that the player must figure out how to use the blocks to beat the puzzle. Sand can be particularly useful in this case because of how it is affected by gravity. However, since the player would effectively only have one shot at trying to beat the puzzle it would probably be best if this puzzle was not required to be beaten to carry on with the adventure but would give a good reward if the succeeded in doing so.
 
