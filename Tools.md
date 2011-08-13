@@ -45,7 +45,7 @@ The arrow tool looks like an arrow cursor, the same as the one your used to usin
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Arrow_Tool.png]] & [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Arrow_Tool_Selected.png]]
 
-With the arrow tool selected it is impossible to make any accidental changes to the map. The arrow cursor which is displayed when using this tool can be easier to point at tiles with. This tool should also display no painting template. These properties make the arrow tool useful for getting information on individual tiles, which is displayed in the bottom left corner.
+With the arrow tool selected it is impossible to make any accidental changes to the map and it should only display a 1x1 template. This make the arrow tool useful for getting information from individual tiles, which is displayed in the bottom left corner.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Info_Bar.png]]
 
