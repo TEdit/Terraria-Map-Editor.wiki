@@ -1,6 +1,9 @@
-## Contents
+##<a name="Contents"></a> Contents
 
-## Replacing All Tiles Of One Type
+[Replacing All Tiles Of One Type](Tips#Replace)  
+
+
+## <a name="Replace"></a> Replacing All Tiles Of One Type
 
 You can use masks to easily replace all tiles of one type in your world. 
 
