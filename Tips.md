@@ -23,9 +23,11 @@ You may want to disable the undo function if you find the editor starts to slow 
 
 ## <a name="Schematics"></a> Using Schematics To Build
 
-You can use a [schematic pack](https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads) to load in many pieces of furniture facing different ways. You can then paste them from the [clipboard](Clipboard) to quickly build rooms and bases how you want them.
+You can use a [schematic pack](https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads) to load in many pieces of furniture facing different ways. You can then paste them from the Clipboard to quickly build rooms and bases how you want them.
 
 Other uses include artwork that can be re-pasted as seen fit to give an area a certain theme.
+
+Check out the [Clipboard](Clipboard) page for precise information on how to use schematics.
 
 ## <a name="Chests"></a> Using Chests
 
