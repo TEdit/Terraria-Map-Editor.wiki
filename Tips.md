@@ -25,9 +25,13 @@ You may want to disable the undo function if you find the editor starts to slow 
 
 You can use a [schematic pack](https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads) to load in many pieces of furniture facing different ways. You can then paste them from the [clipboard](Clipboard) to quickly build rooms and bases how you want them.
 
+Other uses include artwork that can be re-pasted as seen fit to give an area a certain theme.
+
 ## <a name="Chests"></a> Using Chests
 
-Chests can be used to control progress in adventure maps. You can put down chests along a player's journey with better gear in as a reward for passing a trap. If the map requires that the pickaxe (and/or other tools) are thrown away you could use chests at puzzles with limited amount of blocks that they must figure out how to use to beat the puzzle. Sand can be particularly useful in this case because of how it is affected by gravity.
+Chests can be used to control progress in adventure maps. You can put down chests along a player's journey with better gear in as a reward for passing a trap/puzzle/maze.
 
-In the recent 1.0.6 Terraria patch there are now locked chests! One way to use these in particular is to limit the selection of gear players start out with. You can do this by putting a golden key(s) in a starting chest, which is unlocked. Then you can put gear setups in locked golden chests, forcing the player to choose which chest(s) to open. Make sure you signpost what each chest is for though, unless they are meant to be a mystery!
+If the map requires that the pickaxe (and/or other tools) are thrown away you could use chests at puzzles with limited amount of blocks stored inside, requiring that the player must figure out how to use the blocks to beat the puzzle. Sand can be particularly useful in this case because of how it is affected by gravity. However, since the player would effectively only have one shot at trying to beat the puzzle it would probably be best if this puzzle was not required to be beaten to carry on with the adventure but would give a good reward if the succeeded in doing so.
+
+In the recent 1.0.6 Terraria patch there are now locked chests! One way to use these in particular is to limit the selection of gear players start out with (or carry on with at certain "checkpoints"). You can do this by putting a golden key(s) in an unlocked chest. Then you can put gear setups in locked golden chests, forcing the player to choose which chest(s) to open. Make sure you signpost what each chest is for though, unless they are meant to be a mystery!
 
