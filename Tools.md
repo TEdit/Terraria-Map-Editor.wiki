@@ -51,7 +51,7 @@ With the arrow tool selected it is impossible to make any accidental changes to 
 
 With the arrow tool selected you can also right-click on chests to not only find out what is inside them but to edit them too!
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Chest_Contents.png]]
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Chest_Editor.png]]
 
 You can also right-click on signs to do the same.
 
