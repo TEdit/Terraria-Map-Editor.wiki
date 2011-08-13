@@ -49,3 +49,7 @@ To zoom in or out of the map roll you mouse wheel. The zooming will occur at the
 To undo or redo an action use the common shortcuts, Ctrl+Z and Ctrl+Y respectively, or click the buttons at the top of the editor.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Undo_Redo.png]]
+
+You must have undo enabled if you want to be able to undo an action. By default this is enabled, however if you want to disable it you must uncheck the box. You may want to disable it if you are going to paint a really large area at one time because this can quickly fill up available memory and give you an area.
+
+[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Enable_Undo.png]]
