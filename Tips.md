@@ -50,7 +50,7 @@ _Large items, such as tables and beds, will revert to their pickup form when the
 _Mushrooms and Jungle plants will not grow in pots. If you attempt to place them in pots, the game reads it as an impossible locations and behaves accordingly._
 _Corals all require the squares directly left, right, and above to be absent on the tile layer (walls and fluids are okay, but nothing else). If there is anything in those squares other than walls or fluids, the game reads it as an impossible locations and behaves accordingly._
 
-_Vegetation is arranged by biome, Grass refers to the "forest" and "floating island" biomes. _
+_Vegetation is arranged by biome, Grass refers to the "forest" and "floating island" biomes._
 _The Schematics for Trees growing in grass is identical to that for trees growing in corruption and jungle, so these files are interchangable. However, mushroom trees require the correct files for their biome._
 _Further notes can be found in the vegetation folder._
 
