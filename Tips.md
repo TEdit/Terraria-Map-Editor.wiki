@@ -42,7 +42,7 @@ You can use a [schematic pack](https://github.com/BinaryConstruct/Terraria-Map-E
 
 Other uses include artwork that can be re-pasted as seen fit to give an area a certain theme.
 
-Kyphis's Readme:
+Kyphis' Readme:
 
 _Items placed in impossible locations with revert to their pick-up form when the map is loaded (ie trees flying in the air convert to wood)._
 _Large items, such as tables and beds, will revert to their pickup form when the map is loaded if a piece of their structure is missing/out of place (eg a table has 6 squares. If you only have 5 or fewer squares through accidental erasure or placing tiles over the top, when you load the map the table with be in position in pickup form)._
