@@ -19,6 +19,8 @@ The Tips page can be used to share any general tips with others on how to use th
      http://pastebin.com/  
 * Finally, create a ticket with a link to your error log here http://github.com/BinaryConstruct/Terraria-Map-Editor/issues
 
+[Back to Contents](#Contents)
+
 ## <a name="Replace"></a> Replacing All Tiles Of One Type
 
 You can use masks to easily replace all tiles of one type in your world. 
@@ -32,6 +34,8 @@ You can use masks to easily replace all tiles of one type in your world.
 
 You may want to disable the undo function if you find the editor starts to slow down or you get an out of memory error.
 
+[Back to Contents](#Contents)
+
 ## <a name="Schematics"></a> Using Schematics To Build
 
 You can use a [schematic pack](https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads) to load in many pieces of furniture facing different ways. You can then paste them from the Clipboard to quickly build rooms and bases how you want them.
@@ -39,6 +43,8 @@ You can use a [schematic pack](https://github.com/BinaryConstruct/Terraria-Map-E
 Other uses include artwork that can be re-pasted as seen fit to give an area a certain theme.
 
 Check out the [Clipboard](Clipboard) page for precise information on how to use schematics.
+
+[Back to Contents](#Contents)
 
 ## <a name="Chests"></a> Using Chests
 
@@ -48,3 +54,4 @@ If the map requires that the pickaxe (and/or other tools) are thrown away you co
 
 In the recent 1.0.6 Terraria patch there are now locked chests! One way to use these in particular is to limit the selection of gear players start out with (or carry on with at certain "checkpoints"). You can do this by putting a golden key(s) in an unlocked chest. Then you can put gear setups in locked golden chests, forcing the player to choose which chest(s) to open. Make sure you signpost what each chest is for though, unless they are meant to be a mystery!
 
+[Back to Contents](#Contents)
