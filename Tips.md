@@ -4,9 +4,20 @@ The Tips page can be used to share any general tips with others on how to use th
 
 ## <a name="Contents"></a> Contents
 
-[Replacing All Tiles Of One Type](Tips#Replace)  
-[Using Schematics To Build](Tips#Schematics)  
-[Using Chests](Tips#Chests)  
+[Troubleshooting](#Troubleshooting)
+[Replacing All Tiles Of One Type](#Replace)  
+[Using Schematics To Build](#Schematics)  
+[Using Chests](#Chests)  
+
+## <a name="Troubleshooting"></a> Troubleshooting
+
+* Check the file you downloaded is from http://github.com/BinaryConstruct/Terraria-Map-Editor/downloads
+* Be sure you extracted all the contents of the zip to a folder (it won't work unless you extract everything)
+* Be sure you have .Net 4.0 http://www.microsoft.com/download/en/details.aspx?id=17851
+* If it still doesn't work, copy the contents of "log.txt" (in the folder you extracted to) to one of these sites:  
+     http://gist.github.com/  
+     http://pastebin.com/  
+* Finally, create a ticket with a link to your error log here http://github.com/BinaryConstruct/Terraria-Map-Editor/issues
 
 ## <a name="Replace"></a> Replacing All Tiles Of One Type
 
