@@ -4,7 +4,7 @@ The Tips page can be used to share any general tips with others on how to use th
 
 ## <a name="Contents"></a> Contents
 
-[Troubleshooting](#Troubleshooting)
+[Troubleshooting](#Troubleshooting)  
 [Replacing All Tiles Of One Type](#Replace)  
 [Using Schematics To Build](#Schematics)  
 [Using Chests](#Chests)  
