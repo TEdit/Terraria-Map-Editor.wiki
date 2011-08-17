@@ -22,7 +22,7 @@ https://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryC
 === Want to help on development?
 Fork the master branch and create a pull request. Be sure to request merging into the "Master" branch. Read this for more info: http://help.github.com/pull-requests/.
 
-=== Issues? Crashes?
+=== Issues? [red]#Crashes#?
 If you have an issue or crash log, create a http://gist.github.com/[Gist] and link it in an http://github.com/BinaryConstruct/Terraria-Map-Editor/issues[issue].
 
 === Misc
