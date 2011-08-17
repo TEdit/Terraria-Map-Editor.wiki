@@ -52,10 +52,10 @@ The game backup files, worldname.bak, are not modified in any way by TEdit unles
 
 Of course, even with these backup procedures it is possible to lose your original world, however there should always be at least one valid world file at any given step. Here are some steps showing the process.
 
-Key:
-*''Italic indicates original file''
-*'''Boldindicates new world'''
-*'''''Bold/Italic indicates a new Terraria save'''''
+*Key
+**''Italic indicates original file''
+**'''Boldindicates new world'''
+**'''''Bold/Italic indicates a new Terraria save'''''
 
 *Before Editing
 **''.wld'', ''.bak'' (all files should be valid)
