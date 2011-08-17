@@ -1,7 +1,9 @@
 Welcome to the Terraria Map Editor (TEdit 2) wiki! 
 
 [[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
+
 [http://binaryconstruct.com/games/terraria/]
+
 == TEdit Wiki Navigation ==
 #[[Getting Started]]
 #[[Painting]]
