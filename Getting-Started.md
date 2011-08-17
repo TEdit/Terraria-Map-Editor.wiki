@@ -67,7 +67,7 @@ _.wld_, _.bak_ (all files should be valid)
 * Save in Terraria (Terraria will overwrite the .bak with the existing wld file)  
 _**.wld**_, **.bak**, **.bak.TEdit** (.wld saved from Terraria should be valid)  
 
-The new .wld file made when Terraria saves indicates that the "original" form of the world is gone, but you are left with a valid edited version of your world. If you want to restore the world to the original for before you made any edits, I recommend saving the .bak or first .TEdit file to a separate directory.
+The new .wld file made when Terraria saves indicates that the "original" form of the world is gone, but you are left with a valid edited version of your world (unless Terraria itself screwed up). If you want to restore the world to the original for before you made any edits, I recommend saving the .bak or first .TEdit file to a separate directory.
 
 Notes: If the world fails to open, the .bak should not be overwritten and should still be valid. The above assumes that all saves written by Terraria (game) are valid saves. To restore a backup, simply rename the file extension to .wld. 
 
