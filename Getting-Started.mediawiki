@@ -1,4 +1,4 @@
-[Home]
+[[Home]]
 
 These are the first steps you should take towards beginning your epic map editing journey.
 
