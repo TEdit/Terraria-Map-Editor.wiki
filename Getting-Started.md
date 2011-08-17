@@ -54,7 +54,7 @@ Of course, even with these backup procedures it is possible to lose your origina
 Key:
 **Bold indicates changed by TEdit saving**, _italic indicates original file_, _**bold and italic indicates a new Terraria save**_.
 
-* Before Editing
+* Before Editing  
 _.wld_, _.bak_ (all files should be valid)  
 * Open in TEdit  
 _.wld_, _.bak_ (all files should be valid)  
