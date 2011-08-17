@@ -17,7 +17,7 @@ Welcome to the Terraria Map Editor (TEdit 2) wiki!
 Fork the master branch and create a pull request. Be sure to request merging into the "Master" branch. Read this for more info: http://help.github.com/pull-requests/.
 
 == Issues? <span style="color:red;">Crashes</span> ? ==
-If you have an issue or crash log, create a http://gist.github.com/[Gist] and link it in an http://github.com/BinaryConstruct/Terraria-Map-Editor/issues[issue].
+If you have an issue or crash log, create a [http://gist.github.com/ Gist] and link it in an [http://github.com/BinaryConstruct/Terraria-Map-Editor/issues issue].
 
 == Misc ==
 The official forum thread for TEdit can be found at http://www.terrariaonline.com/threads/tedit-2-terraria-map-editor.35394/.
