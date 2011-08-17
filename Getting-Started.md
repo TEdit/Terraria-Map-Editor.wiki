@@ -35,7 +35,7 @@ Once you have edited your world click the Save World button to save the changes,
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Save.png]]
 
-Alternatively you can click the Save World As button and specify what you want the world to be saved as. This is useful for saving the world as a backup version, but remember to switch back to the original afterwards by reloading the original world (or resaving as the original).
+Alternatively you can click the Save World As button and specify what you want the world to be saved as.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Save_World_As.png]]
 
