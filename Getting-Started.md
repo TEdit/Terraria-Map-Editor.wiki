@@ -61,7 +61,7 @@ _.wld_, _.bak_ (all files should be valid)
 * Open in TEdit  
 _.wld_, _.bak_ (all files should be valid)  
 * Save in TEdit  
-**.wld**, _.bak_, _.bak.TEdit_ (.wld saved from Terraria and .bak.TEdit should be valid)  
+**.wld**, _.bak_, _.bak.TEdit_ (.bak saved from Terraria and .bak.TEdit should be valid)  
 * Save a second time, or more, in TEdit, (.wld is copied to .bak.TEdit instead of being overwritten)  
 **.wld**, _.bak_, **.bak.TEdit** (.bak saved from Terraria should be valid)  
 * Open in Terraria  
