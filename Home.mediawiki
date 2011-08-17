@@ -1,31 +1,25 @@
-Welcome to the TEdit Wiki
-=========================
-:Author: BinaryConstruct 
-:Revision: v1.0
-:Date: August 2011
+Welcome to the Terraria-Map-Editor (TEdit 2) wiki! 
 
 [[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
 
-Welcome to the Terraria-Map-Editor (TEdit 2) wiki! 
+== TEdit Wiki Contents ==
+#[[Getting Started]]
+#[[Painting]]
+#[[Masks]]
+#[[Tools]]
+#[[World Properties]]
+#[[Clipboard]]
+#[[Hotkeys]]
+#[[Tips]]
+#[https://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct|Current ToDo List]
 
-=== TEdit Wiki Contents
-[[Getting Started]] +
-[[Painting]] +
-[[Masks]] +
-[[Tools]] +
-[[World Properties]] +
-[[Clipboard]] +
-[[Hotkeys]] +
-[[Tips]] +
-https://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct[Current ToDo List]
-
-=== Want to help on development?
+== Want to help on development? ==
 Fork the master branch and create a pull request. Be sure to request merging into the "Master" branch. Read this for more info: http://help.github.com/pull-requests/.
 
-=== Issues? [red]#Crashes#?
+== Issues? <span style="color:red;">Crashes</span> ? ==
 If you have an issue or crash log, create a http://gist.github.com/[Gist] and link it in an http://github.com/BinaryConstruct/Terraria-Map-Editor/issues[issue].
 
-=== Misc
+== Misc ==
 The official forum thread for TEdit can be found at http://www.terrariaonline.com/threads/tedit-2-terraria-map-editor.35394/.
 
 
