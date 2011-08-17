@@ -11,7 +11,7 @@ Welcome to the Terraria Map Editor (TEdit 2) wiki!
 #[[Clipboard]]
 #[[Hotkeys]]
 #[[Tips]]
-#[https://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct|Current ToDo List]
+#[https://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct Current ToDo List]
 
 == Want to help on development? ==
 Fork the master branch and create a pull request. Be sure to request merging into the "Master" branch. Read this for more info: http://help.github.com/pull-requests/.
