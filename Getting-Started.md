@@ -55,17 +55,17 @@ Key:
 **Bold indicates changed by TEdit saving**, _italic indicates original file_, _**bold and italic indicates a new Terraria save**_.
 
 *Before Editing
-_.wld_, _.bak_ (all files should be valid)
-*Open in TEdit
-_.wld_, _.bak_ (all files should be valid)
-*Save in TEdit
-**.wld**, _.bak_, _.bak.TEdit_ (.wld saved from Terraria and .bak.TEdit should be valid)
-*Save a second time, or more, in TEdit, (.wld is copied to .bak.TEdit instead of being overwritten)
-**.wld**, _.bak_, **.bak.TEdit** (.bak saved from Terraria should be valid)
-*Open in Terraria
-**.wld**, _.bak_, **.bak.TEdit** (.bak saved from Terraria should be valid)
-*Save in Terraria (Terraria will overwrite the .bak with the existing wld file)
-_**.wld**_, **.bak**, **.bak.TEdit** (.wld saved from Terraria should be valid)
+_.wld_, _.bak_ (all files should be valid)  
+*Open in TEdit  
+_.wld_, _.bak_ (all files should be valid)  
+*Save in TEdit  
+**.wld**, _.bak_, _.bak.TEdit_ (.wld saved from Terraria and .bak.TEdit should be valid)  
+*Save a second time, or more, in TEdit, (.wld is copied to .bak.TEdit instead of being overwritten)  
+**.wld**, _.bak_, **.bak.TEdit** (.bak saved from Terraria should be valid)  
+*Open in Terraria  
+**.wld**, _.bak_, **.bak.TEdit** (.bak saved from Terraria should be valid)  
+*Save in Terraria (Terraria will overwrite the .bak with the existing wld file)  
+_**.wld**_, **.bak**, **.bak.TEdit** (.wld saved from Terraria should be valid)  
 
 The new .wld file made when Terraria saves indicates that the "original" form of the world is gone, but you are left with a valid edited version of your world. If you want to restore the world to the original for before you made any edits, I recommend saving the .bak or first .TEdit file to a separate directory.
 
