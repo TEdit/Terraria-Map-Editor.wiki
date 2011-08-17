@@ -4,15 +4,15 @@ Welcome to the Terraria-Map-Editor (TEdit 2) wiki!
 
 # TEdit Wiki Contents
 
-1. [[Getting Started]]
-1. [[Painting]]
-1. [[Masks]]
-1. [[Tools]]
-1. [[World Properties]]
-1. [[Clipboard]]
-1. [[Hotkeys]]
-1. [[Tips]]
-1. [Current ToDo List](https://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct)
+. [[Getting Started]]
+. [[Painting]]
+. [[Masks]]
+. [[Tools]]
+. [[World Properties]]
+. [[Clipboard]]
+. [[Hotkeys]]
+. [[Tips]]
+. [Current ToDo List](https://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct)
 
 
 ## Want to help on development?
