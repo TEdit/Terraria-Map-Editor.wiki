@@ -45,7 +45,7 @@ To make choosing the right world easier, you can rename any .wld file to the nam
 
 When using TEdit to save there should always be some version of your world available that has not been touched by TEdit (since you last played the map in Terraria). This means that if for some reason TEdit corrupted the map so it wont load in Terraria you should still have a usable backup. The .bak files are Terraria's backups and the .bak.TEdit files are TEdit's backups - therefore if you think TEdit has done something so your map will not start try replacing your .wld file with you .bak file (delete the .wld, copy the .bak, paste the .bak, rename copy to .wld).
 
-=== BC explains: ===
+=== Saving and Backups ===
 When you save from TEdit, instead of overwriting any files, it copies the existing file to worldname.bak.TEdit, then it saves the world as a new file (with the original file name or name chosen using save-as).
 
 The game backup files, worldname.bak, are not modified in any way by TEdit unless you explicitly open it or use save-as to replace it. In this case, the original worldname.wld file will not be modified.
@@ -53,21 +53,22 @@ The game backup files, worldname.bak, are not modified in any way by TEdit unles
 Of course, even with these backup procedures it is possible to lose your original world, however there should always be at least one valid world file at any given step. Here are some steps showing the process.
 
 Key:
-<span style="color:#FF0000">Red indicates new world</span>
-. blue indicates original file, green indicates a new Terraria save. 
-Before Editing
-.wld, .bak (all files should be valid)
-Open in TEdit
-.wld, .bak (all files should be valid)
-Save in TEdit
-.wld, .bak, .bak.TEdit (.wld saved from Terraria and .bak.TEdit should be valid)
-Save a second time, or more, in TEdit, (.wld is copied to .bak.TEdit instead of being overwritten)
-.wld, .bak, .bak.TEdit (.bak saved from Terraria should be valid)
-Open in Terraria
-.wld, .bak, .bak.TEdit (.bak saved from Terraria should be valid)
-Save in Terraria (Terraria will overwrite the .bak with the existing wld file)
-.wld, .bak, .bak.TEdit (.wld saved from Terraria should be valid)
+*''Italic indicates original file''
+*'''Boldindicates new world'''
+*'''''Bold/Italic indicates a new Terraria save'''''
 
+*Before Editing
+**''.wld'', ''.bak'' (all files should be valid)
+*Open in TEdit
+**''.wld'', ''.bak'' (all files should be valid)
+*Save in TEdit
+**'''.wld''', ''.bak'', ''.bak.TEdit'' (.wld saved from Terraria and .bak.TEdit should be valid)
+*Save a second time, or more, in TEdit, (.wld is copied to .bak.TEdit instead of being overwritten)
+**'''.wld''', ''.bak'', '''.bak.TEdit''' (.bak saved from Terraria should be valid)
+*Open in Terraria
+**'''.wld''', ''.bak'', '''.bak.TEdit''' (.bak saved from Terraria should be valid)
+*Save in Terraria (Terraria will overwrite the .bak with the existing wld file)
+**'''''.wld''''', '''.bak''', '''.bak.TEdit''' (.wld saved from Terraria should be valid)
 
 The new .wld file made when Terraria saves indicates that the "original" form of the world is gone, but you are left with a valid edited version of your world (unless Terraria itself screwed up). If you want to restore the world to the original for before you made any edits, I recommend saving the .bak or first .TEdit file to a separate directory.
 
