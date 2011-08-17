@@ -43,7 +43,7 @@ To make choosing the right world easier, you can rename any .wld file to the nam
 
 When using TEdit to save there should always be some version of your world available that has not been touched by TEdit (since you last played the map in Terraria). This means that if for some reason TEdit corrupted the map so it wont load in Terraria you should still have a usable backup. The .bak files are Terraria's backups and the .bak.TEdit files are TEdit's backups - therefore if you think TEdit has done something so your map will not start try replacing your .wld file with you .bak file (delete the .wld, copy the .bak, paste the .bak, rename copy to .wld).
 
-Binary explains:
+_Binary explains:_
 
 When you save from TEdit, instead of overwriting any files, it copies the existing file to worldname.bak.TEdit, then it saves the world as a new file (with the original file name or name chosen using save-as).
 
