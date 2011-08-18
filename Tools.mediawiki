@@ -1,5 +1,3 @@
-[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/ Back to Homepage]
-
 The tool section is located on the left, underneath the top section.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Tools.png]]
