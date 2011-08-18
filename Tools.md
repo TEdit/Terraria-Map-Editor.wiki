@@ -1,4 +1,4 @@
-[Back to Homepage](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
+[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/ Back to Homepage]
 
 The tool section is located on the left, underneath the top section.
 
@@ -7,22 +7,8 @@ The tool section is located on the left, underneath the top section.
 Tools are used to change the map in specific ways. To use the tools you must select them by clicking on their individual icons. When they are selected they will have a gold background.
 
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
-
-<a name="Contents"></a>  
-## Tools Contents
-[Eraser Tool](#Eraser)  
-[Arrow Tool](#Arrow)  
-[Selection Tool](#Selection)  
-[Paste Tool](#Paste)  
-[Pencil Tool](#Pencil)  
-[Brush Tool](#Brush)  
-[Fill Tool](#Fill)  
-[Spawn Point Tool](#Spawn)  
-[Dungeon Point Tool](#Dungeon)  
-[Sprite Placer Tool](#Sprite)  
-
-<a name="Eraser"></a>  
-## Eraser Tool
+ 
+== Eraser Tool ==
   
 Shortcut: {None}
 
@@ -33,11 +19,8 @@ This tool is located at the top middle and looks like a white and pink eraser.
 It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (like any other tool). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
 
 Because this tool is used in conjunction with the pencil and brush tool the mouse buttons will work the same; left-click free-form erasing, right-click horizontal erasing, left+right vertical erasing.
-
-[Back to Contents](Tools#Contents)
-
-<a name="Arrow"></a>  
-## Arrow Tool
+ 
+== Arrow Tool ==
 
 Shortcut: A
 
@@ -56,11 +39,8 @@ With the arrow tool selected you can also right-click on chests to not only find
 You can also right-click on signs to do the same.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Sign_Editor.png]]
-
-[Back to Contents](Tools#Contents)
-
-<a name="Selection"></a>  
-## Selection Tool
+  
+== Selection Tool ==
   
 Shortcut: S
 
@@ -78,10 +58,7 @@ While there is a selection rectangle present painting can only be done inside th
 
 This tool is also used to copy part of the map! To do this press Ctrl+C to copy anything within the selection area.
 
-[Back to Contents](Tools#Contents)
-
-<a name="Paste"></a>  
-## Paste Tool
+== Paste Tool ==
 
 Shortcut: Ctrl+Z
 
@@ -96,11 +73,8 @@ If you have copied something with selection tool you can paste it using the past
 Note that you copy everything you can see inside the selection area, including empty space. If your pasting template goes over tiles that already exist those tiles will become ghostly to show they will be replaced. You can see this in the picture.
 
 Lastly, you wont be able to select the paste tool if you haven't copied anything! Check out the [Clipboard](Clipboard) section for pasting history and imports (schematics).
-
-[Back to Contents](Tools#Contents)
-
-<a name="Pencil"></a>  
-## Pencil Tool
+ 
+== Pencil Tool ==
 
 Shortcut: E
 
@@ -114,10 +88,7 @@ The pencil tool paints only one tile at a time. This makes it exceptionally usef
 
 If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges and tunnels. If you hold down left **and** right-click at the same time you can draw vertical straight lines, useful for making vertical tunnels.
 
-[Back to Contents](Tools#Contents)
-
-<a name="Brush"></a>  
-## Brush Tool
+== Brush Tool ==
 
 Shortcut: B
 
@@ -147,10 +118,7 @@ Once this is enabled a border will be created on the inner edge of your template
 
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
 
-[Back to Contents](Tools#Contents)
-
-<a name="Fill"></a>  
-## Fill Tool
+== Fill Tool ==
 
 Shortcut: {None}
 
@@ -169,11 +137,8 @@ You can also use the selection tool to contain a fill action.
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Fill_Selection.png]]
 
 Tip: If you want to replace ALL the tiles in an area with one type of tile one way you can do this is to use the selection tool to select that area, press Delete to get rid of any tiles, then use the fill tool to fill that area in.
-
-[Back to Contents](Tools#Contents)
-
-<a name="Spawn"></a>  
-## Spawn Point Tool
+  
+== Spawn Point Tool ==
 
 Shortcut: {None}
 
@@ -187,10 +152,7 @@ This simply places the spawn point (where people first load up) to wherever you 
 
 This tool is useful if your town is not near the default spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
 
-[Back to Contents](Tools#Contents)
-
-<a name="Dungeon"></a>  
-## Dungeon Point Tool
+== Dungeon Point Tool ==
 
 Shortcut: {None}
 
@@ -203,14 +165,9 @@ This places the position that the 'Old Man' will patrol around. You may need to 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Dungeon_Point_Drawing.png]]
 
 This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
-
-[Back to Contents](Tools#Contents)
-
-<a name="Sprite"></a>  
-## Sprite Placer Tool
+ 
+== Sprite Placer Tool ==
 
 Shortcut: {None}
 
 The sprite placer tool doesn't really do anything at the moment. You can create chests with it but its more for testing purposes I believe. The icon will eventually be changed and everything about it will probably be changed so for now you might as well just ignore it!
-
-[Back to Contents](Tools#Contents)
