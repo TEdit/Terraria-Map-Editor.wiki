@@ -21,7 +21,6 @@ You can use masks to easily replace all tiles of one type in your world.
 # Zoom out
 # Swipe the brush across the map a few times and all tiles of the mask type will be replaced with the brush type/
 <br />
-
 You may want to disable the undo function if you find the editor starts to slow down or you get an out of memory error.
 
 == Using Schematics To Build ==
