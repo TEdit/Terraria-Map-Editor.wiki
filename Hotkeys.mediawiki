@@ -2,19 +2,19 @@ This is a list of hotkeys that may be useful to know.
 
 == General Usage ==
 
-Ctrl+C - Copy  
-Ctrl+V - Paste  
-Ctrl+Z - Undo  
-Ctrl+Y - Redo  
-Del - Delete contents of selection rectangle (much faster than eraser)  
+Ctrl+C - Copy<br />
+Ctrl+V - Paste<br />
+Ctrl+Z - Undo<br />
+Ctrl+Y - Redo<br />
+Del - Delete contents of selection rectangle (much faster than eraser)<br />
 
 == Tool Selection ==
 
-A - Arrow   
-S - Select   
-E - Pencil  
-B - Brush  
-P - Spawn Point   
-D - Dungeon Point   
+A - Arrow<br />
+S - Select<br />
+E - Pencil<br />
+B - Brush<br />
+P - Spawn Point<br />
+D - Dungeon Point<br />
   
   
