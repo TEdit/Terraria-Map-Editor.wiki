@@ -1,5 +1,3 @@
-[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/ Back to Homepage]
-
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Top_Section.png]]
 
 The terraria world is made up of background walls, tiles, liquids and sprites. Tiles can not share space with anything. Liquids and sprites can share space with each other. Background walls can share space with everything.
