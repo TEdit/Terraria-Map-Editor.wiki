@@ -7,9 +7,9 @@ The tool section is located on the left, underneath the top section.
 Tools are used to change the map in specific ways. To use the tools you must select them by clicking on their individual icons. When they are selected they will have a gold background.
 
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
- 
+
 == Eraser Tool ==
-  
+
 Shortcut: {None}
 
 This tool is located at the top middle and looks like a white and pink eraser.
@@ -19,7 +19,7 @@ This tool is located at the top middle and looks like a white and pink eraser.
 It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (like any other tool). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
 
 Because this tool is used in conjunction with the pencil and brush tool the mouse buttons will work the same; left-click free-form erasing, right-click horizontal erasing, left+right vertical erasing.
- 
+
 == Arrow Tool ==
 
 Shortcut: A
@@ -39,9 +39,9 @@ With the arrow tool selected you can also right-click on chests to not only find
 You can also right-click on signs to do the same.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Sign_Editor.png]]
-  
+
 == Selection Tool ==
-  
+
 Shortcut: S
 
 The selection tool looks like a blue square. 
@@ -73,7 +73,7 @@ If you have copied something with selection tool you can paste it using the past
 Note that you copy everything you can see inside the selection area, including empty space. If your pasting template goes over tiles that already exist those tiles will become ghostly to show they will be replaced. You can see this in the picture.
 
 Lastly, you wont be able to select the paste tool if you haven't copied anything! Check out the [Clipboard](Clipboard) section for pasting history and imports (schematics).
- 
+
 == Pencil Tool ==
 
 Shortcut: E
@@ -137,7 +137,7 @@ You can also use the selection tool to contain a fill action.
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Fill_Selection.png]]
 
 Tip: If you want to replace ALL the tiles in an area with one type of tile one way you can do this is to use the selection tool to select that area, press Delete to get rid of any tiles, then use the fill tool to fill that area in.
-  
+
 == Spawn Point Tool ==
 
 Shortcut: {None}
@@ -165,7 +165,7 @@ This places the position that the 'Old Man' will patrol around. You may need to 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Dungeon_Point_Drawing.png]]
 
 This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
- 
+
 == Sprite Placer Tool ==
 
 Shortcut: {None}
