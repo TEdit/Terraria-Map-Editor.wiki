@@ -1,24 +1,25 @@
-[Back to Homepage](https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/)
-
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Clipboard_Empty.png]]
 
 Note: If you do not see the clipboard (located on the right-hand side of the editor) you may have to click the utilities button (also located on the right) to make it 'pop out'.
 
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Utilities_Button.png]]
 
-## Empty Clipboard
+== Empty Clipboard ==
+
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Empty_Clipboard.png]]
 
 This button removes all loaded schematics. Handy!
 
-## Import Schematic
+== Import Schematic ==
+
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Import_Schematic.png]]
 
 By clicking the Import Schematic button you can load up schematics you have made permanent copies of. Once you have clicked the button just navigate to where you put the .TEditSch file(s). You can load multiple schematics into the clipboard at the same time if you want.
 
-If you are looking for schematic packs try the [download section](https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads) - Kyphis has made a great schematic pack full of sprites for you to use!
+If you are looking for schematic packs try the [https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads download section] - Kyphis has made a great schematic pack full of sprites for you to use!
 
-## Schematic Viewing Area
+== Schematic Viewing Area ==
+
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Clipboard_Loaded.png]]
 
 Schematics are stored here temporarily when you press Ctrl+C while using the selection tool. 
