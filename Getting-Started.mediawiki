@@ -74,8 +74,10 @@ Of course, even with these backup procedures it is possible to lose your origina
 <br />
 The new .wld file made when Terraria saves indicates that the "original" form of the world is gone, but you are left with a valid edited version of your world (unless Terraria itself screwed up). If you want to restore the world to the original for before you made any edits, I recommend saving the .bak or first .TEdit file to a separate directory.
 
-Notes: If the world fails to open, the .bak should not be overwritten and should still be valid. The above assumes that all saves written by Terraria (game) are valid saves. To restore a backup, simply rename the file extension to .wld. 
+Notes: If the world fails to open, the .bak should not be overwritten and should still be valid. The above assumes that all saves written by Terraria (game) are valid saves. To restore a backup, simply rename the file extension to .wld.
+
 == Using the Editor ==
+
 To pan (move around) the view of your world use the scrollbars located at the bottom and side or hold down the middle-mouse button and move your mouse around. Alternatively, you can click on the minimap/navigator in the bottom right corner.
 
 To zoom in or out of the map roll you mouse wheel. The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display. You can also set the zoom level in the box located in the bottom left corner of the editor.
