@@ -5,6 +5,7 @@
 The terraria world is made up of background walls, tiles, liquids and sprites. Tiles can not share space with anything. Liquids and sprites can share space with each other. Background walls can share space with everything.
 
 == Background Walls ==
+
 Background walls are the walls that are present in the background of a house, dungeon, or in the dirt layer above the surface (>0ft). For a house to be considered a house (for npcs to move in, to stop mob spawns, and to set a bed) [http://wiki.terrariaonline.com/Wall certain background walls] must be present. Background walls share space with everything.
 
 In order to begin painting background walls the 'Enable Painting Walls' checkbox must be checked (enabled). This means it must have a tick in it. You can do this by clicking on the checkbox or the label itself to the right of the checkbox.
@@ -16,6 +17,7 @@ Once you have enabled wall painting you can then choose the type of background w
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Wall_Choice.png]]
 
 == Tiles ==
+
 Tiles are the solid blocks that make up the world. They can not share space with anything other than a background wall.
 
 As with walls, you must enable painting in order to paint tiles and this is done in the exact same way i.e. by checking the checkbox. You can also choose the tile type, again the same as wall choosing. Tile painting overrides liquid painting.
@@ -23,6 +25,7 @@ As with walls, you must enable painting in order to paint tiles and this is done
 [[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Enable_Painting_Tiles.png]]
 
 == Liquids ==
+
 In the editor you can place liquids anywhere there is not a tile and they will stay there. However, once you load up the map in the game they will adhere to gravity and fall down if they can. If you want them to stay where you placed them in the editor you must contain them there.
 
 Like before, liquids must be enabled to be painted. You can choose water or lava by clicking on the name of the liquid you want to paint or the radio button next to it. 
@@ -36,6 +39,7 @@ Liquids can only be painted where there are no tiles. Liquids will draw over oth
 If tile painting is enabled it will override the liquid painting, i.e. you will paint the tile and not the liquid. To paint the liquid you **must** uncheck the 'Enable Tile Painting' checkbox. 
 
 == Sprites ==
+
 A sprite is an object in the game that you can usually walk through, like tables and chairs. They can also share space with a liquid, commonly seen with underwater chests. Currently sprite painting has not been fully implemented. Check the TODO list for information on when this will occur. Some sprites may currently be in the tile list instead, but you will not be able to paint liquids with them as you would normally with a sprite.
 
 If you download a schematic package you should be able to import and paste sprites from that. These packages should be available in the download section. You can paste them using the [Clipboard Clipboard].
