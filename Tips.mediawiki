@@ -50,7 +50,7 @@ Kyphis' Readme:
 
 ''All items are provided without a wall behind them, or any liquids. Keep this in mind when building structures and the like (ie place wall after placing these schematics; lava on Fireblossoms to make them bloom, etc)''
 
-Check out the [Clipboard Clipboard] page for precise information on how to load and paste schematics.
+Check out the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Clipboard Clipboard] page for precise information on how to load and paste schematics.
 
 == Using Chests ==
 
