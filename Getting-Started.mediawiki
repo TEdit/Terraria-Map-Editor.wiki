@@ -3,17 +3,22 @@ These are the first steps you should take towards beginning your epic map editin
 '''''Warning: Back-up your files before you edit anything!'''''
 
 == Downloading TEdit ==
+The latest downloads, content files and schematics can be found here:
+[[http://binaryconstruct.com/games/tedit]]
 
-You can download the editor from [[https://github.com/BinaryConstruct/Terraria-Map-Editor]] and selecting Downloads (near the top, on the right), or from [[https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads]]. Please choose the latest package available, which should be located at the top of the list.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Download_Package.png]]
-
-The download is a .zip file, so you need to be able to open .zip files. You also need .Net Framework 4.0 installed on your computer. Check out Microsoft if you do not have this: http://www.microsoft.com/download/en/details.aspx?id=17851.
+For additional downloads and previous versions see GitHub downloads:
+[[https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads]]
 
 Once you have downloaded the TEdit zipfile, open it up and extract the contents to somewhere you will be able to easily find.
 
-Note to developers, you can download the source file by clicking on one of the buttons instead:
+To install TEdit, simply download the latest version and unzip all contents to the directory of your choice. You can then run the program by starting tedit.exe.
 
+Additional files such as the Tile Colors and Item Lists should be placed in the same folder as tedit.txt and replace any previous versions of these files. The schematic pack works best in a subfolder of your savegame Worlds e.g. User\My Documents\My Games\Terraria\Worlds\Schematics.
+
+You also need .Net Framework 4.0 installed on your computer. Check out Microsoft if you do not have this: 
+[[http://www.microsoft.com/download/en/details.aspx?id=17851]].
+
+Note to developers, you can download the source file by clicking on one of the buttons instead:
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Download_Source.png]]
 
 == Loading up the Editor ==
