@@ -1,4 +1,4 @@
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Top_Section.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Top_Section.png]]
 
 The terraria world is made up of background walls, tiles, liquids and sprites. Tiles can not share space with anything. Liquids and sprites can share space with each other. Background walls can share space with everything.
 
@@ -8,11 +8,11 @@ Background walls are the walls that are present in the background of a house, du
 
 In order to begin painting background walls the 'Enable Painting Walls' checkbox must be checked (enabled). This means it must have a tick in it. You can do this by clicking on the checkbox or the label itself to the right of the checkbox.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Enable_Painting_Walls.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Painting_Walls.png]]
 
 Once you have enabled wall painting you can then choose the type of background wall you want to paint. To do this click on the name of the currently chosen wall or the arrow next to it. This will bring up a list of walls that you can choose from by clicking on the wall type you want.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Wall_Choice.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Wall_Choice.png]]
 
 == Tiles ==
 
@@ -20,7 +20,7 @@ Tiles are the solid blocks that make up the world. They can not share space with
 
 As with walls, you must enable painting in order to paint tiles and this is done in the exact same way i.e. by checking the checkbox. You can also choose the tile type, again the same as wall choosing. Tile painting overrides liquid painting.
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Enable_Painting_Tiles.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Painting_Tiles.png]]
 
 == Liquids ==
 
@@ -28,11 +28,11 @@ In the editor you can place liquids anywhere there is not a tile and they will s
 
 Like before, liquids must be enabled to be painted. You can choose water or lava by clicking on the name of the liquid you want to paint or the radio button next to it. 
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Enable_Painting_Liquids.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Painting_Liquids.png]]
 
 Liquids can only be painted where there are no tiles. Liquids will draw over other liquids. Note how in this picture the tiles have not been changed when painted over with liquids:
 
-[[http://www.binaryconstruct.com/teditwiki/Wiki_Pictures/TEdit_Liquid_Painting.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Liquid_Painting.png]]
 
 If tile painting is enabled it will override the liquid painting, i.e. you will paint the tile and not the liquid. To paint the liquid you **must** uncheck the 'Enable Tile Painting' checkbox. 
 
