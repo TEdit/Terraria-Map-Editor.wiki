@@ -3,10 +3,10 @@ These are the first steps you should take towards beginning your epic map editin
 '''''Warning: Back-up your files before you edit anything!'''''
 
 == Downloading TEdit ==
-The latest downloads, content files and schematics can be found here:
+The latest downloads, content files and schematics can be found here:<br />
 [[http://binaryconstruct.com/games/tedit]]
 
-For additional downloads and previous versions see GitHub downloads:
+For additional downloads and previous versions see GitHub downloads:<br />
 [[https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads]]
 
 Once you have downloaded the TEdit zipfile, open it up and extract the contents to somewhere you will be able to easily find.
@@ -15,10 +15,10 @@ To install TEdit, simply download the latest version and unzip all contents to t
 
 Additional files such as the Tile Colors and Item Lists should be placed in the same folder as tedit.txt and replace any previous versions of these files. The schematic pack works best in a subfolder of your savegame Worlds e.g. User\My Documents\My Games\Terraria\Worlds\Schematics.
 
-You also need .Net Framework 4.0 installed on your computer. Check out Microsoft if you do not have this: 
+You also need .Net Framework 4.0 installed on your computer. Check out Microsoft if you do not have this:<br />
 [[http://www.microsoft.com/download/en/details.aspx?id=17851]].
 
-Note to developers, you can download the source file by clicking on one of the buttons instead:
+Note to developers, you can download the source file by clicking on one of the buttons instead:<br />
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Download_Source.png]]
 
 == Loading up the Editor ==
