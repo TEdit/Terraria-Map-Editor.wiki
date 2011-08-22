@@ -18,7 +18,7 @@ Additional files such as the Tile Colors and Item Lists should be placed in the 
 You also need .Net Framework 4.0 installed on your computer. Check out Microsoft if you do not have this:<br />
 [[http://www.microsoft.com/download/en/details.aspx?id=17851]].
 
-Note to developers, you can download the source file by clicking on one of the buttons instead:<br />
+Note to developers, you can download the source file by clicking on one of the buttons shown instead:<br />
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Download_Source.png]]
 
 == Loading up the Editor ==
