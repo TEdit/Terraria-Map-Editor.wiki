@@ -4,6 +4,9 @@ Author: [http://binaryconstruct.com/games/terraria/ BinaryConstruct]
 
 [[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
 
+== Downloading TEdit ==
+The latest downloads, content files and schematics can be found here:<br />
+[[http://binaryconstruct.com/games/tedit]]
 
 == TEdit Wiki Navigation ==
 #[[Getting Started]]
