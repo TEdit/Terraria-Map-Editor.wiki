@@ -88,6 +88,6 @@ To undo or redo an action use the common shortcuts, Ctrl+Z and Ctrl+Y respective
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Undo_Redo.png]]
 
-You must have undo enabled if you want to be able to undo an action. By default this is enabled, however if you want to disable it you must uncheck the box. You may want to disable it if you are going to paint a really large area at one time because this can quickly fill up available memory and give you an area.
+You must have undo enabled if you want to be able to undo an action. By default this is enabled, however if you want to disable it you must uncheck the box. You may want to disable it if you are going to paint a really large area all in one mouse-drag because this can quickly fill up available memory and give you an error.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Undo.png]]
