@@ -50,16 +50,16 @@ When using TEdit to save there should always be some version of your world avail
 
 === Saving and Backups ===
 
-When you save from TEdit, instead of overwriting any files, it copies the existing file to worldname.bak.TEdit, then it saves the world as a new file (with the original file name or name chosen using save-as).
+When you save from TEdit, before overwriting any files, it copies the existing worldname.wld file to worldname.bak.TEdit. Once the TEdit backup has been made it will then overwrite the original.
 
-The game backup files, worldname.bak, are not modified in any way by TEdit unless you explicitly open it or use save-as to replace it. In this case, the original worldname.wld file will not be modified.
+Terraria's own backup files, worldname.bak, are not modified in any way by TEdit (unless you explicitly go about doing so by renaming it to .wld).
 
 Of course, even with these backup procedures it is possible to lose your original world, however there should always be at least one valid world file at any given step. Here are some steps showing the process.
 
 *Key
 **''Italic indicates a non-edited file''
 **'''Bold indicates an edited file'''
-**<U>Underline indicates a new Terraria-edited file</U>
+**<U>Underline indicates a file re-saved via Terraria</U>
 
 *Before Editing
 **''.wld'', ''.bak'' (all files should be valid)
