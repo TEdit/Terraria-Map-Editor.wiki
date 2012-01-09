@@ -2,6 +2,12 @@
 
 File Format: 24 bit PNG Image
 
+==Examples==
+False Color
+[[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/gh-pages/images/wiki/FalseColor.png]]
+Real Color
+[[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/gh-pages/images/wiki/RealColor.png]]
+
 False color png uses color channels to store tile data, so you can add liquid, walls, wires etc.
 Note, the importer will ignored sprite tile ids and other tile ids that require UV coordinates.
 
