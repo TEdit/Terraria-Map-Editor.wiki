@@ -13,10 +13,10 @@ Channel Data:
 
 ==Alpha Channel==
 Alpha channel is used to store tile flags, e.g. is active (there is a brick here), is lava, and has wire. The bitmask for the alpha byte is as follows:
-0x80 (10000000) = Always on, so you can see stuff
-0x40 (01000000) = IsActive (tile has a brick)
-0x20 (00100000) = IsLava
-0x10 (00010000) = Has Wire
+*0x80 (10000000) = Always on, so you can see stuff
+*0x40 (01000000) = IsActive (tile has a brick)
+*0x20 (00100000) = IsLava
+*0x10 (00010000) = Has Wire
 
 ===Alpha Values===
 {|
