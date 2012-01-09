@@ -49,7 +49,7 @@ Alpha channel is used to store tile flags, e.g. is active (there is a brick here
 | 11010000 || 208 
 | 
 |-
-| X || X || X || 11110000|| 240 
+| X || X || X || 11110000 || 240 
 |
 |-
 |
