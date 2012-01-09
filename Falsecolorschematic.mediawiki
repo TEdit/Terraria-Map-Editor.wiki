@@ -1,5 +1,7 @@
 =False Color Schematics=
 
+File Format: 24 bit PNG Image
+
 False color png uses color channels to store tile data, so you can add liquid, walls, wires etc.
 Note, the importer will ignored sprite tile ids and other tile ids that require UV coordinates.
 
