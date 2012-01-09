@@ -24,7 +24,7 @@ Alpha channel is used to store tile flags, e.g. is active (there is a brick here
 |-
 | &nbsp;||&nbsp;||&nbsp;|| 10000000|| 128||&nbsp;
 |-
-| X||&nbsp;||&nbsp;|| 11000000|| 192||&nbsp;
+| 'X'||&nbsp;||&nbsp;|| 11000000|| 192||&nbsp;
 |-
 | X|| X||&nbsp;|| 11100000|| 224|| Probably not common, most bricks remove liquid
 |-
