@@ -9,12 +9,14 @@ The latest downloads, content files and schematics can be found here:<br />
 [[http://binaryconstruct.com/games/tedit]]
 
 == TEdit Wiki Navigation ==
+#[[Install]]
 #[[Getting Started]]
 #[[Painting]]
 #[[Masks]]
 #[[Tools]]
 #[[World Properties]]
 #[[Clipboard]]
+#[[False Color Schematic]]
 #[[Hotkeys]]
 #[[Tips]]
 #[http://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct Current ToDo List]
