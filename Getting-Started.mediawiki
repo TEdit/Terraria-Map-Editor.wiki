@@ -3,24 +3,18 @@ These are the first steps you should take towards beginning your epic map editin
 '''''Warning: Back-up your files before you edit anything!'''''
 
 == Downloading TEdit ==
-The latest downloads, content files and schematics can be found here:<br />
-[[http://binaryconstruct.com/games/tedit]]
-
-For additional downloads and previous versions see GitHub downloads:<br />
+The latest downloads can be found here:<br />
 [[https://github.com/BinaryConstruct/Terraria-Map-Editor/downloads]]
 
-Once you have downloaded the TEdit zipfile, open it up and extract the contents to somewhere you will be able to easily find.
+You will want to select the TEdit_x.x.xxxxx.xxxx.zip located at the top of the "Download Packages" list. Do not click on the buttons at the top (Download as zip & Download as tar.gz) as these are the source files.
 
-To install TEdit, simply download the latest version and unzip all contents to the directory of your choice. You can then run the program by starting tedit.exe.
+Once you have downloaded the TEdit zipfile, open it up and extract all of the contents to somewhere you will be able to easily find.
 
-Additional files such as the Tile Colors and Item Lists should be placed in the same folder as tedit.txt and replace any previous versions of these files. The schematic pack works best in a subfolder of your savegame Worlds e.g. User\My Documents\My Games\Terraria\Worlds\Schematics.
-
-You also need .Net Framework 4.0 installed on your computer. Check out Microsoft if you do not have this:<br />
-[[http://www.microsoft.com/download/en/details.aspx?id=17851]].
+Check out the install page for the requirements here: [[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Install]]
 
 == Loading up the Editor ==
 
-To load up the editor, navigate to where you extracted it and double-click on the TEdit application (it should have a custom icon which looks different from the rest).
+To load up the editor, navigate to where you extracted it and double-click on the TEdit application - TEditXna.exe (it should have a custom icon which looks different from the rest).
 
 The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view, other internet browsers can probably do this too but may use different key combinations):
 
