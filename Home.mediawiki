@@ -1,8 +1,12 @@
 Welcome to the Terraria Map Editor (TEdit 2) wiki! 
 
-This wiki is maintained by Aimeryan and BinaryConstruct.
+== Project Contributors ==
 
-The TEdit author is [http://binaryconstruct.com/games/terraria/ BinaryConstruct].
+[http://binaryconstruct.com/games/terraria/ BinaryConstruct] - Developer<br />
+Aimeryan - Wiki<br />
+Kyphis - Schematics<br />
+SineSwiper - Xml Settings<br />
+Ahamling27 - Support and Promotion
 
 [[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
 
