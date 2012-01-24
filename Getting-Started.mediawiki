@@ -20,35 +20,43 @@ The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit2.7.1_RC3.png]]
 
-== Open and Save Worlds ==
+== Create, Open and Save Worlds ==
 
-To start using the editor you must first select a world to edit. This can be done by clicking the Load World button in the top left corner. 
+To start using the editor you must first select a world to edit. If you do not have any worlds and need to create one, or simply want a world Terraria has not made, this can be done by clicking on "File" on the menu bar in the top-left corner and then clicking on "New". Alternatively, you can use the "New" button located on the toolbar. There is no current hotkey for this function, but it will likely be "Ctrl + N" if implemented.
+
+**Images**
+
+You can also open worlds you already have by clicking "Open" (located in the same way). You could also use the hotkey "Ctrl + O".
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Load.png]]
 
-The location terraria saves the worlds to might be different for different operating systems, but for Windows 7 it should be C:\Users\YOURNAME\Documents\My Games\Terraria\Worlds. The editor is currently able to open .wld files.
+**Image**
 
-Once you have edited your world click the Save World button to save the changes, located next to the Load World button.
+The location Terraria saves the worlds to might be different for different operating systems, but for Windows 7 it should be C:\Users\YOURNAME\Documents\My Games\Terraria\Worlds. The editor is currently able to open .wld, .bak and .TEdit files.
+
+**Image**
+
+Once you have finished editing your world click on "Save" (located the same way as New and Open) to save the changes. There is a hotkey for this also, "Ctrl + S".
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Save.png]]
 
-Alternatively you can click the Save World As button and specify what you want the world to be saved as.
+Alternatively, you can use "Save As" to specify what you want filename and type you want the world saved as.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Save_World_As.png]]
 
-To make choosing the right world easier, you can rename any .wld file to the name of your world (or to anything else you so choose as long as it uses standard lettering and numbers). Remember to keep the file extension as a .wld file though.
+To make choosing the right world easier, you can change the filename of your world to something that you will recognise - Terraria will still find and load it fine. Remember to keep the file extension (.wld, .bak, etc) the same though.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Worlds.png]]
 
-When using TEdit to save there should always be some version of your world available that has not been touched by TEdit (since you last played the map in Terraria). This means that if for some reason TEdit corrupted the map so it wont load in Terraria you should still have a usable backup. The .bak files are Terraria's backups and the .bak.TEdit files are TEdit's backups - therefore if you think TEdit has done something so your map will not start try replacing your .wld file with your .bak file (delete the .wld, copy the .bak, paste the .bak, rename copy to .wld).
-
 === Saving and Backups ===
 
-When you save from TEdit, before overwriting any files, it copies the existing worldname.wld file to worldname.bak.TEdit. Once the TEdit backup has been made it will then overwrite the original.
+When using TEdit to save there should always be some version of your world available that has not been touched by TEdit (since you last played the map in Terraria). This means that if for some reason TEdit corrupted the map so it wont load in Terraria you should still have a usable backup. The .bak files are Terraria's backups and the .TEdit files are TEdit's backups - therefore if you think TEdit has done something so your map will not start try replacing your .wld file with your .bak file.
 
-Terraria's own backup files, worldname.bak, are not modified in any way by TEdit (unless you explicitly go about doing so by renaming it to .wld).
+When you save from TEdit, before overwriting any files, it copies the existing ''worldname''.wld file to ''worldname''.TEdit. Once the TEdit backup has been made it will then overwrite the original.
 
-Of course, even with these backup procedures it is possible to lose your original world, however there should always be at least one valid world file at any given step. Here are some steps showing the process.
+Terraria's own backup files, worldname.wld.bak, are not modified in any way by TEdit (unless you explicitly go about doing so by loading up the .bak in TEdit and saving).
+
+Here are some steps showing the process.
 
 *Key
 **''Italic indicates a non-edited file''
@@ -60,28 +68,20 @@ Of course, even with these backup procedures it is possible to lose your origina
 *Open in TEdit
 **''.wld'', ''.bak'' (all files should be valid)
 *Save in TEdit
-**'''.wld''', ''.bak'', ''.bak.TEdit'' (.bak saved from Terraria and .bak.TEdit should be valid)
-*Save a second time, or more, in TEdit, (.wld is copied to .bak.TEdit instead of being overwritten)
-**'''.wld''', ''.bak'', '''.bak.TEdit''' (.bak saved from Terraria should be valid)
+**'''.wld''', ''.bak'', ''.TEdit'' (.bak saved from Terraria and .TEdit should be valid for the rest of the steps unless you save again)
+*Save a second time, or more, in TEdit
+**'''.wld''', ''.bak'', '''.TEdit''' (.bak saved from Terraria should be valid)
 *Open in Terraria
-**'''.wld''', ''.bak'', '''.bak.TEdit''' (If you are able open the .wld file it is valid, .bak should be valid either way)
+**'''.wld''', ''.bak'', '''.TEdit''' (If you are able open the .wld file it is valid, .bak should be valid either way)
 *Save in Terraria (Terraria will overwrite the .bak with the pre-save .wld file)
-**<U>.wld</U>, '''.bak''', '''.bak.TEdit''' (.wld saved from Terraria should be valid, .bak should be valid as well since the pre-save .wld must have been valid)
+**<U>.wld</U>, '''.bak''', '''.TEdit''' (.wld saved from Terraria should be valid, .bak should be valid as well since the pre-save .wld must have been valid)
 <br />
-The new .wld file made when Terraria saves indicates that the "original" form of the world is gone, but you are left with a valid edited version of your world (unless Terraria itself screwed up). If you want to restore the world to the original for before you made any edits, I recommend saving the .bak or first .TEdit file to a separate directory.
+The new .wld file made when '''Terraria''' saves should be a new valid version of your world (unless Terraria itself screwed up), thus re-starting the saving/backup loop. If you want to restore the world to the very original before you made any edits (in TEdit or Terraria), I recommend making a copy of the file before doing any editting and putting it in a separate directory.
 
-Notes: If the world fails to open, the .bak should not be overwritten and should still be valid. The above assumes that all saves written by Terraria (game) are valid saves. To restore a backup, simply rename the file extension to .wld.
+Note: If the world fails to open, the .bak should still be valid. The above assumes that all saves written by Terraria (game) are valid saves. To restore a backup, simply rename the file extension to .wld.
 
-== Using the Editor ==
+== Moving around in the Editor ==
 
-To pan (move around) the view of your world use the scrollbars located at the bottom and side or hold down the middle-mouse button and move your mouse around. Alternatively, you can click on the minimap/navigator in the bottom right corner.
+To pan (move around) the view of your world use the scrollbars located at the bottom and side, or hold down the middle-mouse button and move your mouse around, or use the arrow keys. Alternatively, you can click on the minimap/navigator (when released).
 
-To zoom in or out of the map roll you mouse wheel. The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display. You can also set the zoom level in the box located in the bottom left corner of the editor.
-
-To undo or redo an action use the common shortcuts, Ctrl+Z and Ctrl+Y respectively, or click the buttons at the top of the editor.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Undo_Redo.png]]
-
-You must have undo enabled if you want to be able to undo an action. By default this is enabled, however if you want to disable it you must uncheck the box. You may want to disable it if you are going to paint a really large area all in one mouse-drag because this can quickly fill up available memory and give you an error.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Undo.png]]
+To zoom in or out of the map roll you mouse wheel. The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display. You can also set the zoom level in the box located in the bottom-left corner of the editor.
