@@ -16,7 +16,9 @@ Check out the install page for the requirements here: [[https://github.com/Binar
 
 To load up the editor, navigate to where you extracted it and double-click on the TEdit application - TEditXna.exe (it should have a custom icon which looks different from the rest).
 
-The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view, other internet browsers can probably do this too but may use different key combinations):
+**Image**
+
+The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view, other internet browsers can probably do this too but may use different hotkeys):
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit2.7.1_RC3.png]]
 
