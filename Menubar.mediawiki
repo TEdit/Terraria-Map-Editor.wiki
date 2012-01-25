@@ -43,3 +43,13 @@ Show Walls, Tiles, Liquids, and Wires functions can be toggled to display or hid
 Show Points can be toggled to show or hide points. Points are explained on [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/The-Building-Blocks-of-Terraria The Building Blocks of Terraria] page.
 
 == Plugins ==
+
+The plugins menu will likely grow over time as new plugins are developed. Currently, the plugins that come with the program are the Settle Sand plugin and the Simple Ore Generator plugin.
+
+The Settle Sand plugin will basically settle sand. That is, the plugin will make sand "fall" to the lowerest piece of empty space below it, as it would normally in Terraria.
+
+The Simple Ore Generator plugin creates random ore deposits throughout your world. Unfortunately I don't know how exactly it works or if it has any validty checks. Probably best used before you start building your own things (or make a copy of your creations just in case).
+
+== Help ==
+
+The help menu has links for the wiki, updating, and such. The links do not work at the time of writing this so I can't really say anything more about the help menu at this time.
