@@ -6,18 +6,6 @@ Tools are used to change the map in specific ways. To use the tools you must sel
 
 Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
 
-== Eraser Tool ==
-
-Shortcut: {None}
-
-This tool is located at the top middle and looks like a white and pink eraser.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Eraser.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Eraser_Selected.png]]
-
-It removes tiles, walls, and liquids but only if the 'Enable Painting' checkboxes are checked (like any other tool). Another way to think of it, you are 'painting' empty space. This tool can be toggled on or off and is used in conjunction with the other tools.
-
-Because this tool is used in conjunction with the pencil and brush tool the mouse buttons will work the same; left-click free-form erasing, right-click horizontal erasing, left+right vertical erasing.
-
 == Arrow Tool ==
 
 Shortcut: A
