@@ -22,34 +22,6 @@ The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit2.7.1_RC3.png]]
 
-== Create, Open and Save Worlds ==
-
-To start using the editor you must first select a world to edit. If you do not have any worlds and need to create one, or simply want a world Terraria has not made, this can be done by clicking on "File" on the menu bar in the top-left corner and then clicking on "New". Alternatively, you can use the "New" button located on the toolbar. There is no current shortcut for this function, but it will likely be "Ctrl + N" if implemented.
-
-**Images**
-
-You can also open worlds you already have by clicking "Open" (located in the same way). You could also use the shortcut "Ctrl + O".
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Load.png]]
-
-**Image**
-
-The location Terraria saves the worlds to might be different for different operating systems, but for Windows 7 it should be C:\Users\YOURNAME\Documents\My Games\Terraria\Worlds. The editor is currently able to open .wld, .bak and .TEdit files.
-
-**Image**
-
-Once you have finished editing your world click on "Save" (located the same way as New and Open) to save the changes. There is a shortcut for this also, "Ctrl + S".
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Save.png]]
-
-Alternatively, you can use "Save As" to specify what you want filename and type you want the world saved as.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Save_World_As.png]]
-
-To make choosing the right world easier, you can change the filename of your world to something that you will recognise - Terraria will still find and load it fine. Remember to keep the file extension (.wld, .bak, etc) the same though.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Worlds.png]]
-
 == Moving around in the Editor ==
 
 To pan (move around) the view of your world use the scrollbars located at the bottom and side, or hold down the middle-mouse button and move your mouse around, or use the arrow keys. Alternatively, you can click on the minimap/navigator (when released).
@@ -58,4 +30,4 @@ To zoom in or out of the map roll you mouse wheel. The zooming will occur at the
 
 == Next Steps ==
 
-Now that you have the editor up, a map open, and know how to move around the map it is time to start editing the map! You will probably want to check out the [[The Building Blocks of Terraria]] page first and then check out the [[Menubar]] and [[Toolbar]] pages. At some point you will also want to check out the [[World Properties]] page and learn what can be done there to help shape your world. The [[Clipboard]] page will help you out if you want to learn how to use schematics.
+Now that you have the editor up, you will probably want to check out the [[Menubar]], [[Toolbar]], and [[The Building Blocks of Terraria]] pages. At some point you will also want to check out the [[World Properties]] page and learn what can be done there to help shape your world. The [[Clipboard]] page will help you out if you want to learn how to use schematics.
