@@ -8,33 +8,27 @@ The second part (right) comprises of tools, starting again from the top: Arrow, 
 
 == Arrow Tool ==
 
-Shortcut: A
+[[Shortcuts and Keybindings]]: A
 
 The arrow tool looks like an arrow cursor, the same as the one your used to using when using your computer.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Arrow_Tool.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Arrow_Tool_Selected.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Arrow_Tool.png]]
 
 With the arrow tool selected it is impossible to make any accidental changes to the map and it should only display a 1x1 template. This make the arrow tool useful for getting information from individual tiles, which is displayed in the bottom left corner.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Info_Bar.png]]
 
-With the arrow tool selected you can also right-click on chests to not only find out what is inside them but to edit them too!
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Chest_Editor.png]]
-
-You can also right-click on signs to do the same.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Sign_Editor.png]]
+With the arrow tool selected you can also right-click on chests and signs to see what is inside and edit them. See the [[Chest-Sign]] page for more details.
 
 == Selection Tool ==
 
-Shortcut: S
+[[Shortcuts and Keybindings]]: S
 
 The selection tool looks like a blue square. 
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Tool.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Tool_Selected.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Tool.png]]
 
-When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected. Here is a selection rectangle drawn in some empty space/air:
+When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected or using Ctrl+D [[Shortcuts and Keybindings]]. Here is a selection rectangle drawn in some empty space/air:
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Area.png]]
 
@@ -46,11 +40,11 @@ This tool is also used to copy part of the map! To do this press Ctrl+C to copy 
 
 == Paste Tool ==
 
-Shortcut: Ctrl+Z
+[[Shortcuts and Keybindings]]: Ctrl+Z
 
 The paste tool looks like a clipboard with a piece of paper stuck to it.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Paste_Tool.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Paste_Tool_Selected.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Paste_Tool.png]]
 
 If you have copied something with selection tool you can paste it using the paste tool. To do this first select the paste tool by clicking or using the shortcut. Then, when you move your cursor over the map you will see a slightly faded template of the exact thing you copied. To place the template simply left click.
 
@@ -62,11 +56,11 @@ Lastly, you wont be able to select the paste tool if you haven't copied anything
 
 == Pencil Tool ==
 
-Shortcut: E
+[[Shortcuts and Keybindings]]: E
 
 The pencil tool looks like a pencil.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Pencil_Tool.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Pencil_Tool_Selected.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Pencil_Tool.png]]
 
 The pencil tool paints only one tile at a time. This makes it exceptionally useful for painting fine details or irregular shapes. 
 
@@ -76,11 +70,11 @@ If you hold down left-click you will have free drawing - i.e. you can draw in an
 
 == Brush Tool ==
 
-Shortcut: B
+[[Shortcuts and Keybindings]]: B
 
 The brush tool looks like a brush.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Brush_Tool.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Brush_Tool_Selected.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Brush_Tool.png]]
 
 The brush tool can paint a wide area of blocks.
 
@@ -94,11 +88,11 @@ The shape list currently allows you to choose round or square styles of painting
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Shape.png]]
 
-The brush tool also allows you to paint shapes that have a border, useful for painting rooms and liquid containers. To do this click the black rectangle with a yellow border. It is located underneath the square-locking button, on the 'Wall' row.
+The brush tool also allows you to paint shapes that have an outline, useful for painting rooms and liquid containers. To do this click the black rectangle with a yellow border. It is located underneath the square-locking button, on the Outline row.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Border.png]]
 
-Once this is enabled a border will be created on the inner edge of your template, while the center tiles will be erased. The thickness of the border can be changed via the text box or slider, both located on the 'Wall' row. Note that this 'wall' is **not** the same as a background wall and the labels may change in the future to show this.
+Once this is enabled a border will be created on the inner edge of your template, while the center tiles will be erased. The thickness of the border can be changed via the text box or slider, both located on the Outline row.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Border_Drawing.png]]
 
@@ -106,13 +100,13 @@ Like the pencil tool, straight lines can be drawn horizontally (right-click) and
 
 == Fill Tool ==
 
-Shortcut: {None}
+[[Shortcuts and Keybindings]]: F
 
 The fill tool looks like tipped bucket with paint coming out.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Fill_Tool.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Fill_Tool_Selected.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Fill_Tool.png]]
 
-The fill tool replaces tiles/walls/air with other tiles/walls. Currently you can do a contiguous fill. This means that any tile/wall of the type you have clicked on will be replaced as long as there is a connection to the original.
+The fill tool replaces tiles/walls/liquids/emptyspace with other tiles/walls/liquids. Currently, you can do a contiguous fill. This means that any tile/wall/liquid/whatever of the type you have clicked on will be replaced as long as there is a connection to the original.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Fill_Contiguous_Before.png]]
 
@@ -124,36 +118,32 @@ You can also use the selection tool to contain a fill action.
 
 Tip: If you want to replace ALL the tiles in an area with one type of tile one way you can do this is to use the selection tool to select that area, press Delete to get rid of any tiles, then use the fill tool to fill that area in.
 
-== Spawn Point Tool ==
+== Point Tool ==
 
-Shortcut: {None}
+[[Shortcuts and Keybindings]]: P
 
-This tool looks like a black square with an 'S' in the middle.
+This tool looks like a world.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Spawn_Point_Tool.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Spawn_Point_Tool_Selected.png]]
+**Image
 
-This simply places the spawn point (where people first load up) to wherever you place it via left-click. Note that if you set your individual spawn point to a bed ingame that is where you will appear instead, as you would normally expect.
+This tool places points on the map by chooses the point from the drop down menu and left-clicking on the map where you want it. The points look like this on the map:
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Spawn_Point_Drawing.png]]
 
-This tool is useful if your town is not near the default spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
+Most of the points are fairly self-explanatory with the exception of the dungeon point.
 
-== Dungeon Point Tool ==
+The spawn point is where people first load up (if they have not set a bed). This tool is useful if your town is not near the default spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
 
-Shortcut: {None}
+The dungeon point is where the dungeon is located. I am not sure what exactly that does, although I know it used to mean where the Old Man patrolled but he has his own point now. 
 
-The dungeon point tool looks like a black square with a 'D' in the middle.
+The NPC points are the points where that NPC sleeps at night and tends to patrol during the day. The NPC points will appear in the dropdown menu as appropriate, i.e., if you have no nurse there isn't much point in having her point in the menu.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Dungeon_Point_Tool.png]] & [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Dungeon_Point_Tool_Selected.png]]
-
-This places the position that the 'Old Man' will patrol around. You may need to wait a day or night ingame for the Old Man to appear there. Note that the Old Man will not spawn there (or anywhere) if Skeletron has already been defeated.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Dungeon_Point_Drawing.png]]
-
-This tool is useful if you want him to spawn near an arena you have built especially to fight him, or have relocated your dungeon. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
+The Old Man point is particularly useful as you can have him spawn in or near an arena you have built especially to fight his alter ego. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
 
 == Sprite Placer Tool ==
 
-Shortcut: {None}
+[[Shortcuts and Keybindings]]: T
 
-The sprite placer tool doesn't really do anything at the moment. You can create chests with it but its more for testing purposes I believe. The icon will eventually be changed and everything about it will probably be changed so for now you might as well just ignore it!
+This tool looks like a black square with an 'S' in the middle.
+
+The sprite placer tool is used with the sprites panel on the right of the editor to place sprites. To use this click on the sprite tool, click the sprite you want to use in the sprite panel (filter if you need to), and then left-click on the map where you want the sprite.
