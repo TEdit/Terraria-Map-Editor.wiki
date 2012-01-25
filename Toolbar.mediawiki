@@ -46,13 +46,11 @@ The paste tool looks like a clipboard with a piece of paper stuck to it.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Paste_Tool.png]]
 
-If you have copied something with selection tool you can paste it using the paste tool. To do this first select the paste tool by clicking or using the shortcut. Then, when you move your cursor over the map you will see a slightly faded template of the exact thing you copied. To place the template simply left click.
+If you have copied something with selection tool you can paste it using the paste tool. To do this first select the paste tool by clicking or using the shortcut. To place the template simply left click.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Pasting.png]]
+**Image
 
-Note that you copy everything you can see inside the selection area, including empty space. If your pasting template goes over tiles that already exist those tiles will become ghostly to show they will be replaced. You can see this in the picture.
-
-Lastly, you wont be able to select the paste tool if you haven't copied anything! Check out the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Clipboard Clipboard] section for pasting history and imports (schematics).
+Note that you copy everything you can see inside the selection area, including empty space. However, you can toggle off pasting the empty space via the [[Menu Bar]] or [[Clipboard]].
 
 == Pencil Tool ==
 
