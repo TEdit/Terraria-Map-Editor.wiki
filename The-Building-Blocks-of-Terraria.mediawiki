@@ -18,7 +18,7 @@ Liquids can only be painted where there are no tiles - liquids will not overwrit
 
 == Sprites ==
 
-A sprite is an object in the game that you can usually walk through, like tables and chairs. They can also share space with a liquid, commonly seen with underwater chests.
+A sprite is an object in the game that you can usually walk through, like tables and chairs, trees and flowers, etc. They can also share space with a liquid, which no tile can do (except wooden platforms which are debatable in whether they are sprites or tiles).
 
 == Wire ==
 
