@@ -22,4 +22,4 @@ A sprite is an object in the game that you can usually walk through, like tables
 
 == Wire ==
 
-A new addition to the game. My knowledge of wire and what it can do is limited, although I have seen them used to set off cunning traps! The editor allows them to be placed anywhere withit restriction (like walls); I do not know if Terraria also allows you to do this.
+A new addition to the game. My knowledge of wire and what it can do is limited, although I have seen them used to set off cunning traps! The editor allows them to be placed anywhere without restriction (like walls); I do not know if Terraria also allows you to do this.
