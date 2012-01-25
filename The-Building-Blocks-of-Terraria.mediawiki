@@ -1,5 +1,3 @@
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Top_Section.png]]
-
 The terraria world is made up of background walls, tiles, liquids, sprites and... wire. Under most conditions tiles can not share space with anything other than walls and wires. Liquids and sprites can share with everything but tiles (although lava will destroy sprites when in Terraria). Background walls can share space with everything. Wire seems to share space with everything just like walls, at least in the editor (I profess, I have never used them in Terraria!).
 
 == Background Walls ==
