@@ -14,9 +14,7 @@ The arrow tool looks like an arrow cursor, the same as the one your used to usin
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Arrow_Tool.png]]
 
-With the arrow tool selected it is impossible to make any accidental changes to the map and it should only display a 1x1 template. This make the arrow tool useful for getting information from individual tiles, which is displayed in the bottom left corner.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Info_Bar.png]]
+With the arrow tool selected it is impossible to make any accidental changes to the map and it should only display a 1x1 template. This make the arrow tool useful for getting information from individual tiles via the [[Information Bar]], which is displayed in the bottom left corner.
 
 With the arrow tool selected you can also right-click on chests and signs to see what is inside and edit them. See the [[Chest-Sign]] page for more details.
 
@@ -28,15 +26,17 @@ The selection tool looks like a blue square.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Tool.png]]
 
-When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected or using Ctrl+D. Here is a selection rectangle drawn in some empty space/air:
+When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected or using Ctrl+D.
+
+Here is a selection rectangle drawn in some empty space/air:
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Area.png]]
 
-While there is a selection rectangle present painting can only be done inside that area including fill; if you want to paint elsewhere you must first remove the rectangle with the right-click. Note that right-clicking when you have another tool selected, like the pencil or brush, will not remove the rectangle.
+While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Drawing.png]]
 
-This tool is also used to copy part of the map! To do this press Ctrl+C to copy anything within the selection area.
+This tool is also used to copy part of the map. To do this select what you want to copy, then use the copy button on the toolbar, the copy function in the menubar, or press Ctrl+C.
 
 == Pencil Tool ==
 
