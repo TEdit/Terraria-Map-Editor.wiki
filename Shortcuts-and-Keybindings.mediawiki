@@ -1,6 +1,4 @@
-This is a list of hotkeys that may be useful to know.
-
-== General kotkeys (may be adding to settings in a later release, for now are fixed) ==
+== General shortcuts (may be adding to settings in a later release, for now are fixed) ==
 
 Ctrl+A - Select All<br>
 Ctrl+D - Clear Selection<br>
@@ -13,7 +11,7 @@ Ctrl+S - Save<br>
 Ctrl+O - Open<br>
 Esc - Clear current paste buffer or clear selection<br>
 
-== Tool hotkeys (can be changed in settings.xml) ==
+== Tool keybindings (can be changed in settings.xml) ==
 
 A - Arrow (Chest and Sign Editing)<br>
 B - Brush (Painting tiles, walls, wires and liquid)<br>
