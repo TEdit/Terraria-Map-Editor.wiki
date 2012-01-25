@@ -52,6 +52,8 @@ To make choosing the right world easier, you can change the filename of your wor
 
 === Saving and Backups ===
 
+This section is for those that want information on how TEdit manages saving and backups. If this does not interest you, you can carry on to the next section; [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Getting-Started#wiki-Moving_around_in_the_Editor Moving around in the Editor]
+
 When using TEdit to save there should always be some version of your world available that has not been touched by TEdit (since you last played the map in Terraria). This means that if for some reason TEdit corrupted the map so it wont load in Terraria you should still have a usable backup. The .bak files are Terraria's backups and the .TEdit files are TEdit's backups - therefore if you think TEdit has done something so your map will not start try replacing your .wld file with your .bak file.
 
 When you save from TEdit, before overwriting any files, it copies the existing ''worldname''.wld file to ''worldname''.TEdit. Once the TEdit backup has been made it will then overwrite the original.
