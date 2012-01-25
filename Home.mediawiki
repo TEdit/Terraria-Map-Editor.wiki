@@ -24,7 +24,7 @@ Please read [[Install]]!
 #[[World Properties]]
 #[[Clipboard]]
 #[[False Color Schematic]]
-#[[Hotkeys]]
+#[[Shortcuts and Keybindings]]
 #[[Troubleshooting and Misc.]]
 #[http://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct Current ToDo List]
 
