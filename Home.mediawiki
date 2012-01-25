@@ -20,7 +20,7 @@ Please read [[Install]]!
 #[[Getting Started]]
 #[[The Building Blocks of Terraria]]
 #[[Masks]]
-#[[Tools]]
+#[[Toolbar]]
 #[[World Properties]]
 #[[Clipboard]]
 #[[False Color Schematic]]
