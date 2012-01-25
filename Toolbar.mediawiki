@@ -1,10 +1,10 @@
-The tool section is located on the left, underneath the top section.
+The tool section is located on the left of the editor.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Tools.png]]
 
-Tools are used to change the map in specific ways. To use the tools you must select them by clicking on their individual icons. When they are selected they will have a gold background.
+I have broken the toolbar into two parts and put the parts side-by-side for the picture. The first part (left) comprises of functions, starting from the top: New, Open, Save, Undo, Redo, Delete, Copy, Paste. These functions are identical to the ones located on the [[Menubar]] and as such I will not repeat that information here.
 
-Remember though, the tools will not be able to do anything if none of the 'Enable Painting...' checkboxes are checked.
+The second part (right) comprises of tools, starting again from the top: Arrow, Selection, Picker, Pencil, Brush, Fill, Point, Sprite, Morph. Note that the morph tool currently uses the brush tool's icon.
 
 == Arrow Tool ==
 
