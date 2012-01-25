@@ -38,20 +38,6 @@ While there is a selection rectangle present painting can only be done inside th
 
 This tool is also used to copy part of the map! To do this press Ctrl+C to copy anything within the selection area.
 
-== Paste Tool ==
-
-[[Shortcuts and Keybindings]]: Ctrl+Z
-
-The paste tool looks like a clipboard with a piece of paper stuck to it.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Paste_Tool.png]]
-
-If you have copied something with selection tool you can paste it using the paste tool. To do this first select the paste tool by clicking or using the shortcut. To place the template simply left click.
-
-**Image
-
-Note that you copy everything you can see inside the selection area, including empty space. However, you can toggle off pasting the empty space via the [[Menubar]] or [[Clipboard]].
-
 == Pencil Tool ==
 
 [[Shortcuts and Keybindings]]: E
