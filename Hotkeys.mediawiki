@@ -4,7 +4,7 @@ This is a list of hotkeys that may be useful to know.
 
 Ctrl+A - Select All<br>
 Ctrl+D - Clear Selection<br>
-DEL - Delete tiles in selection<br>
+DEL - Delete everything in the selection<br>
 Ctrl+C - Copy<br>
 Ctrl+V - Paste<br>
 Ctrl+Z - Undo<br>
