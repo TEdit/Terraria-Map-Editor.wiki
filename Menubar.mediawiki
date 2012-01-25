@@ -2,11 +2,11 @@ The menubar is located at the top left of the editor and looks like this:
 
 == File ==
 
-This has your usual file related functions; New, Open, Save, Save As, and Exit.
+File has your usual file related functions; New, Open, Save, Save As, and Exit. These functions are also on the toolbar and have shortcuts.
 
 These are functions are mentioned on the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Getting-Started Getting Started] page.
 
-New creates a new .wld file. You have the option to name the new map and set the varying parameters. The seed is not used at the current time but will likely in the future be used for map generators. The height and width simply determine how big your world is. Surface level is the height at which 0ft is determined, this being important for grass and other plant related properties. Bedrock level is the height at which the dirt background changes into the stony backgound and carries with it some other related differences (enemies etc).
+New creates a new .wld file. You have the option to name the new map, the seed, the height and width, and the surface and bedrock levels. The seed is not used at the current time but will likely in the future be used for map generation (rather than the very empty map that is currently created). The height and width simply determine how big your world is. Surface level is the height at which 0ft is determined, this being important for grass and other plant related properties. Bedrock level is the height at which the dirt background changes into the stony backgound and carries with it some other related differences (enemies etc).
 
 Open is like it sounds - it opens a map to edit. You can open .wld, .bak, and .TEdit files.
 
@@ -15,4 +15,18 @@ Save saves the changes you have made (if any). Remember to save often.
 Save As is a more specialised save function that allows you to save as a different file, useful for making different versions of the same map.
 
 Exit quits the program.
+
+== Edit ==
+
+The Edit menu is full of base related functions like Undo, Redo, Copy, Paste, Delete.
+
+Undo reverts last change you made (or the last redo). The undo function can be used multiple times in a row to revert multiple changes. Useful.
+
+Redo reverts the undo.
+
+Copy temporarily saves the selection you have (using the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Toolbar#wiki-Selection_Tool Selection Tool]) to the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Clipboard Clipboard]. You can then paste from the clipboard or using the paste function. You can make a permanent copy by exporting the selection as a schematic to use in other maps or even to send to other people. Check the clipboard page for more information on this.
+
+Paste will paste the copied selection/schematic. There is an option for pasting empty tiles/walls located in the menu and on the clipboard. The option is probably more easily shown than explained so just mess around with it while pasting to see what difference it makes.
+
+Delete will delete EVERYTHING in the selection. This is much faster than manually erasing each layer (tile/sprite, wall, liquid, wire).
 
