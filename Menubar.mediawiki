@@ -28,5 +28,18 @@ Copy temporarily saves the selection you have (using the [https://github.com/Bin
 
 Paste will paste the copied selection/schematic. There is an option for pasting empty tiles/walls located in the menu and on the clipboard. The option is probably more easily shown than explained so just mess around with it while pasting to see what difference it makes.
 
-Delete will delete EVERYTHING in the selection. This is much faster than manually erasing each layer (tile/sprite, wall, liquid, wire).
+Delete will delete EVERYTHING in the selection. This is much faster than manually erasing each layer (tile/sprite, wall, liquid, wire). Checkout [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/The-Building-Blocks-of-Terraria The Building Blocks of Terraria] for more information on tiles, sprites, points, etc.
 
+== Display ==
+
+This menu has the "Show.." functions; Show Textures, Show Grid, Show Walls, Show Tiles, Show Liquids, Show Wires, and Show Points.
+
+Show Textures can be toggled to go between Terraria textures and TEdit solid colour textures at high zoom. At the moment this only works for sprites but the editor may eventually be able to do this for tiles, walls, liquids and wire as well.
+
+Show Grid can be toggled to display or hide the grid that is shown when at high zoom. This is helpful when building projects that require precise measurements.
+
+Show Walls, Tiles, Liquids, and Wires functions can be toggled to display or hide walls, tiles, liquids or wires. This is useful for taking building projects a layer at a time or simply making sure you are missing things out.
+
+Show Points can be toggled to show or hide points. Points are explained on [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/The-Building-Blocks-of-Terraria The Building Blocks of Terraria] page.
+
+== Plugins ==
