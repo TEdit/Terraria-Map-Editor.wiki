@@ -30,4 +30,4 @@ To zoom in or out of the map roll you mouse wheel. The zooming will occur at the
 
 == Next Steps ==
 
-Now that you have the editor up, you will probably want to check out the [[Menubar]], [[Toolbar]], [[The Building Blocks of Terraria]], and [[Information Bar]] pages. At some point you will also want to check out the [[World Properties]] page and learn what can be done there to help shape your world. The [[Clipboard]] page will help you out if you want to learn how to use schematics.
+Now that you have the editor up, you will probably want to check out the [[The Building Blocks of Terraria]], [[Menubar]], [[Toolbar]], and [[Information Bar]] pages. At some point you will also want to check out the [[World Properties]] page and learn what can be done there to help shape your world. The [[Clipboard]] page will help you out if you want to learn how to use schematics.
