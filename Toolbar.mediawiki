@@ -130,4 +130,6 @@ The Old Man point is particularly useful as you can have him spawn in or near an
 
 This tool looks like a black square with an 'S' in the middle.
 
+**Image
+
 The sprite placer tool is used with the sprites panel on the right of the editor to place sprites. To use this click on the sprite tool, click the sprite you want to use in the sprite panel (filter if you need to), and then left-click on the map where you want the sprite.
