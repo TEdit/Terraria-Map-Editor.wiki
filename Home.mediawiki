@@ -34,7 +34,8 @@ Fork the master branch and create a pull request. Be sure to request merging int
 == Issues? <span style="color:red;">Crashes</span> ? ==
 If you have an issue or crash log, create a [http://gist.github.com/ Gist] and link it in an [http://github.com/BinaryConstruct/Terraria-Map-Editor/issues issue].
 
-== Misc ==
+== Terraria Online Threads ==
 The Terraria official forum thread for TEdit can be found at http://www.terrariaonline.com/threads/35394
+A thread for user-created schematics is located at http://www.terrariaonline.com/threads/share-your-schematics.74035/
 
 
