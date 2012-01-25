@@ -18,17 +18,17 @@ To load up the editor, navigate to where you extracted it and double-click on th
 
 **Image**
 
-The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view, other internet browsers can probably do this too but may use different hotkeys):
+The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/out, ctrl+0 to reset view, other internet browsers can probably do this too but may use different shortcuts):
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit2.7.1_RC3.png]]
 
 == Create, Open and Save Worlds ==
 
-To start using the editor you must first select a world to edit. If you do not have any worlds and need to create one, or simply want a world Terraria has not made, this can be done by clicking on "File" on the menu bar in the top-left corner and then clicking on "New". Alternatively, you can use the "New" button located on the toolbar. There is no current hotkey for this function, but it will likely be "Ctrl + N" if implemented.
+To start using the editor you must first select a world to edit. If you do not have any worlds and need to create one, or simply want a world Terraria has not made, this can be done by clicking on "File" on the menu bar in the top-left corner and then clicking on "New". Alternatively, you can use the "New" button located on the toolbar. There is no current shortcut for this function, but it will likely be "Ctrl + N" if implemented.
 
 **Images**
 
-You can also open worlds you already have by clicking "Open" (located in the same way). You could also use the hotkey "Ctrl + O".
+You can also open worlds you already have by clicking "Open" (located in the same way). You could also use the shortcut "Ctrl + O".
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Load.png]]
 
@@ -38,7 +38,7 @@ The location Terraria saves the worlds to might be different for different opera
 
 **Image**
 
-Once you have finished editing your world click on "Save" (located the same way as New and Open) to save the changes. There is a hotkey for this also, "Ctrl + S".
+Once you have finished editing your world click on "Save" (located the same way as New and Open) to save the changes. There is a shortcut for this also, "Ctrl + S".
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Save.png]]
 
