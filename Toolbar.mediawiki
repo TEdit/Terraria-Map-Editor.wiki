@@ -50,7 +50,7 @@ If you have copied something with selection tool you can paste it using the past
 
 **Image
 
-Note that you copy everything you can see inside the selection area, including empty space. However, you can toggle off pasting the empty space via the [[Menu Bar]] or [[Clipboard]].
+Note that you copy everything you can see inside the selection area, including empty space. However, you can toggle off pasting the empty space via the [[Menubar]] or [[Clipboard]].
 
 == Pencil Tool ==
 
