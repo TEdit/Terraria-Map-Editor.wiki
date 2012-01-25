@@ -1,25 +1,3 @@
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Top_Section.png]]
-
 Masks allow you to paint only over whatever the mask type chosen is. An example would be a stone tile mask; you could paint dirt, or mud, or copper, or gold, or whatever tile you want, but you will be able to paint them **only** over stone tiles.
 
-Currently, masks only work for their individual types. For example, in the previous example of the stone tile mask you can only paint tiles on stone tiles, however you could paint walls anywhere because the wall mask isn't enabled. This feature may be changed/improved so if you need to paint walls only on certain tiles you should be able to in the not too distant future.
-
-== Wall Mask ==
-
-To enable wall masking you must check the 'Enable Wall Mask' checkbox or the label itself to the right of the checkbox.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Wall_Mask.png]]
-
-Enabling this option will make you only able to paint walls over the type of wall selected in the mask. Remember, to paint walls at all you must have enabled wall painting. If it is not enabled, like in the picture below, you wont be able to paint walls regardless.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Painting_Walls.png]]
-
-== Tile Mask ==
-
-To enable tile masking you must check the checkbox. 
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Tile_Mask.png]]
-
-Tile masking works in the exact same way as wall masking does except it works for tiles instead. Again though, if you don't have tile painting enabled you wont be able to paint at all, mask or no mask. Make sure to enable it like in the picture below.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Enable_Painting_Tiles.png]]
+Currently, masks only work for their individual types. For example, in the previous example of the stone tile mask you could only paint tiles over stone tiles, however you could paint walls anywhere regardless. The tile mask only restricts the drawing of tiles, and the wall mask only restricts the drawing of walls.
