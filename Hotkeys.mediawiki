@@ -1,20 +1,27 @@
 This is a list of hotkeys that may be useful to know.
 
-== General Usage ==
+== General Shortcuts (may be adding to settings in a later release, for now are fixed) ==
+        Ctrl+A - Select All
+        Ctrl+D - Clear Selection
+        DEL - Delete tiles in selection
+        Ctrl+C - Copy
+        Ctrl+V - Paste
+        Ctrl+Z - Undo
+        Ctrl+Y - Redo
+        Ctrl+S - Save
+        Ctrl+O - Open
+        Esc - Clear current paste buffer or clear selection
 
-Ctrl+C - Copy<br />
-Ctrl+V - Paste<br />
-Ctrl+Z - Undo<br />
-Ctrl+Y - Redo<br />
-Del - Delete contents of selection rectangle (much faster than eraser)<br />
+== Tool Shortcut Keys (can be changed in settings.xml) ==
+        A - Arrow (Chest and Sign Editing)
+        B - Brush (Painting tiles, walls, wires and liquid)
+        F - Fill (Bucket fill tiles and/or walls)
+        E - Pencil (Painting tiles, walls, wires and liquid)
+        R - Picker (Left click picks tile/wall, right click picks tile mask/wall mask)
+        P - Point (Places spawn, dungeon and npc homes)
+        S - Selection (Select and area for editing or copying)
+        T - Sprite (Place a sprite from the sprite list)
+        Z - Toggle Eraser (Toggles erase mode for bucket, pencil and brush)
 
-== Tool Selection ==
-
-A - Arrow<br />
-S - Select<br />
-E - Pencil<br />
-B - Brush<br />
-P - Spawn Point<br />
-D - Dungeon Point<br />
   
   
