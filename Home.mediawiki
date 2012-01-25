@@ -21,7 +21,6 @@ Please read [[Install]]!
 #[[The Building Blocks of Terraria]]
 #[[Menubar]]
 #[[Toolbar]]
-#[[Masks]]
 #[[World Properties]]
 #[[Clipboard]]
 #[[False Color Schematic]]
