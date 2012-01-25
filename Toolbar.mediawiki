@@ -1,6 +1,6 @@
 The tool section is located on the left of the editor.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Tools.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/Toolbar.png]]
 
 I have broken the toolbar into two parts and put the parts side-by-side for the picture. The first part (left) comprises of functions, starting from the top: New, Open, Save, Undo, Redo, Delete, Copy, Paste. These functions are identical to the ones located on the [[Menubar]] and as such I will not repeat that information here.
 
