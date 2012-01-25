@@ -1,4 +1,4 @@
-The terraria world is made up of background walls, tiles, liquids, sprites and... wire. Under most conditions tiles can not share space with anything other than walls and wires. Liquids and sprites can share with everything but tiles (although lava will destroy sprites when in Terraria). Background walls can share space with everything. Wire seems to share space with everything just like walls, at least in the editor (I profess, I have never used them in Terraria!).
+The terraria world is made up of background walls, tiles, liquids, sprites, wire, and points.
 
 == Background Walls ==
 
@@ -23,3 +23,9 @@ A sprite is an object in the game that you can usually walk through, like tables
 == Wire ==
 
 A new addition to the game. My knowledge of wire and what it can do is limited, although I have seen them used to set off cunning traps! The editor allows them to be placed anywhere without restriction (like walls); I do not know if Terraria also allows you to do this.
+
+== Points ==
+
+Points are a little different than the rest. You wont see points in Terraria because they are invisible. Nevertheless, points are just as important and they can be used to shape your world in different ways.
+
+Points refer to the location on the map that something happens. This may be the point where the nurse sleeps. It may be the point where the dungeon starts. It could even be the point where your friends enter the world for the first time to fall to their death, er, start off their adventures.
