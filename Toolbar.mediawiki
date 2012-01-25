@@ -28,7 +28,7 @@ The selection tool looks like a blue square.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Tool.png]]
 
-When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected or using Ctrl+D [[Shortcuts and Keybindings]]. Here is a selection rectangle drawn in some empty space/air:
+When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected or using Ctrl+D. Here is a selection rectangle drawn in some empty space/air:
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Area.png]]
 
