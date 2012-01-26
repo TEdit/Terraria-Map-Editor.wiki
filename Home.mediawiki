@@ -30,7 +30,10 @@ Please read [[Install Requirements]]!
 #[[Shortcuts and Keybindings]]
 #[[How TEdit manages Saving and Backups]]
 #[[Troubleshooting and Misc.]]
-#[http://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct Current ToDo List]
+
+== ToDo List ==
+
+[http://github.com/BinaryConstruct/Terraria-Map-Editor/issues/created_by/BinaryConstruct Current ToDo List]
 
 == Want to help on development? ==
 Fork the master branch and create a pull request. Be sure to request merging into the "Master" branch. Read this for more info: http://help.github.com/pull-requests/.
