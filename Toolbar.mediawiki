@@ -52,7 +52,7 @@ The pencil tool paints only one tile at a time. This makes it exceptionally usef
 
 If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges and tunnels. If you hold down left **and** right-click at the same time you can draw vertical straight lines, useful for making vertical tunnels.
 
-It uses only the [[Active Tray#wiki-Paint_Mode_Tray]].
+It uses only the [[Active Tray#wiki-Paint_Mode_Tray Paint Mode Tray]].
 
 == Brush Tool ==
 
