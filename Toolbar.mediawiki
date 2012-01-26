@@ -127,3 +127,9 @@ This tool looks like a black square with an 'S' in the middle.
 **Image
 
 The sprite placer tool is used with the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Active-Tray#wiki-Sprites_Tray Sprites Tray] on the right of the editor to place sprites.
+
+== Morph Tool ==
+
+The morph tool will change whatever it is used on into the biome that is selected in the dropdown menu. It will only paint over existing tiles/walls and not empty spaces. It will only change certain types of types of tiles/walls, leaving things like ore untouched. Edge tiles will be converted into grass if applicable. 
+
+The tool will work differently at different heights. Try it out!
