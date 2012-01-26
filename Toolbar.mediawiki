@@ -38,6 +38,14 @@ While there is a selection rectangle present painting can only be done inside th
 
 This tool is also used to copy part of the map. To do this select what you want to copy, then use the copy button on the toolbar, the copy function in the menubar, or press Ctrl+C.
 
+== Picker Tool ==
+
+This tool "picks" things you click on. Things include tiles, walls, and liquids. Oddly, you can "pick" sprites too but they wont be placable with the sprite tool but instead with the pencil or brush! Probably a bug to be squashed.
+
+If you right-click on things it will pick them for the mask.
+
+The picker tool uses the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Active-Tray#wiki-Paint_Mode_Tray Paint Mode Tray] to show what you have picked.
+
 == Pencil Tool ==
 
 [[Shortcuts and Keybindings]]: E
@@ -88,6 +96,8 @@ You can also use the selection tool to contain a fill action.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Fill_Selection.png]]
 
+The fill tool use the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Active-Tray#wiki-Paint_Mode_Tray Paint Mode Tray] to select what to paint.
+
 == Point Tool ==
 
 [[Shortcuts and Keybindings]]: P
@@ -116,4 +126,4 @@ This tool looks like a black square with an 'S' in the middle.
 
 **Image
 
-The sprite placer tool is used with the sprites panel on the right of the editor to place sprites. To use this click on the sprite tool, click the sprite you want to use in the sprite panel (filter if you need to), and then left-click on the map where you want the sprite.
+The sprite placer tool is used with the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Active-Tray#wiki-Sprites_Tray Sprites Tray] on the right of the editor to place sprites.
