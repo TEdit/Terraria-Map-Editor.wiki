@@ -50,9 +50,9 @@ The pencil tool paints only one tile at a time. This makes it exceptionally usef
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Pencil_Drawing.png]]
 
-If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges and tunnels. If you hold down left **and** right-click at the same time you can draw vertical straight lines, useful for making vertical tunnels.
+If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges, tunnels, buildings, etc. If you hold down left ''and'' right-click at the same time you can draw vertical straight lines.
 
-It uses only the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Active-Tray#wiki-Paint_Mode_Tray Paint Mode Tray].
+The pencil tool uses the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Active-Tray#wiki-Paint_Mode_Tray Paint Mode Tray] to select what you paint.
 
 == Brush Tool ==
 
@@ -66,23 +66,9 @@ The brush tool can paint a wide area of blocks.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Brush_Drawing.png]]
 
-You can change the width and height to suit the size you wish to paint (located top left). The width and height can be changed individually if the 'square-locking', or ratio, button to the right is not highlighted (click on the button to toggle it).
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Size.png]]
-
-The shape list currently allows you to choose round or square styles of painting. An anchor list allows you to set where the template draws in relation to where the cursor is - for most people this should be fine to just leave at 'Center'.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Shape.png]]
-
-The brush tool also allows you to paint shapes that have an outline, useful for painting rooms and liquid containers. To do this click the black rectangle with a yellow border. It is located underneath the square-locking button, on the Outline row.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Border.png]]
-
-Once this is enabled a border will be created on the inner edge of your template, while the center tiles will be erased. The thickness of the border can be changed via the text box or slider, both located on the Outline row.
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Border_Drawing.png]]
-
 Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
+
+The brush tool uses the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Active-Tray#wiki-Paint_Mode_Tray Paint Mode Tray] to select what you paint and the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Active-Tray#wiki-Size_Tray Size Tray] to select the size and shape of your brush strokes.
 
 == Fill Tool ==
 
@@ -92,7 +78,7 @@ The fill tool looks like tipped bucket with paint coming out.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Fill_Tool.png]]
 
-The fill tool replaces tiles/walls/liquids/emptyspace with other tiles/walls/liquids. Currently, you can do a contiguous fill. This means that any tile/wall/liquid/whatever of the type you have clicked on will be replaced as long as there is a connection to the original.
+The fill tool replaces tiles/walls/liquids/emptyspace with other tiles/walls/liquids. Currently, you can do a contiguous fill. This means that all tiles/walls/liquids/whatever of the type you have clicked on will be replaced as long as there is a connection to the original.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Fill_Contiguous_Before.png]]
 
@@ -102,8 +88,6 @@ You can also use the selection tool to contain a fill action.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Fill_Selection.png]]
 
-Tip: If you want to replace ALL the tiles in an area with one type of tile one way you can do this is to use the selection tool to select that area, press Delete to get rid of any tiles, then use the fill tool to fill that area in.
-
 == Point Tool ==
 
 [[Shortcuts and Keybindings]]: P
@@ -112,17 +96,15 @@ This tool looks like a world.
 
 **Image
 
-This tool places points on the map by chooses the point from the drop down menu and left-clicking on the map where you want it. The points look like this on the map:
+This tool places points on the map by chooses the point from the drop down menu and left-clicking on the map where you want it. The points that the tool places look like this on the map:
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Spawn_Point_Drawing.png]]
 
-Most of the points are fairly self-explanatory with the exception of the dungeon point.
+The spawn point is where people first load up (if they have not set a bed). This tool is useful if your town is not near the default spawn point, or if you are doing a custom map and want them to start in a particular place. Make sure it is not placed on/near any tiles you wish to keep however, since the game destroys any tiles (but not sprites or walls) that are located at the spawn point when someone enters the game there.
 
-The spawn point is where people first load up (if they have not set a bed). This tool is useful if your town is not near the default spawn point, or you are doing a custom map and want them to start in a particular place. Make sure it is not placed on any tiles you wish to keep however, since the game destroys any tiles (but not sprites) that are located at the spawn point when someone enters the game there.
+The dungeon point is where the dungeon is located. I am not sure what exactly that does (I think the terrain determines the enemy type but perhaps for dungeons you also need the dungeon point?). I know it used to mean where the Old Man patrolled but he seemingly has his own point now.
 
-The dungeon point is where the dungeon is located. I am not sure what exactly that does, although I know it used to mean where the Old Man patrolled but he has his own point now. 
-
-The NPC points are the points where that NPC sleeps at night and tends to patrol during the day. The NPC points will appear in the dropdown menu as appropriate, i.e., if you have no nurse there isn't much point in having her point in the menu.
+The NPC points are the points where that NPC sleeps at night and tends to patrol during the day. The NPC points will appear in the dropdown menu only as appropriate, i.e., if you have no nurse there isn't much point in having her point in the menu.
 
 The Old Man point is particularly useful as you can have him spawn in or near an arena you have built especially to fight his alter ego. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
 
