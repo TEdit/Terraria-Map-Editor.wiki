@@ -1,4 +1,6 @@
-Welcome to the Terraria Map Editor (TEdit 2) wiki! 
+Welcome to the Terraria Map Editor (TEdit 2) wiki!
+
+[[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
 
 == Project Contributors ==
 
@@ -7,8 +9,6 @@ Aimeryan - Wiki<br />
 Kyphis - Schematics<br />
 SineSwiper - Xml Settings<br />
 Ahamling27 - Support and Promotion
-
-[[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
 
 == Downloading TEdit ==
 The latest downloads, content files and schematics can be found here:<br />
