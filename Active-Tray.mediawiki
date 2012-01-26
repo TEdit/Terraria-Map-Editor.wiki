@@ -42,7 +42,7 @@ At the end of both of these rows is the "Square Width and Height" toggle. This t
 
 The third row is the Outline. This turns your solid shape into a hollowed-out shape, with the thickness of the solid border being the number shown. The box at the end of the row is the toggle. Try it out.
 
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Border.png]]
+[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Border_Drawing.png]]
 
 The dropdown menu at the bottom is the shape. Currently you can choose between rectangle(/square) and ellipse(/circle). These are pretty self explanatory, but the shapes may not be perfect if the size is too small.
 
