@@ -13,10 +13,10 @@ Ahamling27 - Support and Promotion
 == Downloading TEdit ==
 The latest downloads, content files and schematics can be found here:<br />
 [[http://binaryconstruct.com/games/tedit]]
-Please read [[Install]]!
+Please read [[Install Requirements]]!
 
 == TEdit Wiki Navigation ==
-#[[Install]]
+#[[Install Requirements]]
 #[[Getting Started]]
 #[[The Building Blocks of Terraria]]
 #[[Menubar]]
