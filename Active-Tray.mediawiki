@@ -48,7 +48,7 @@ The dropdown menu at the bottom is the shape. Currently you can choose between r
 
 == Sprites Tray ==
 
-The Sprites Tray is used by the sprites tool to select which sprite and orientation to place on the map. It looks like this:
+The Sprites Tray is used by the sprites tool to select which sprite and orientation to place on the map. It is located on the right of the editor and it looks like this:
 
 **Image
 
