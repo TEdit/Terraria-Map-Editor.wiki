@@ -18,7 +18,7 @@ The Wall Box gives you information on which wall type is located underneath the 
 
 == Extra box ==
 
-The Extra Box gives you information on whether there is a liquid and/or wire located underneath the cursor.
+The Extra Box gives you information on whether there is a liquid and/or wire located underneath the cursor. The number next to a liquid is the amount of liquid in that block, where 255 represents a full block of liquid.
 
 == Frame Box ==
 
