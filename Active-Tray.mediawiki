@@ -1,8 +1,8 @@
-The active tray is what appears at the top when you select a tool. Most tools will use the Paint Mode tray and some will also use the Size tray.
+The active tray is what appears at the top when you select a tool. Most tools will use the Paint Mode Tray and some will also use the Size Tray. The sprites tool will use the Sprites Tray.
 
 == Paint Mode Tray ==
 
-The paint mode tray currently looks like this:
+The Paint Mode Tray currently looks like this:
 
 **Image
 
@@ -46,8 +46,16 @@ The third row is the Outline. This turns your solid shape into a hollowed-out sh
 
 The dropdown menu at the bottom is the shape. Currently you can choose between rectangle(/square) and ellipse(/circle). These are pretty self explanatory, but the shapes may not be perfect if the size is too small.
 
+== Sprites Tray ==
+
+The Sprites Tray is used by the sprites tool to select which sprite and orientation to place on the map. It looks like this:
+
+**Image
+
+Other than scrolling down the entire list to manually find the sprite you want you can filter the list using the Filter box at the top. Simply type in part or all of the name of the sprite you want and then click the Filter button on the right (enter does not work).
+
 == Other ==
 
-The point tool does not use the Paint Mode tray or the Size tray; instead it uses just a simple dropdown menu. There isn't much to say about this other than that the dropdown menu for the point tool will show only what makes sense at that time - i.e., No nurse? No option to move the nurse. See the [[World Properties]] page for adding NPCs.
+The point tool uses just a simple dropdown menu. There isn't much to say about this other than that the dropdown menu for the point tool will show only what makes sense at that time - i.e., No nurse? No option to move the nurse. See the [[World Properties]] page for adding NPCs.
 
 The morph tool does use the Size tray but it does not use the Paint Mode tray. Instead it has a dropdown menu to choose from what you want to paint.
