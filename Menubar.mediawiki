@@ -58,7 +58,7 @@ The plugins menu will likely grow over time as new plugins are developed. Curren
 
 The Settle Sand plugin will basically settle sand. That is, the plugin will make sand "fall" to the lowerest piece of empty space below it, as it would normally in Terraria.
 
-The Simple Ore Generator plugin creates random ore deposits throughout your world. Unfortunately I don't know how exactly it works or if it has any validty checks. Probably best used before you start building your own things (or make a copy of your creations just in case).
+The Simple Ore Generator plugin creates rings of whatever tile is currently selected pretty abundantly throughtout your world below the surface level. Its pretty simple and ugly, but it does generate ore! That is, if you have ore selected as your tile in the [[Active Tray]].
 
 == Help ==
 
