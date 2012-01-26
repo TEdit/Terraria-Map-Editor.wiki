@@ -21,6 +21,7 @@ Please read [[Install Requirements]]!
 #[[The Building Blocks of Terraria]]
 #[[Menubar]]
 #[[Toolbar]]
+#[[Active Tray]]
 #[[Information Bar]]
 #[[World Properties]]
 #[[Clipboard]]
