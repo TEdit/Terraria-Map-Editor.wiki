@@ -24,9 +24,9 @@ The editor currently looks like this (firefox users: ctrl+mousewheel to zoom in/
 
 == Moving around in the Editor ==
 
-To pan (move around) the view of your world use the scrollbars located at the bottom and side, or hold down the middle-mouse button and move your mouse around, or use the arrow keys. Alternatively, you can click on the minimap/navigator (when released).
+To pan (move around) the view of your world use the scrollbars located at the bottom and side, or hold down the middle-mouse button and move your mouse around, or use the arrow keys [[Shortcuts and Keybindings]]. Alternatively, you can click on the minimap/navigator (when released).
 
-To zoom in or out of the map roll you mouse wheel. The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display.
+To zoom in or out of the map roll you mouse wheel. You can also use Ctrl+= and Ctrl+- (these are the keys above "P"). The zooming will occur at the position of your cursor and wont occur at all if the cursor is not within the bounds of the map display.
 
 == Next Steps ==
 
