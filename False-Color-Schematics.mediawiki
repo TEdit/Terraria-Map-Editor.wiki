@@ -45,19 +45,19 @@ Alpha channel is used to store tile flags, e.g. is active (there is a brick here
 | X
 |
 |
-| 11000000 || 192 || A solid tile (dirt)
+| 11000000 || 192 || A solid tile
 |-
 | X 
 | X 
 | 
-| 11100000 || 224 || Probably unused (lava doesn't coexist with solid tiles)
+| 11100000 || 224 || Uncommon (lava doesn't normally coexist with tiles, some furniture may be possible)
 |-
 | X 
 |
 | X 
 | 11010000 || 208 || Wire over a solid tile
 |-
-| X || X || X || 11110000 || 240 || Probably unused (lava doesn't coexist with solid tiles)
+| X || X || X || 11110000 || 240 || Uncommon, see above
 |-
 |
 | X 
