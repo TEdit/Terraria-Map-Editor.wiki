@@ -16,9 +16,9 @@ False color png uses color channels to store tile data, so you can add liquid, w
 Note, the importer will ignored sprite tile ids and other tile ids that require UV coordinates.
 
 Channel Data:
-*Red: Tile ID (0 = dirt, etc)
-*Green: Wall ID
-*Blue: Liquid Level
+*Red: Tile ID (0 = dirt, etc) - accepts 0-149
+*Green: Wall ID - accepts 0-32
+*Blue: Liquid Level - accepts 0-255
 *Alpha: Flags
 
 ==Alpha Channel==
