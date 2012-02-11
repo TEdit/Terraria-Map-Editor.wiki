@@ -51,31 +51,26 @@ Alpha channel is used to store tile flags, e.g. is active (there is a brick here
 | X 
 | X 
 | 
-| 11100000 || 224 || Probably not common, most bricks remove liquid
+| 11100000 || 224 || Probably unused (lava doesn't coexist with solid tiles)
 |-
 | X 
 |
 | X 
 | 11010000 || 208 || Wire over a solid tile
-| 
 |-
-| X || X || X || 11110000 || 240 
-|
+| X || X || X || 11110000 || 240 || Probably unused (lava doesn't coexist with solid tiles)
 |-
 |
 | X 
 |
 | 10100000 || 160 || Lava
-|
 |-
 |
 | X 
 | X 
 | 10110000 || 176 || A wire in lava
-|
 |-
 |
 |
 | X || 10010000 || 144 || A wire in empty space
-|
 |}
