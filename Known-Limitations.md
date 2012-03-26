@@ -1,0 +1,1 @@
+* Maximum Schematic/Copy Paste size: 2048x2048
