@@ -5,6 +5,7 @@ Welcome to the Terraria Map Editor (TEdit 3) wiki!
 == Project Contributors ==
 
 [http://binaryconstruct.com/games/terraria/ BinaryConstruct] - Developer<br />
+SinisterStairs - Development <br />
 Aimeryan - Wiki<br />
 Kyphis - Schematics<br />
 SineSwiper - Xml Settings<br />
@@ -30,6 +31,7 @@ Please read [[Install Requirements]]!
 #[[Shortcuts and Keybindings]]
 #[[How TEdit manages Saving and Backups]]
 #[[Troubleshooting and Misc.]]
+#[[Known Limitations]]
 
 == ToDo List ==
 
@@ -44,5 +46,4 @@ If you have an issue or crash log, create a [http://gist.github.com/ Gist] and l
 == Terraria Online Threads ==
 The Terraria online official forum thread for TEdit can be found at http://www.terrariaonline.com/threads/35394 <br>
 A thread for user-created schematics is located at http://www.terrariaonline.com/threads/share-your-schematics.74035/
-
 
