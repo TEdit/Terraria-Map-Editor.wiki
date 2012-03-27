@@ -37,3 +37,11 @@ By default, Tile and Wall Masks are disabled.  You can change the setting by cha
 The values can be '''Off''' (Disable Mask), '''Empty''' (Edit Empty Tiles) or '''Tile''' (Edit Matching Tiles).
 
 === Brush ===
+
+&lt;Tool Name="Brush" Width="'''20'''" Height="'''20'''" Outline="'''1'''" Shape="Square" /&gt;
+
+You can change the default brush size by editing the bolded values above.
+
+&lt;Tool Name="Brush" Width="20" Height="20" Outline="1" Shape="'''Square'''" /&gt;
+
+You can change the default brush shape by editing the Shape value.  Valid values are '''Square''' and '''Round'''.
