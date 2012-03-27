@@ -28,3 +28,4 @@ P - Point (Places spawn, dungeon and npc homes)<br>
 S - Selection (Select and area for editing or copying)<br>
 T - Sprite (Place a sprite from the sprite list)<br>
 Z - Toggle Eraser (Toggles erase mode for bucket, pencil and brush)<br> 
+X - Swap (Swaps Tiles/Walls & Masks, Liquids based on current context; also Shift-X when in Tile & Wall mode)
