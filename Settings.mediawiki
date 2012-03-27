@@ -4,13 +4,19 @@ You may customize the default settings of TEdit by editing the settings.xml file
 
 The default keys for shortcuts are defined in the lines between &lt;ShortCutKeys&gt;...&lt;/ShortCutKeys&gt;.  For example:
 
-&lt;Shortcut Key="''''A''''" Tool="Arrow" /&gt;
+&lt;Shortcut Key="'''A'''" Tool="Arrow" /&gt;
 
 By changing the "A" in the example above, you can change the shortcut key for the Arrow tool to another key.
 
 == Tools ==
 
 The default settings for different Tools are defined in the lines between &lt;Tools&gt;...&lt;/Tools&gt;
+
+=== Paint Mode ===
+
+&lt;Tool Name="Paint" Mode="'''Tile'''" /&gt; 
+
+Valid Paint Modes are '''Tile''', '''Wall''', '''TileAndWall''', '''Wire''' and '''Liquid'''.
 
 === Tiles, Walls, Masks ===
 
