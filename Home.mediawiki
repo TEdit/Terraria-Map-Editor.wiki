@@ -29,6 +29,7 @@ Please read [[Install Requirements]]!
 #[[False Color Schematics]]
 #[[Chest-Sign]]
 #[[Shortcuts and Keybindings]]
+#[[Settings]]
 #[[How TEdit manages Saving and Backups]]
 #[[Troubleshooting and Misc.]]
 #[[Known Limitations]]
