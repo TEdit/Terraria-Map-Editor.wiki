@@ -20,3 +20,14 @@ The default settings for different Tools are defined in the lines between &lt;To
 You can change the default Tiles, Walls and Masks by changing the bolded values above.  You can get those values by looking at the dropdowns within the tool.
 
 For example, Tile 0 is Dirt Block and Wall 0 is the Sky.  You can change the Tile to Stone Block by changing the Tile value from to 1, and the Wall to Wood Wall by changing the Wall value to 4.
+
+=== Mask Mode ===
+
+By default, Tile and Wall Masks are disabled.  You can change the setting by changing the Mode:
+
+&lt;Tool Name="Tile" Tile="0" Mask="0" Mode="'''Off'''" /&gt;<br/>
+&lt;Tool Name="Wall" Wall="0" Mask="0" Mode="'''Off'''" /&gt;
+
+The values can be '''Off''' (Disable Mask), '''Empty''' (Edit Empty Tiles) or '''Tile''' (Edit Matching Tiles).
+
+=== Brush ===
