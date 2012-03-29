@@ -1,5 +1,9 @@
 You may customize the default settings of TEdit by editing the settings.xml file.
 
+'''This page was written for the upcoming 3.3 release.'''  The App and Tools sections will not be available until 3.3 is released.
+
+== App ==
+
 == Shortcut Keys ==
 
 The default keys for shortcuts are defined in the lines between &lt;ShortCutKeys&gt;...&lt;/ShortCutKeys&gt;.  For example:
