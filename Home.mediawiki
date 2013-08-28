@@ -31,7 +31,7 @@ Please read [[Install Requirements]]!
 #[[Shortcuts and Keybindings]]
 #[[Settings]]
 #[[How TEdit manages Saving and Backups]]
-#[[Troubleshooting and Misc.]]
+#[[Troubleshooting]]
 #[[Known Limitations]]
 
 == ToDo List ==
