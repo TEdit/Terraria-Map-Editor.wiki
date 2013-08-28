@@ -17,8 +17,8 @@ The Tips page can be used to share any general tips with others on how to use th
 * Open task manager (CTRL+SHIFT+ESC), switch to the processes tab, sort by name and watch for TEditXna.exe to verify the process starts.
 * Check your program files for the TEdit folder and attempt to launch the exe directly from there.
 ** C:\Program Files (x86)\TEdit 3\TEditXna.exe or C:\Program Files\TEdit 3\TEditXna.exe
-* If you see the process for a second then it closes check the folder C:\Program Files (x86)\TEdit 3\ for a log.txt file. 
-* If there is a log.txt, copy the latest entries to one of these sites and post a link in an issue:  
+* If you see the process for a second then it closes check the folder "My Documents\My Games\Terraria\TeditLog.txt" file. 
+* If there is a TeditLog.txt, copy the latest entries to one of these sites and post a link in an issue:  
 ** http://gist.github.com/  
 ** http://pastebin.com/  
 
