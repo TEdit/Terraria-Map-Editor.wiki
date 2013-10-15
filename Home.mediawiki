@@ -12,8 +12,7 @@ SineSwiper - Xml Settings<br />
 Ahamling27 - Support and Promotion
 
 == Downloading TEdit ==
-The latest downloads, content files and schematics can be found here:<br />
-[[http://binaryconstruct.com/games/tedit]] <br />
+The latest downloads, content files and schematics can be found here [[http://binaryconstruct.com/games/tedit]] <br />
 Please read the [[Install Requirements]]!
 
 == TEdit Wiki Navigation ==
