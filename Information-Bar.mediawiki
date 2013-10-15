@@ -1,7 +1,3 @@
-The Information Bar is located on the bottom-left of the editor and currently looks like this:
-
-**Image
-
 Starting from the left, the Information Bar comprises of the Position Box, the Tile Box, the Wall Box, the Extra Box, and the Frame Box.
 
 == Position Box ==
