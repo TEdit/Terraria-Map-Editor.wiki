@@ -16,22 +16,22 @@ The latest downloads, content files and schematics can be found here: [[http://b
 Please read the [[Install Requirements]]!
 
 == TEdit Wiki Navigation ==
-#[[Install Requirements]]
-#[[Getting Started]]
-#[[The Building Blocks of Terraria]]
-#[[Menubar]]
-#[[Toolbar]]
-#[[Active Tray]]
-#[[Information Bar]]
-#[[World Properties]]
-#[[Clipboard]]
-#[[False Color Schematics]]
-#[[Chest-Sign]]
-#[[Shortcuts and Keybindings]]
-#[[Settings]]
-#[[How TEdit manages Saving and Backups]]
-#[[Troubleshooting]]
-#[[Known Limitations]]
+[[Install Requirements]]
+[[Getting Started]]
+[[The Building Blocks of Terraria]]
+[[Menubar]]
+[[Toolbar]]
+[[Active Tray]]
+[[Information Bar]]
+[[World Properties]]
+[[Clipboard]]
+[[False Color Schematics]]
+[[Chest-Sign]]
+[[Shortcuts and Keybindings]]
+[[Settings]]
+[[How TEdit manages Saving and Backups]]
+[[Troubleshooting]]
+[[Known Limitations]]
 
 == ToDo List ==
 
@@ -48,4 +48,3 @@ Logs are located in "My Documents"\My Games\Terraria\TEditLog.txt
 == Terraria Online Threads ==
 The Terraria online official forum thread for TEdit can be found at http://www.terrariaonline.com/threads/35394 <br>
 A thread for user-created schematics is located at http://www.terrariaonline.com/threads/share-your-schematics.74035/
-
