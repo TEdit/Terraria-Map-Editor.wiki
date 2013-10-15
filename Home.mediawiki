@@ -7,10 +7,10 @@ Welcome to the Terraria Map Editor (TEdit 3) wiki!
 [http://binaryconstruct.com/games/terraria/ BinaryConstruct] - Developer <br />
 SinisterStairs - Development <br />
 SineSwiper - Xml Settings <br />
-RionRyan
-NeilWhite
-ShaneK
-Healthtech
+RionRyan <br />
+NeilWhite <br />
+ShaneK <br />
+Healthtech <br />
 Kyphis - Schematics <br />
 Aimeryan - Wiki <br />
 Ahamling27 - Support and Promotion
