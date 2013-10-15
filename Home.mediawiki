@@ -6,9 +6,9 @@ Welcome to the Terraria Map Editor (TEdit 3) wiki!
 
 [http://binaryconstruct.com/games/terraria/ BinaryConstruct] - Developer<br />
 SinisterStairs - Development <br />
-Aimeryan - Wiki<br />
-Kyphis - Schematics<br />
-SineSwiper - Xml Settings<br />
+Aimeryan - Wiki <br />
+Kyphis - Schematics <br />
+SineSwiper - Xml Settings <br />
 Ahamling27 - Support and Promotion
 
 == Downloading TEdit ==
@@ -16,22 +16,22 @@ The latest downloads, content files and schematics can be found here: [[http://b
 Please read the [[Install Requirements]]!
 
 == TEdit Wiki Navigation ==
-[[Install Requirements]]
-[[Getting Started]]
-[[The Building Blocks of Terraria]]
-[[Menubar]]
-[[Toolbar]]
-[[Active Tray]]
-[[Information Bar]]
-[[World Properties]]
-[[Clipboard]]
-[[False Color Schematics]]
-[[Chest-Sign]]
-[[Shortcuts and Keybindings]]
-[[Settings]]
-[[How TEdit manages Saving and Backups]]
-[[Troubleshooting]]
-[[Known Limitations]]
+[[Install Requirements]]<br />
+[[Getting Started]]<br />
+[[The Building Blocks of Terraria]]<br />
+[[Menubar]]<br />
+[[Toolbar]]<br />
+[[Active Tray]]<br />
+[[Information Bar]]<br />
+[[World Properties]]<br />
+[[Clipboard]]<br />
+[[False Color Schematics]]<br />
+[[Chest-Sign]]<br />
+[[Shortcuts and Keybindings]]<br />
+[[Settings]]<br />
+[[How TEdit manages Saving and Backups]]<br />
+[[Troubleshooting]]<br />
+[[Known Limitations]]<br />
 
 == ToDo List ==
 
