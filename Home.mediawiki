@@ -13,8 +13,8 @@ Ahamling27 - Support and Promotion
 
 == Downloading TEdit ==
 The latest downloads, content files and schematics can be found here:<br />
-[[http://binaryconstruct.com/games/tedit]]
-Please read [[Install Requirements]]!
+[[http://binaryconstruct.com/games/tedit]] <br />
+Please read the [[Install Requirements]]!
 
 == TEdit Wiki Navigation ==
 #[[Install Requirements]]
