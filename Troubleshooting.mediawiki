@@ -7,7 +7,7 @@ The Tips page can be used to share any general tips with others on how to use th
 * Make sure you have the latest version.
 * If you have a blank window, try re-installing Terraria through Steam.
 
-If it still doesn't work, create a ticket with the contents of your error log here [http://github.com/BinaryConstruct/Terraria-Map-Editor/issues issues] 
+If it still doesn't work, create a ticket with the contents of your error log here [http://github.com/BinaryConstruct/Terraria-Map-Editor/issues issues]. 
 * You can find your log through TEdit's View Log option under Help, or in the Documents/My Games/Terraria folder. If the contents of "log.txt" is quite large it may be more useful to upload it to one of these sites and paste a link to it in the issue instead:  
 ** http://gist.github.com/  
 ** http://pastebin.com/  
