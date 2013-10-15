@@ -9,8 +9,7 @@
 **64bit - program files (x86)\Steam\steamapps\common\Terraria\content folder.
 **32bit - program files\Steam\steamapps\common\Terraria\content folder.
 *Non-steam versions of Terraria will not be supported
-*If you don't have Terraria installed on the PC you are using there will be no sprite visualization, but the application should still work if you meet the other requirements.
-
+*If you don't have Terraria installed on the PC you are using there will be no sprite visualization, but the application should still work if you meet the other requirements.<br />
 
 Note:
 Some older integrated graphics chipsets (old netbooks/laptops) may not work with XNA. TEdit may or may not work with these older integrated graphics chipsets.
