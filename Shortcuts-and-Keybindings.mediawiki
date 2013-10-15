@@ -14,8 +14,8 @@ Up Arrow - Pans Up<br>
 Down Arrow - Pans Down<br>
 Left Arrow - Pans Left<br>
 Right Arrow - Pans Right<br>
-Ctrl+= - Zoom In<br>
-Ctrl+- - Zoom Out<br>
+Ctrl+=  - Zoom In<br>
+Ctrl+-  - Zoom Out<br>
 
 == Tool keybindings (can be changed in settings.xml) ==
 
