@@ -3,7 +3,7 @@ Welcome to the Terraria Map Editor (TEdit 3) wiki!
 [[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
 
 == Project Contributors ==
-https://github.com/BinaryConstruct/Terraria-Map-Editor/graphs/contributors <br />
+[https://github.com/BinaryConstruct/Terraria-Map-Editor/graphs/contributors Contributors Page] <br />
 [http://binaryconstruct.com/games/terraria/ BinaryConstruct] - Developer <br />
 SinisterStairs - Development <br />
 Aimeryan - Wiki <br />
