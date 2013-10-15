@@ -2,35 +2,21 @@ The active tray is what appears at the top when you select a tool. Most tools wi
 
 == Paint Mode Tray ==
 
-The Paint Mode Tray currently looks like this:
-
-**Image
-
 In the top left of the tray is the eraser toggle. When this is toggled on (gold background) you will erase whatever paint mode type you currently have selected instead of painting.
 
 Below the eraser is the Paint Mode dropdown menu. This is where you can select between painting tiles, walls, tiles and walls at the same time, wire, or liquids as shown:
 
-**Image
-
-To the right of the trap you will see the current Paint Mode box. The tile and wall Paint Mode boxes look like this:
-
-**Image
+To the right of the tray you will see the current Paint Mode box. The tile and wall Paint Mode boxes look like this:
 
 The first (top) dropdown menu is the tile/wall type. This is where you choose want you want to paint. For example, if you want to paint dirt blocks you would pick dirt block. The number on the right is the tile/wall id.
 
 The second dropdown menu, named Mask Mode has three selections: Disable Mask, Edit Empty Tiles, Edit Matching Tiles. This remains true for walls as well, but just ignore that it says tiles specificly.
 
-**Image
-
 The third dropdown menu, named Mask, has all the same choices as the tile/wall type.
 
-Masking is maybe easier shown than explained, however, I shall try to explain it. If the Mask Mode is set to "Edit Matching Tiles" the mask will only let you paint/erase whatever tile/wall type is chosen. It is like putting cardboard over every other tile/wall type so that they will be protected from the paint. If the Mask Mode is set to "Edit Empty Tiles" then the mask will only let you paint tiles/walls over empty spaces. If the Mask Mode is set to "Disable Mask" then you can paint/erase anywhere you like.
+Masking is maybe easier shown than explained, however, I shall try to explain it. If the Mask Mode is set to "Edit Matching Tiles" the mask will only let you paint/erase whatever tile/wall type is chosen as the mask. It is like putting cardboard over every other tile/wall type so that they will be protected from the paint. If the Mask Mode is set to "Edit Empty Tiles" then the mask will only let you paint tiles/walls over empty spaces. If the Mask Mode is set to "Disable Mask" then you can paint/erase anywhere you like.
 
 == Size Tray ==
-
-This tray looks like this:
-
-**Image
 
 As you can probably tell, this tray determines the size of the painting template. This is used for the brush and morph tools.
 
@@ -45,14 +31,6 @@ The third row is the Outline. This turns your solid shape into a hollowed-out sh
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Border_Drawing.png]]
 
 The dropdown menu at the bottom is the shape. Currently you can choose between rectangle(/square) and ellipse(/circle). These are pretty self explanatory, but the shapes may not be perfect if the size is too small.
-
-== Sprites Tray ==
-
-The Sprites Tray is used by the sprites tool to select which sprite and orientation to place on the map. It is located on the right of the editor and it looks like this:
-
-**Image
-
-Other than scrolling down the entire list to manually find the sprite you want you can filter the list using the Filter box at the top. Simply type in part or all of the name of the sprite you want and then click the Filter button on the right (enter does not work).
 
 == Other ==
 
