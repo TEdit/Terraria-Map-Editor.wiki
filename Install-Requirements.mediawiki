@@ -11,5 +11,6 @@
 *Non-steam versions of Terraria will not be supported
 *If you don't have Terraria installed on the PC you are using there will be no sprite visualization, but the application should still work if you meet the other requirements.
 
- Note:
+
+Note:
 Some older integrated graphics chipsets (old netbooks/laptops) may not work with XNA. TEdit may or may not work with these older integrated graphics chipsets.
