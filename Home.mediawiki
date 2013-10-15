@@ -32,7 +32,7 @@ Please read the [[Install Requirements]]!
 [[World Properties]]<br />
 [[Clipboard]]<br />
 [[False Color Schematics]]<br />
-[[Chest-Sign]]<br />
+[[Chest Editor]]<br />
 [[Shortcuts and Keybindings]]<br />
 [[Settings]]<br />
 [[How TEdit manages Saving and Backups]]<br />
