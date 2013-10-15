@@ -10,12 +10,12 @@ Ctrl+Y - Redo<br>
 Ctrl+S - Save<br>
 Ctrl+O - Open<br>
 Esc - Clear current paste buffer or clear selection<br>
-Up Arrow - Pans Up
-Down Arrow - Pans Down
-Left Arrow - Pans Left
-Right Arrow - Pans Right
-Ctrl+= - Zoom In
-Ctrl+- - Zoom Out
+Up Arrow - Pans Up<br>
+Down Arrow - Pans Down<br>
+Left Arrow - Pans Left<br>
+Right Arrow - Pans Right<br>
+Ctrl+= - Zoom In<br>
+Ctrl+- - Zoom Out<br>
 
 == Tool keybindings (can be changed in settings.xml) ==
 
