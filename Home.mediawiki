@@ -14,8 +14,8 @@ Healthtech <br />
 Kyphis - Schematics <br />
 
 '''Other Contributions''' <br />
-Aimeryan - Wiki and Testing <br />
-Ahamling27 - Support and Promotion <br />
+Aimeryan - Wiki Writer and Testing Support <br />
+Ahamling27 - Testing Support and Promotion <br />
 
 == Downloading TEdit ==
 The latest downloads, content files and schematics can be found here: [[http://binaryconstruct.com/games/tedit]] <br />
