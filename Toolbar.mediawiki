@@ -16,7 +16,7 @@ The arrow tool looks like an arrow cursor, the same as the one your used to usin
 
 With the arrow tool selected it is impossible to make any accidental changes to the map and it should only display a 1x1 template. This make the arrow tool useful for getting information from individual tiles via the [[Information Bar]], which is displayed in the bottom left corner.
 
-With the arrow tool selected you can also right-click on chests and signs to see what is inside and edit them. See the [[Chest-Sign]] page for more details.
+With the arrow tool selected you can also right-click on chests and signs to see what is inside and edit them. See the [[Chest Editor]] page for more details.
 
 == Selection Tool ==
 
