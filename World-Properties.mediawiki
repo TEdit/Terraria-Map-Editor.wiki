@@ -46,7 +46,7 @@ Like the blood moon, next night you are ingame say goodbye to your house. No no 
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Surface_Bedrock_Level.png]]
 
-This setting lets you choose the y-coordinate (that is, the vertical height) where the [http://wiki.terrariaonline.com/Layers world layers] begin. The Surface Level is "Level" height in the game; above it is the surface world. Between the surface and bedrock is the Underground layer; it is the brown background area with inset stones that can not be removed (normally). The Bedrock is the top of the Cavern layer; it is the grey background area with inset stones that also can not be removed.
+This setting lets you choose the y-coordinate (that is, the vertical height) where the [http://terraria.gamepedia.com/Layers world layers] begin. The Surface Level is "Level" height in the game; above it is the surface world. Between the surface and bedrock is the Underground layer; it is the brown background area with inset stones that can not be removed (normally). The Bedrock is the top of the Cavern layer; it is the grey background area with inset stones that also can not be removed.
 
 This setting could be useful in a totally underground map, or for one that had little underground, or for anything else that a creative soul can come up with!
 
