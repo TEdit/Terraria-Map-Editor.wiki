@@ -11,7 +11,7 @@ The world name is simply whatever you called your world. It used to be the case 
 
 Long-story-short, to change the world name now, use "[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Menubar#wiki-Other_Functions save as]" and call that file what you want the world to be called. Alternatively, go to the worlds folder (Documents\My Games\Terraria\Worlds) and rename the world.
 
-The world id is purely informative. It is not editable because we're not entirely sure what it does...
+The world id is purely informative. It is not editable because we're not entirely sure what it does... although it is possibly the seed that was used to create the original terrain (and thus changing it would be useless anyhow).
 
 == Is Bloodmoon ==
 
