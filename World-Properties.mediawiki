@@ -21,7 +21,7 @@ If you look carefully you will notice the ingame moon changes each night from ne
 
 Additionally, if you check the Blood Moon checkbox the next night you are ingame will be a bloodmoon.
 
-The "Is Eclipse" option starts a [http://terraria.gamepedia.com/Solar_Eclipse solar eclipse] once you enter the game in Terraria.  
+The "Is Eclipse" option starts a [http://terraria.gamepedia.com/Solar_Eclipse solar eclipse] once you enter the game in Terraria (it may need to be day or wait for the next day, not tested).
 
 == Time ==
 
