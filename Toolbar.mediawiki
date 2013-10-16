@@ -120,7 +120,7 @@ The Old Man point is particularly useful as you can have him spawn in or near an
 
 This tool looks like a black square with an 'S' in the middle.
 
-The sprite placer tool is used with the [needs link] on the right of the editor to place sprites.
+The sprite placer tool is used with the //needs link// on the right of the editor to place sprites.
 
 == Morph Tool ==
 
