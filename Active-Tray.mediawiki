@@ -6,7 +6,7 @@ In the top left of the tray is the eraser toggle. When this is toggled on (gold 
 
 Below the eraser is the Paint Mode dropdown menu. This is where you can select between painting tiles, walls, tiles and walls at the same time, wire, or liquids.
 
-To the right of the tray you will see the current Paint Mode box(es).
+To the right of the tray you will see the current Tile/Wall boxes if appropriate, or the liquid options.
 
 === Tile/Wall Boxes ===
 
@@ -22,17 +22,17 @@ Masking is maybe easier shown than explained, however, I shall try to explain it
 
 As you can probably tell, this tray determines the size of the painting template. This is used for the brush and morph tools.
 
-The first row (top) is for choosing the width. This is the horizontal size, or the size of the x-axis for those familiar with such things. The numbers refer to the number of blocks. A single dirt block would have a width of 1. Twenty dirt blocks side-by-side would have a width of 20. You can either type the number in and click somewhere else on the tray (enter doesn't work), or use the slider.
+The Width row is for determining the horizontal size, or the magnitude of the x-axis for those familiar with such things. The numbers refer to the number of blocks. A single dirt block would have a width of 1. Twenty dirt blocks side-by-side would have a width of 20. You can either type the number in and click somewhere else on the tray (enter doesn't work), or use the slider.
 
-The second row is for choosing the height. This is the vertical size, or the size of the y-axis. The numbers work the same way as they do for the width.
+The Height row is for determining the vertical size, or the magnitude of the y-axis. The numbers work the same way as they do for the width.
 
-At the end of both of these rows is the "Square Width and Height" toggle. This toggle is defaulted to on (gold background) and will make the height and the width always be the same number, thus producing a square. If you turn it off you can change the width and height independently of each other.
+At the end of both of these rows is the "Square Width and Height" toggle. This toggle is defaulted to on (gold background) and will make the height and the width always be the same number, thus producing a square template. If you turn it off you can change the width and height independently of each other.
 
-The third row is the Outline. This turns your solid shape into a hollowed-out shape, with the thickness of the solid border being the number shown. The box at the end of the row is the toggle. Try it out.
+The Outline row turns your solid shape into a hollowed-out shape, with the thickness of the solid border being the number shown. The box at the end of the row is the toggle for turning this feature on/off. Try it out to get a better idea.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Border_Drawing.png]]
 
-The dropdown menu at the bottom is the shape. Currently you can choose between rectangle(/square) and ellipse(/circle). These are pretty self explanatory, but the shapes may not be perfect if the size is too small.
+The dropdown menu at the bottom is the shape. Currently you can choose between rectangle and ellipse. These are pretty self explanatory, but the shapes may not be perfect if the size is too small.
 
 == Other ==
 
