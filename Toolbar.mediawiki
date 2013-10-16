@@ -32,7 +32,7 @@ Here is a selection rectangle drawn in some empty space/air:
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Area.png]]
 
-While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle.
+While there is a selection rectangle present painting can only be done inside that area; if you want to paint elsewhere you must first remove the rectangle. You can do this by right-clicking when you are using the tool.
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Selection_Drawing.png]]
 
