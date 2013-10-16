@@ -7,7 +7,9 @@ If you do not see the world properties panel (located on the right-hand side of 
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_World_Name.png]]
 
-The world name is simply whatever you called your world. This is handy because if you haven't renamed the .wld file it can be easy to open the wrong world. Furthermore, you can edit it with the editor if you want to change it.
+The world name is simply whatever you called your world. It used to be the case that editing this would allow you change your world name and it would stay that way. However, in one the Terraria patches they changed the .wld file names from world1.wld, world2.wld, world3.wld, etc to nameofworld.wld, nameofworld.wld, etc. It seems that changing the .wld name will also change the name of the world itself once you have used Terraria again. Similarly, '''not''' changing the .wld name will mean that any name you give the world in this world properties panel will not remain the case once you have used Terraria again.
+
+Long-story-short, to change the world name now, use "[[Menubar save as]]" and call that file what you want the world to be called.
 
 The world id is purely informative. It is not editable because we're not entirely sure what it does...
 
