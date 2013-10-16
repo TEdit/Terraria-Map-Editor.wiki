@@ -13,17 +13,15 @@ Long-story-short, to change the world name now, use "[https://github.com/BinaryC
 
 The world id is purely informative. It is not editable because we're not entirely sure what it does... although it is possibly the seed that was used to create the original terrain (and thus changing it would be useless anyhow).
 
-== Is Bloodmoon ==
-
-[[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Blood_Moon.png]]
-
-When this option is checked the next night you are ingame will be a bloodmoon.
-
 == Moon Phase ==
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_Moon_Phase.png]]
 
 If you look carefully you will notice the ingame moon changes each night from new moon to full moon and back! This option changes the current moon - maybe your custom map is werewolf themed???
+
+Additionally, if you check the Blood Moon checkbox the next night you are ingame will be a bloodmoon.
+
+The "Is Eclipse" option starts a [http://terraria.gamepedia.com/Solar_Eclipse solar eclipse] once you enter the game in Terraria.  
 
 == Is 'Bossname' Dead ==
 
