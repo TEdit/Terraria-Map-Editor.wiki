@@ -7,9 +7,9 @@ If you do not see the world properties panel (located on the right-hand side of 
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_World_Name.png]]
 
-The world name is simply whatever you called your world. It used to be the case that editing this would allow you change your world name and it would stay that way. However, in one the Terraria patches they changed the .wld file names from world1.wld, world2.wld, world3.wld, etc to nameofworld.wld, nameofworld.wld, etc. It seems that changing the .wld name will also change the name of the world itself once you have used Terraria again. Similarly, '''not''' changing the .wld name will mean that any name you give the world in this world properties panel will not remain the case once you have used Terraria again - it will change back to what is was because the .wld file is still named that.
+The world name is simply whatever you called your world. It used to be the case that editing this would allow you change your world name and it would stay that way. However, in one of the Terraria patches this changed.
 
-Long-story-short, to change the world name now, use "[https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Menubar#wiki-Other_Functions save as]" and call that file what you want the world to be called. Alternatively, go to the worlds folder (Documents\My Games\Terraria\Worlds) and rename the world.
+To change the world name now is more complex and involves deleting (or editing if you know how) the .map file for that world as well as changing the .wld name and the world name in world properties panel to the new name. If you delete the .map file you will lose the associated discovered area (as shown in the new minimap option in game). However, if you wish to do this you will find the .map file at Documents\My Games\Terraria\Players\''CharacterName'' - it will have a name like 2027392058.
 
 The world id is purely informative. It is not editable because we're not entirely sure what it does... although it is possibly the seed that was used to create the original terrain (and thus changing it would be useless anyhow).
 
