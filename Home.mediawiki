@@ -10,7 +10,7 @@ HerbertV - Sprite Variants <br />
 Kyphis - Schematics <br />
 NeilWhite - Conflict Resolution and Honey <br />
 RlonRyan - Development <br />
-ShaneK - Jumping To Chests <br />
+ShaneK - Jumping to Chests <br />
 SineSwiper - Xml Settings <br />
 SinisterStairs - Development <br />
 
