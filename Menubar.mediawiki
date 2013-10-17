@@ -22,7 +22,7 @@ Save As is a more specialised save function that allows you to save as a differe
 
 Enable Autosave is as it sounds; it turns on the autosave option. The editor should automatically save every so often, like every 5 minutes or something similar.
 
-The Auto Check Updates options (yeah, there are two at the moment!) checks for updates - one is a toggle to do this automatically and the other manually performs the check.
+On Startup Check Updates does what it says (it checks for updates on startup...), while the Check For Updates option can be used to manually check for updates.
 
 Exit quits the program.
 
