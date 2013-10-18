@@ -1,12 +1,12 @@
 == Replacing All Tiles Of One Type ==
 You can use masks to easily replace all tiles of one type in your world.
 
-# Use the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Toolbar#wiki-Brush_Tool brush tool]
-# Unlock the ratio
-# Set Height to maximum
-# Set Width to minimum
-# Zoom out
-# Swipe the brush across the map a few times and all tiles of the mask type will be replaced with the brush type.
+1. Use the [https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Toolbar#wiki-Brush_Tool brush tool]
+2. Unlock the ratio
+3. Set Height to maximum
+4. Set Width to minimum
+5. Zoom out
+6. Swipe the brush across the map a few times and all tiles of the mask type will be replaced with the brush type.
 <br />
 You may want to only swipe over some of the map at a time if you find the editor starts to slow down or crashes.
 
