@@ -22,4 +22,4 @@ You can find your log through TEdit's View Log option under Help, or in the Docu
 * http://gist.github.com/  
 * http://pastebin.com/ <br>
 
-Include in your ticket any further information you can give that leads up to the problem as this may help narrow down the issue.
+ Include in your ticket any further information you can give that leads up to the problem as this may help narrow down the issue.
