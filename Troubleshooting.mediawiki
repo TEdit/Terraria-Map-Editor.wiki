@@ -14,6 +14,8 @@ You can find your log through TEdit's View Log option under Help, or in the Docu
 * http://pastebin.com/  
 
 === Program does not open ===
+Try the general troubleshooting first. If no luck, try these:
+
 * Open task manager (CTRL+SHIFT+ESC), switch to the processes tab, sort by name and watch for TEditXna.exe to verify the process starts.
 * Check your program files for the TEdit folder and attempt to launch the exe directly from there.
 ** C:\Program Files (x86)\TEdit 3\TEditXna.exe or C:\Program Files\TEdit 3\TEditXna.exe
