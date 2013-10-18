@@ -51,6 +51,7 @@ Fork the master branch and create a pull request. Be sure to request merging int
 If you have an issue or crash log, create a [http://gist.github.com/ Gist] and link it in an [http://github.com/BinaryConstruct/Terraria-Map-Editor/issues issue].
 
 Logs are located in "My Documents"\My Games\Terraria\TEditLog.txt
+https://github.com/BinaryConstruct/Terraria-Map-Editor/wiki/Troubleshooting
 
 == Terraria Online Threads ==
 The Terraria online official forum thread for TEdit can be found at http://www.terrariaonline.com/threads/35394 <br>
