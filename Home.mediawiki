@@ -52,7 +52,7 @@ If you have an issue or crash log, create a [http://gist.github.com/ Gist] and l
 
 Logs are located in "My Documents"\My Games\Terraria\TEditLog.txt
 
-See [Troubleshooting]
+See [[Troubleshooting]]
 
 == Terraria Online Threads ==
 The Terraria online official forum thread for TEdit can be found at http://www.terrariaonline.com/threads/35394 <br>
