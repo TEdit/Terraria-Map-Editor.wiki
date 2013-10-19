@@ -7,11 +7,13 @@ If you do not see the world properties panel (located on the right-hand side of 
 
 [[http://binaryconstruct.github.com/Terraria-Map-Editor/images/wiki/TEdit_World_Name.png]]
 
-The world name is simply whatever you called your world. It used to be the case that editing this would allow you change your world name and it would stay that way. However, in one of the Terraria patches this changed.
+The world name is simply whatever you called your world. It used to be the case that just editing this would allow you change your world name and it would stay that way. However, in one of the Terraria patches this changed.
 
-To change the world name now is more complex and involves deleting (or editing if you know how) the .map file for that world as well as changing the .wld name and the world name in world properties panel to the new name. If you delete the .map file you will lose the associated discovered area (as shown in the new minimap option in game). However, if you wish to do this you will find the .map file at Documents\My Games\Terraria\Players\''CharacterName'' - it will have a name like 2027392058.
+To change the world name now, change this world name in TEdit and then use Save As and save the file with the exact same new name. This works for most people.
 
-The world id is purely informative. It is not editable because we're not entirely sure what it does... although it is possibly the seed that was used to create the original terrain (and thus changing it would be useless anyhow).
+For some people for some reason it can be more complex and involves deleting (or editing if you know how) the .map file for that world as well. If you delete the .map file you will lose the associated discovered area (as shown in the new minimap option in game). However, if you wish to do this you will find the .map file at Documents\My Games\Terraria\Players\"CharacterName" - it will have a name like 2027392058.
+
+Regarding the world id, this is purely informative. It is not editable because we're not entirely sure what it does... although it is possibly the seed that was used to create the original terrain (and thus changing it now would be useless anyhow since the map generation is already complete).
 
 == Moon Phase ==
 
