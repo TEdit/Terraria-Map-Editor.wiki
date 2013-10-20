@@ -2,8 +2,8 @@ The Tips page can be used to share any general tips with others on how to use th
 
 == General Troubleshooting ==
 
-* Be sure you extracted all the contents of the zip to a folder (if not using the auto-installer).
 * Check the [[Install-Requirements]] page for the requirements to run the editor.
+* If installing from a zip and not an installer, be sure you extracted all the contents of the zip file.
 * Make sure you have the latest version.
 * If you have a blank window, try re-installing Terraria through Steam.
 
