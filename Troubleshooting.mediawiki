@@ -16,7 +16,7 @@ Try the general troubleshooting first. If no luck, try these:
 
 == What now? ==
 
-If it still doesn't work, create a ticket with the contents/link of your error log here [http://github.com/BinaryConstruct/Terraria-Map-Editor/issues issues]. 
+If it still doesn't work, create a ticket with the contents/link of your error log [http://github.com/BinaryConstruct/Terraria-Map-Editor/issues here]. 
 
 Include in your ticket any further information you can give that leads up to the problem as this may help narrow down the issue.
 
