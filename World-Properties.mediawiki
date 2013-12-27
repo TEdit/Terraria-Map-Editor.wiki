@@ -31,6 +31,15 @@ The "Is Eclipse" option starts a [http://terraria.gamepedia.com/Solar_Eclipse so
 
 This scale represents the time of day/night it is ingame. Move it to where you desire. The Is Day Time checkbox allows you to switch between whether the slider represents day or night, and the slider background will change to show this. The slider basically represents a 12-hour period; that period could be the day period or it could be the night period, based on whether the checkbox is ticked or not.
 
+== Rain ==
+
+This scale represents the length of time rain will go on for.
+
+Note: Currently, it seems checking or unchecking the box does not start or stop the rain. You can stop the rain by reducing its time, but there does not seem to be a way to start it; even if you adjust the scale accordingly.
+
+== Clouds ==
+
+Can be used in conjunction with rain. Consists of two scales, one for the number of clouds seen in the background (possibly affecting brightness from the background); and another scale for the wind speed/direction (direction needs to be confirmed).
 
 == Smashed Orbs ==
 
