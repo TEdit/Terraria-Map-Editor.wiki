@@ -1,0 +1,27 @@
+The Tips page can be used to share any general tips with others on how to use the editor in particular ways.
+
+## General Troubleshooting
+
+* Check the [Install Requirements](Install-Requirements) page for the requirements to run the editor.
+* If installing from a zip and not an installer, be sure you extracted all the contents of the zip file.
+* Make sure you have the latest version.
+* If you have a blank window, try re-installing Terraria through Steam.
+
+### Program does not open
+Try the general troubleshooting first. If no luck, try these:
+
+- Open task manager (<kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>ESC</kbd>), switch to the processes tab, sort by name and watch for TEditXna.exe to verify the process starts.
+- Check your program files for the TEdit folder and attempt to launch the exe directly from there.
+  - `C:\Program Files (x86)\TEdit 3\TEditXna.exe`
+  - or
+  - `C:\Program Files\TEdit 3\TEditXna.exe`
+
+## What now?
+
+If it still doesn't work, create a ticket with the contents/link of your error log [here](http://github.com/BinaryConstruct/Terraria-Map-Editor/issues).
+
+Include in your ticket any further information you can give that leads up to the problem as this may help narrow down the issue.
+
+You can find your log through TEdit's View Log option under Help, or in the Documents/My Games/Terraria folder. If the contents of `log.txt` is quite large it may be more useful to upload it to one of these sites and paste a link to it in the issue instead:  
+- http://gist.github.com/
+- http://pastebin.com/
