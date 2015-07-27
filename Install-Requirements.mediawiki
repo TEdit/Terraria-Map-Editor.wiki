@@ -4,8 +4,8 @@
 *DotNet Framework 4.0 Full: [http://www.microsoft.com/download/en/details.aspx?id=17718]
 ====For Sprite Viewing====
 *Terraria must be installed using Steam. If not, the data files must be in your steam folder, normally
-**64bit: Program Files (x86)\Steam\steamapps\common\Terraria\content
-**32bit: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Program Files\Steam\steamapps\common\Terraria\content
+**64bit: <code>Program Files (x86)\Steam\steamapps\common\Terraria\content</code>
+**32bit: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<code>Program Files\Steam\steamapps\common\Terraria\content</code>
 *Non-steam versions of Terraria will not be supported
 *If you don't have Terraria installed on the PC you are using there will be no sprite visualization, but the application should still work if you meet the other requirements.
 <br />
