@@ -4,8 +4,10 @@ You may customize the default settings of TEdit by editing the settings.xml file
 
 == App ==
 
+=== Size ===
 If you wish to change TEdit's default size when launched, edit the &lt;App&gt; Width and Height values.
 
+=== Steam Cloud ===
 ''In an upcoming release:''  When opening and saving worlds, TEdit defaults to your local world's folder.  If you use Steam Cloud to save your worlds, you may uncomment the &lt;SteamUserId&gt; setting and TEdit will default to your Steam Cloud location.  If you have more than one Steam user on your computer, you will need to explicitly set your Steam UserID.  (Example:  &lt;SteamUserId&gt;12345&lt;/SteamUserId&gt;)
 
 == Shortcut Keys ==
