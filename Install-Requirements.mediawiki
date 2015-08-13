@@ -8,7 +8,7 @@
 **32bit: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<code>Program Files\Steam\steamapps\common\Terraria\content</code>
 *Non-steam versions of Terraria will not be supported
 *If you don't have Terraria installed on the PC you are using there will be no sprite visualization, but the application should still work if you meet the other requirements.
-**If you don't have Terraria installed but have a copy of Terraria/Content (e.g. shared network drive, virtual machine, USB drive, etc.), you can edit &lt;AltC&gt; in settings.xml to point to your custom Terraria/Content location.
+**If you don't have Terraria installed but have a copy of Terraria/Content (e.g. shared network drive, virtual machine, USB drive, etc.), you can uncomment and edit &lt;AltC&gt; in settings.xml to point to your custom Terraria/Content location.
 <br />
 Note:
 Some older integrated graphics chipsets (old netbooks/laptops) may not work with XNA. TEdit may or may not work with these older integrated graphics chipsets.
