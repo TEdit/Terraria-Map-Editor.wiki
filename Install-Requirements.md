@@ -3,7 +3,7 @@
 *DotNet Framework 4.5 Full: [http://www.microsoft.com/en-us/download/details.aspx?id=30653]
 *DirectX 11: [https://support.microsoft.com/en-us/kb/179113]
 
-Windows XP is not officially supported. [http://windows.microsoft.com/en-us/eos]
+Windows XP is **not **officially supported. [http://windows.microsoft.com/en-us/eos]
 ====For Sprite Viewing====
 *Terraria must be installed using Steam. If not, the data files must be in your steam folder, normally
 **64bit: <code>Program Files (x86)\Steam\steamapps\common\Terraria\content</code>
