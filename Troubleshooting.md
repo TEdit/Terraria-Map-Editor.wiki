@@ -2,7 +2,7 @@ The Tips page can be used to share any general tips with others on how to use th
 
 # Error Log
 
-Logs are located in "My Documents"\My Games\Terraria\TEditLog.txt
+**Logs are located in "My Documents"\My Games\Terraria\TEditLog.txt**
 
 ## General Troubleshooting
 
