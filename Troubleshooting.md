@@ -1,9 +1,10 @@
 The Tips page can be used to share any general tips with others on how to use the editor in particular ways.
 
-## General Troubleshooting
+# Error Log
 
-If you have an issue or crash log, create a Gist and link it in an issue.
 Logs are located in "My Documents"\My Games\Terraria\TEditLog.txt
+
+## General Troubleshooting
 
 * Check the [Install Requirements](Install-Requirements) page for the requirements to run the editor.
 * If installing from a zip and not an installer, be sure you extracted all the contents of the zip file.
