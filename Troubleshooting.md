@@ -23,8 +23,9 @@ Try the general troubleshooting first. If no luck, try these:
 
 If it still doesn't work, create a ticket with the contents/link of your error log [here](http://github.com/BinaryConstruct/Terraria-Map-Editor/issues).
 
-Include in your ticket any further information you can give that leads up to the problem as this may help narrow down the issue.
-
-You can find your log through TEdit's View Log option under Help, or in the Documents/My Games/Terraria folder. If the contents of `log.txt` is quite large it may be more useful to upload it to one of these sites and paste a link to it in the issue instead:  
 - http://gist.github.com/
 - http://pastebin.com/
+
+Include in your ticket any further information you can give that leads up to the problem as this may help narrow down the issue.
+
+You can find your log through TEdit's View Log option under Help, or in the Documents/My Games/Terraria folder. If the contents of `log.txt` is quite large it may be more useful to upload it to one of the paste sites.
