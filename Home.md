@@ -1,6 +1,6 @@
 Welcome to the Terraria Map Editor (TEdit 3) wiki!
 
-<https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/master/Icons/tedit.png>
+!(images/tedit.png)
 
 Project Contributors
 --------------------
