@@ -1,9 +1,10 @@
-Using TEdit
+Using TEdit [Home](Home)
 * [Terraria Basics](Basics)
 * [Getting Started](Getting Started)
 * [Toolbar](Toolbar)
 * [Active Tray](Active Tray)
 * [Menu and Info Bars](Menu and Info Bars)
+* [Shortcuts and Keybindings](Shortcuts and Keybindings)
 * Panels
     * [Chest Editor](Chest Editor)
     * [Clipboard](Clipboard)
@@ -12,8 +13,8 @@ Using TEdit
 
 
 Troubleshooting
+* [Troubleshooting](Troubleshooting)
 * [Known Limitations](Known Limitations)
-* 
 
 Advanced Topics
 * [Settings](Settings)
