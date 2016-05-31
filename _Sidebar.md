@@ -1,5 +1,6 @@
 Using TEdit
-* (Basics)
+* [Terraria Basics](Basics)
+* [Active Tray](Active Tray)
 
 Advanced Topics
 * [Settings](Settings)
