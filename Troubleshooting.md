@@ -4,10 +4,6 @@ The Tips page can be used to share any general tips with others on how to use th
 
 Logs are located in **"My Documents"\My Games\Terraria\TEditLog.txt**
 
-
-***
-
-
 ## General Troubleshooting
 
 * Check the [Install Requirements](Install-Requirements) page for the requirements to run the editor.
@@ -21,7 +17,6 @@ Try the general troubleshooting first. If no luck, try these:
 - Open task manager (<kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>ESC</kbd>), switch to the processes tab, sort by name and watch for TEditXna.exe to verify the process starts.
 - Check your program files for the TEdit folder and attempt to launch the exe directly from there.
   - `C:\Program Files (x86)\TEdit 3\TEditXna.exe`
-  - or
   - `C:\Program Files\TEdit 3\TEditXna.exe`
 
 ## What now?
