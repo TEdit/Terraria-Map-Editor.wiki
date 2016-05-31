@@ -1,6 +1,6 @@
 The tool section is located on the left of the editor.
 
-## Arrow Tool - [A]
+## Arrow Tool [A]
 
 The arrow tool looks like an arrow cursor, the same as the one your used to using when using your computer.
 
@@ -10,7 +10,7 @@ With the arrow tool selected it is impossible to make any accidental changes to 
 
 With the arrow tool selected you can also right-click on chests and signs to see what is inside and edit them. See the [Chest Editor](Chest Editor) page for more details.
 
-## Selection Tool - [S]
+## Selection Tool [S]
 
 The selection tool looks like a blue square. 
 
@@ -36,7 +36,7 @@ If you right-click on things it will pick them for the mask.
 
 The picker tool uses the [Paint Mode](Active-Tray#wiki-Paint_Mode_Tray) to show what you have picked.
 
-## Pencil Tool - [E]
+## Pencil Tool [E]
 
 The pencil tool looks like a pencil.
 
@@ -50,7 +50,7 @@ If you hold down left-click you will have free drawing - i.e. you can draw in an
 
 The pencil tool uses the [Paint Mode Tray](Active-Tray#wiki-Paint_Mode_Tray) to select what you paint.
 
-## Brush Tool - [B]
+## Brush Tool [B]
 
 The brush tool looks like a brush.
 
@@ -64,7 +64,7 @@ Like the pencil tool, straight lines can be drawn horizontally (right-click) and
 
 The brush tool uses the [Paint Mode Tray](Active-Tray#wiki-Paint_Mode_Tray) to select what you paint and the [Size Tray](Active-Tray#wiki-Size_Tray) to select the size and shape of your brush strokes.
 
-## Fill Tool - [F]
+## Fill Tool [F]
 
 The fill tool looks like tipped bucket with paint coming out.
 
@@ -82,7 +82,7 @@ You can also use the selection tool to contain a fill action.
 
 The fill tool use the [Paint Mode Tray](Active-Tray#wiki-Paint_Mode_Tray) to select what to paint.
 
-## Point Tool - [P]
+## Point Tool [P]
 
 This tool looks like a world.
 
@@ -98,7 +98,7 @@ The NPC points are the points where those NPCs sleeps at night and tends to patr
 
 The Old Man point is particularly useful as you can have him spawn in or near an arena you have built especially to fight his alter ego. He could even have his own room in your base if you so choose, but I wouldn't recommend talking to him at night!
 
-## Sprite Placer Tool - [T]
+## Sprite Placer Tool [T]
 
 This tool looks like a black square with an 'S' in the middle.
 
