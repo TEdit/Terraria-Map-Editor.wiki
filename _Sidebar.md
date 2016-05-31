@@ -4,7 +4,7 @@ Using TEdit
 * [Active Tray](Active Tray)
 * [Chest Editor](Chest Editor)
 * [Clipboard](Clipboard)
-* [World Properties]
+* [World Properties](World Properties)
 
 
 
