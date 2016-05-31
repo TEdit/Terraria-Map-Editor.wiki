@@ -20,5 +20,5 @@
 
 ## Advanced Topics
 * [Settings](Settings)
-* [Image Schematics](Image Schematics)
 * [Saves and Backups](Saves and Backups)
+* [Image Schematics](Image Schematics)
