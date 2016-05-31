@@ -1,25 +1,7 @@
 Welcome to the Terraria Map Editor (TEdit 3) wiki!
 
 ![icon](https://raw.githubusercontent.com/TEdit/Terraria-Map-Editor/master/Icons/tedit.png)
-
-Project Contributors
---------------------
-
-**[Contributors Page]**
-[BinaryConstruct] - Developer
-Healthtech - Wall, Tile and Tree Textures
-HerbertV - Sprite Variants
-Kyphis - Schematics
-NeilWhite - Conflict Resolution and Honey
-RlonRyan - Development
-ShaneK - Jumping to Chests
-SineSwiper - Xml Settings
-SinisterStairs - Development
-zinfinion - Tile Updates
-
-**Other Contributions**
-Ahamling27 - Testing Support and Promotion
-Aimeryan - Wiki Writer and Testing Support
+**[Project Contributors](Contributors Page)**
 
 Downloading TEdit
 -----------------
