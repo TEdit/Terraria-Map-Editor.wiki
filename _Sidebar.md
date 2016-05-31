@@ -1,5 +1,5 @@
 Using TEdit
-* [Basics]
+* (Basics)
 
 Advanced Topics
 * [Settings](Settings)
