@@ -1,3 +1,6 @@
+## Warning
+These schematics do not contain all data for a tile. Only use them if there is no other option or you want an image to display.
+
 File Format: 24 bit PNG Image
 
 Examples
