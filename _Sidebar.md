@@ -3,12 +3,12 @@ Using TEdit
 * [Getting Started](Getting Started)
 * [Toolbar](Toolbar)
 * [Active Tray](Active Tray)
-* [World Properties](World Properties)
 * [Menu and Info Bars](Menu and Info Bars)
 * Panels
     * [Chest Editor](Chest Editor)
     * [Clipboard](Clipboard)
-    * [Tips](Tips)
+    * [World Properties](World Properties)
+* [Tips](Tips)
 
 
 Troubleshooting
