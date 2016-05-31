@@ -13,6 +13,7 @@ Using TEdit [Home](Home)
 
 
 Troubleshooting
+* [Install Requirements](Install Requirements)
 * [Troubleshooting](Troubleshooting)
 * [Known Limitations](Known Limitations)
 
