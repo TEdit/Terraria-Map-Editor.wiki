@@ -16,7 +16,7 @@ The dropdown menu named Mask Mode has three selections: Disable Mask, Edit Empty
 
 The dropdown menu named Mask has all the same choices as the tile/wall type. This is where you choose what you want to use as your mask.
 
-Masking is maybe easier shown than explained, however, I shall try to explain it. If the Mask Mode is set to “Edit Matching Tiles” the mask will only let you paint/erase **over** whatever tile/wall type is chosen as the mask. It is like putting cardboard over every other tile/wall type that is not chosen so that they will be protected from the paint. If the Mask Mode is set to “Edit Empty Tiles” then the mask will only let you paint tiles/walls over empty spaces. If the Mask Mode is set to “Disable Mask” then you can paint/erase anywhere you like (barring other restrictions such as if the [Selection Tool](World_Properties) is currently in place somewhere).
+Masking is maybe easier shown than explained, however, I shall try to explain it. If the Mask Mode is set to “Edit Matching Tiles” the mask will only let you paint/erase **over** whatever tile/wall type is chosen as the mask. It is like putting cardboard over every other tile/wall type that is not chosen so that they will be protected from the paint. If the Mask Mode is set to “Edit Empty Tiles” then the mask will only let you paint tiles/walls over empty spaces. If the Mask Mode is set to “Disable Mask” then you can paint/erase anywhere you like (barring other restrictions such as if the [Selection Tool](Toolbar#selection-tool---s) is currently in place somewhere).
 
 ## Size Tray
 
