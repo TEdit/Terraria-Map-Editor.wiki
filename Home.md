@@ -17,11 +17,11 @@ Fork the master branch and create a pull request. Be sure to request merging int
 Issues? <span style="color:red;">Crashes</span> ?
 -------------------------------------------------
 
+See [Troubleshooting](Troubleshooting)
+
 If you have an issue or crash log, create a [Gist] and link it in an [issue].
 
-Logs are located in “My Documents”\\My Games\\Terraria\\TEditLog.txt
-
-See [Troubleshooting]
+Logs are located in `My Documents\My Games\Terraria\TEditLog.txt`
 
 Terraria Online Threads
 -----------------------
