@@ -27,11 +27,11 @@ To zoom in or out of the map roll you mouse wheel. You can also use Ctrl+= and C
 Next Steps
 ----------
 
-Now that you have the editor up, you will probably want to check out the [The Building Blocks of Terraria], the [Menubar], the [Toolbar], and [Information Bar] pages. At some point you will also want to check out the [World Properties] page and learn what can be done there to help shape your world. The [Clipboard] page will help you out if you want to learn how to use schematics.
+Now that you have the editor up, you will probably want to check out the [Basics](Basics), the [Menubar], the [Toolbar], and [Information Bar] pages. At some point you will also want to check out the [World Properties] page and learn what can be done there to help shape your world. The [Clipboard] page will help you out if you want to learn how to use schematics.
 
-  [Install Requirements]: Install_Requirements "wikilink"
-  [Shortcuts and Keybindings]: Shortcuts_and_Keybindings "wikilink"
-  [The Building Blocks of Terraria]: The_Building_Blocks_of_Terraria "wikilink"
+  [Install Requirements]: Install-Requirements "wikilink"
+  [Shortcuts and Keybindings]: Shortcuts-and-Keybindings "wikilink"
+  [The Building Blocks of Terraria]: Basics "wikilink"
   [Menubar]: Menubar "wikilink"
   [Toolbar]: Toolbar "wikilink"
   [Information Bar]: Information_Bar "wikilink"
