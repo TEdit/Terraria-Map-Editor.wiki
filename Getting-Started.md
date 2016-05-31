@@ -34,6 +34,6 @@ Now that you have the editor up, you will probably want to check out the [Basics
   [The Building Blocks of Terraria]: Basics "wikilink"
   [Menubar]: Menubar "wikilink"
   [Toolbar]: Toolbar "wikilink"
-  [Information Bar]: Information_Bar "wikilink"
-  [World Properties]: World_Properties "wikilink"
+  [Information Bar]: Information-Bar "wikilink"
+  [World Properties]: World-Properties "wikilink"
   [Clipboard]: Clipboard "wikilink"
