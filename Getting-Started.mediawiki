@@ -12,7 +12,7 @@ To load up the editor, if using Windows you can find it under All Programs in th
 
 You can also start the program from the folder it was installed in - it should be named TEditXna.exe and display the TEdit custom icon:
 
-[[https://github.com/BinaryConstruct/Terraria-Map-Editor/raw/release/Icons/tedit.png]]
+[[https://github.com/tedit/Terraria-Map-Editor/raw/master/Icons/tedit.png]]
 
 == Moving around in the Editor ==
 
