@@ -1,4 +1,4 @@
-Using TEdit [Home](Home)
+## Using TEdit [Home](Home)
 * [Terraria Basics](Basics)
 * [Getting Started](Getting Started)
 * [Toolbar](Toolbar)
@@ -12,12 +12,12 @@ Using TEdit [Home](Home)
 * [Tips](Tips)
 
 
-Troubleshooting
+## Troubleshooting
 * [Install Requirements](Install Requirements)
 * [Troubleshooting](Troubleshooting)
 * [Known Limitations](Known Limitations)
 
-Advanced Topics
+## Advanced Topics
 * [Settings](Settings)
 * [Image Schematics](Image Schematics)
 * [Saves and Backups](Saves and Backups)
