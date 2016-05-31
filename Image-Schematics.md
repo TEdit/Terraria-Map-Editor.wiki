@@ -1,6 +1,3 @@
-False Color Schematics
-======================
-
 File Format: 24 bit PNG Image
 
 Examples
