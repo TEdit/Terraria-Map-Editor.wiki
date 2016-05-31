@@ -1,3 +1,5 @@
+# Menu
+
 The menubar is located at the top left of the editor.
 
 ## File
