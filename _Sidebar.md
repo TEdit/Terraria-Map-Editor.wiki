@@ -18,3 +18,5 @@ Troubleshooting
 
 Advanced Topics
 * [Settings](Settings)
+* [Image Schematics](Image Schematics)
+* [Saves and Backups](Saves and Backups)
