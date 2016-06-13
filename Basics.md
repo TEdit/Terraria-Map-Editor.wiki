@@ -27,7 +27,7 @@ Mechanically they exist on the same layer as tiles and liquids, meaning they can
 Wire
 ----
 
-There are (currently!) three differently coloured [wires](http://terraria.gamepedia.com/Wire); red, blue, green. Each type of wire is on its own layer and does not interfere with each other (although they can visually obscure each other). They can be placed anywhere without restrictions both in the editor and Terraria and they do not adhere to gravity.
+There are (currently) four differently coloured [wires](http://terraria.gamepedia.com/Wire); red, blue, green, and yellow. Each type of wire is on its own layer and does not interfere with each other (although they can visually obscure each other). They can be placed anywhere without restrictions both in the editor and Terraria and they do not adhere to gravity.
 
 Wires have distance limitations when connecting things (I've heard varying limitations of 1000, 2000 and 3000 units; I am not sure which one is correct, although the official Terraria wiki says 2000), so keep that in mind.
 
@@ -36,7 +36,7 @@ When connecting wires to tiles/sprites make sure they share at least one space t
 Actuators
 ---------
 
-Recently added (at the time of writing), [actuators](http://terraria.gamepedia.com/Actuator) can be used to toggle the state of a tile (but not sprites). This makes the tile they are placed on non-solid when toggled (using wire and a switch of some form). They exist on a separate layer to anything else and can be placed with no restrictions, just like wires.
+[Actuators](http://terraria.gamepedia.com/Actuator) can be used to toggle the state of a tile (but not sprites). This makes the tile they are placed on non-solid when toggled (using wire and a switch of some form). They exist on a separate layer to anything else and can be placed with no restrictions, just like wires.
 
 Points
 ------
@@ -44,6 +44,3 @@ Points
 Points are a little different than the rest. You wont see points in Terraria because they are invisible. Nevertheless, points are just as important and they can be used to shape your world in different ways.
 
 Points refer to the location on the map that something happens. This may be the point where the nurse sleeps. It may be the point where the dungeon starts. It could even be the point where your friends enter the world for the first time to fall to their death, er, start off their adventures.
-
-
-  [actuators]: 
