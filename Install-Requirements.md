@@ -1,7 +1,7 @@
 ##REQUIRED - You MUST do these, if you are having issues please uninstall/reinstall the following.
  * Latest DotNet Framework [https://www.microsoft.com/net]
  * DirectX 11: [https://support.microsoft.com/en-us/kb/179113]
-
+ * Update your Graphics Driver to latests release (not beta) version
 
 Windows XP is **not** officially supported. [http://windows.microsoft.com/en-us/eos]
 
@@ -16,3 +16,4 @@ Windows XP is **not** officially supported. [http://windows.microsoft.com/en-us/
 
 ##Note
 Some older integrated graphics chipsets, old netbooks/laptops, may not work! TEdit may or may not work with these older integrated graphics chipsets.
+nVidia 770 are known to have issues with certain driver versions, please update and reinstall DirectX/.Net
