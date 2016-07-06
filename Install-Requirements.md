@@ -17,3 +17,4 @@ Windows XP is **not** officially supported. [http://windows.microsoft.com/en-us/
 ##Note
 * Some older integrated graphics chipsets, old netbooks/laptops, may not work! TEdit may or may not work with these older integrated graphics chipsets.
 * nVidia 770 are known to have issues with certain driver versions, please update and reinstall DirectX/.Net
+* If you have the option of using Integrated Graphics or GPU (nVidia/ATI) and are having issues, try switching this setting.
