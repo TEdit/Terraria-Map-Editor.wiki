@@ -16,7 +16,7 @@ The selection tool looks like a blue square.
 
 ![](images/TEdit_Selection_Tool.png)
 
-When using this tool you can select a section of the map (as a rectangle) by holding down left-click. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected or using Ctrl+D.
+When using this tool you can select a section of the map (as a rectangle) by holding down left-click. You can also further expand the area you've already selected by holding Shift+left-click and dragging. If you want to clear the rectangle you can do so by right-clicking somewhere on the map while the selection tool is selected or using Ctrl+D. You can also load your previous selection with Ctrl+right-click, and can even use Shift+left-click and drag to expand it.
 
 Here is a selection rectangle drawn in some empty space/air:
 
@@ -46,7 +46,7 @@ The pencil tool paints only one tile at a time. This makes it exceptionally usef
 
 ![](images/TEdit_Pencil_Drawing.png)
 
-If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges, tunnels, buildings, etc. If you hold down left ''and'' right-click at the same time you can draw vertical straight lines.
+If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges, tunnels, buildings, etc. If you hold down left ''and'' right-click at the same time you can draw vertical straight lines. You can also draw a line from one point to another by clicking your starting point, holding Shift and clicking on your end point.
 
 The pencil tool uses the [Paint Mode Tray](Active-Tray#wiki-Paint_Mode_Tray) to select what you paint.
 
@@ -60,7 +60,7 @@ The brush tool can paint a wide area of blocks.
 
 ![](images/TEdit_Brush_Drawing.png)
 
-Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click).
+Like the pencil tool, straight lines can be drawn horizontally (right-click) and vertically (left-click + right-click). You can also use the same Shift + left-click method for drawing point-to-point lines
 
 The brush tool uses the [Paint Mode Tray](Active-Tray#wiki-Paint_Mode_Tray) to select what you paint and the [Size Tray](Active-Tray#wiki-Size_Tray) to select the size and shape of your brush strokes.
 
@@ -102,7 +102,7 @@ The Old Man point is particularly useful as you can have him spawn in or near an
 
 This tool looks like a black square with an 'S' in the middle.
 
-The sprite placer tool is used with the panel on the right of the editor to place sprites.
+The sprite placer tool is used with the panel on the right of the editor to place sprites. While most sprites can only be placed one at a time, small, 1x1 sprites such as grasses and platforms can be drawn in strokes, much like when using the pencil or brush tools. And like those tools, you can use the same straight line drawing functions for drawing horizontal (right-click), vertical (left-click + right-click) or point-to-point (Shift + left-click) lines.
 
 ## Morph Tool
 
@@ -110,4 +110,4 @@ The morph tool will change whatever it is used on into the biome that is selecte
 
 The tool will work differently at different heights. Try it out! Note that if you create enough of a biome the music will change to that biome type and monsters of that biome will spawn.
 
-The morph tool uses the [https://github.com/tedit/Terraria-Map-Editor/wiki/Active-Tray#wiki-Size_Tray Size Tray] to select the size and shape of your brush strokes.
+The morph tool uses the [https://github.com/tedit/Terraria-Map-Editor/wiki/Active-Tray#wiki-Size_Tray Size Tray] to select the size and shape of your brush strokes, and also uses the same line-drawing functions as the pencil and brush tools.
