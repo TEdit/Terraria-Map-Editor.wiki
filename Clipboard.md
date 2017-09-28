@@ -16,7 +16,7 @@ This button removes all loaded schematics. Handy!
 
 By clicking the Import Schematic button you can load up schematics you have made permanent copies of. Once you have clicked the button just navigate to where you put the .TEditSch file(s). You can load multiple schematics into the clipboard at the same time if you want.
 
-Schematic packs can be found all over the Terraria Online forums but a popular thread is: [http://www.terrariaonline.com/threads/share-your-schematics.74035/]
+Schematic packs can be found all over the Terraria Online forums but a popular thread is: [[http://www.terrariaonline.com/threads/share-your-schematics.74035/]]
 
 == Schematic Viewing Area ==
 
