@@ -92,7 +92,7 @@ This tool places points on the map by chooses the point from the drop down menu 
 
 The spawn point is where people first load up (if they have not set a bed). This tool is useful if your town is not near the default spawn point, or if you are doing a custom map and want them to start in a particular place. Make sure it is not placed on/near any tiles you wish to keep however, since the game destroys any tiles (but not sprites or walls) that are located at the spawn point when someone enters the game there.
 
-The dungeon point is where the dungeon is located. I am not sure what exactly that does (the terrain determines the enemy type but perhaps for dungeons you also need the dungeon point?). I know it used to mean where the Old Man patrolled but he seemingly has his own point now. Best put this point at the start of the dungeon (if you have one).
+The dungeon point is where the dungeon is located. I am not sure what exactly that does (the terrain determines the enemy type but perhaps for dungeons you also need the dungeon point?). I know it used to mean where the Old Man patrolled but he seemingly has his own point now. Best put this point at the start of the dungeon (if you have one). It may set the spawn of the Cultists that activate the Lunar Events, but I don't know for sure.
 
 The NPC points are the points where those NPCs sleeps at night and tends to patrol during the day. The NPC points will appear in the dropdown menu only as appropriate, i.e., if you have no nurse there isn't much point in having her point in the menu (no pun intended).
 
