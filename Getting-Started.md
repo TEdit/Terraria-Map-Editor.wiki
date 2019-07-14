@@ -1,6 +1,6 @@
 These are the first steps you should take towards beginning your epic map editing journey.
 
-***Warning: Back-up your files before you edit anything!***
+***Warning: Back-up your files before you edit anything!**
 
 Downloading TEdit
 -----------------
