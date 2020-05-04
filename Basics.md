@@ -10,7 +10,7 @@ Tiles are the [blocks](http://terraria.gamepedia.com/Block) that make up the wor
 
 ## Liquids
 
-[Liquids](http://terraria.gamepedia.com/Liquids] partially inhibit movement by slowing down the player when moving through them. Note that lava can destroys many sprites and is dangerous to the player.
+[Liquids](http://terraria.gamepedia.com/Liquids) partially inhibit movement by slowing down the player when moving through them. Note that lava can destroys many sprites and is dangerous to the player.
 
 As mentioned in the intro, in the editor you can place liquids in places they normally would not be and they will stay there. However, once you load up the map in the game they will adhere to gravity and fall down if they can, as well as destroying things if lava (where applicable). If you want them to stay where you placed them in the editor you must also contain them there as you would in game.
 
