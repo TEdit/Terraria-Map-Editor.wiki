@@ -7,7 +7,7 @@ Welcome to the Terraria Map Editor (TEdit 3) wiki!
 ## Downloading TEdit
 
 The latest downloads, content files and schematics can be found here: <http://binaryconstruct.com/games/tedit>
-Please read the [Install Requirements]!
+Please read the [[Install Requirements]]!
 
 ## Contributing
 
