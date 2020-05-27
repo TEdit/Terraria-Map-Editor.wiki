@@ -1,6 +1,6 @@
 # TEdit Wiki
 
-![icon](images/TE4.png)
+![te4-icon](images/te4.png)
 
 Welcome to the Terraria Map Editor (TEdit 3) wiki!
 
