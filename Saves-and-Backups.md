@@ -8,23 +8,21 @@ Terraria's own backup files, worldname.wld.bak, are not modified in any way by T
 
 Here are some steps showing the process.
 
--   Key
-    -   *Italic indicates a non-edited file*
-    -   **Bold indicates an edited file**
-    -   <U>Underline indicates a file re-saved via Terraria</U>
-    
--   Before Editing
-    -   *.wld*, *.bak* (all files should be valid)
--   Open in TEdit
-    -   *.wld*, *.bak* (all files should be valid)
--   Save in TEdit
-    -   **.wld**, *.bak*, *.TEdit* (.bak saved from Terraria and .TEdit should be valid for the rest of the steps unless you save again)
--   Save a second time, or more, in TEdit
-    -   **.wld**, *.bak*, **.TEdit** (.bak saved from Terraria should be valid)
--   Open in Terraria
-    -   **.wld**, *.bak*, **.TEdit** (If you are able open the .wld file it is valid, .bak should be valid either way)
--   Save in Terraria (Terraria will overwrite the .bak with the pre-save .wld file)
-    -   <U>.wld</U>, **.bak**, **.TEdit** (.wld saved from Terraria should be valid, .bak should be valid as well since the pre-save .wld must have been valid)
+* Key
+  * *Italic indicates a non-edited file*
+  * **Bold indicates an edited file**
+* Before Editing
+  * *.wld*, *.bak* (all files should be valid)
+* Open in TEdit
+  * *.wld*, *.bak* (all files should be valid)
+* Save in TEdit
+  * **.wld**, *.bak*, *.TEdit* (.bak saved from Terraria and .TEdit should be valid for the rest of the steps unless* you save again)
+* Save a second time, or more, in TEdit
+  * **.wld**, *.bak*, **.TEdit** (.bak saved from Terraria should be valid)
+* Open in Terraria
+  * **.wld**, *.bak*, **.TEdit** (If you are able open the .wld file it is valid, .bak should be valid either way)
+* Save in Terraria (Terraria will overwrite the .bak with the pre-save .wld file)
+  * **.wld**, **.bak**, **.TEdit** (.wld saved from Terraria should be valid, .bak should be valid as well since* the pre-save .wld must have been valid)
 
 The new .wld file made when **Terraria** saves should be a new valid version of your world (unless Terraria itself screwed up), thus re-starting the saving/backup loop. If you want to restore the world to the very original before you made any edits (in TEdit or Terraria), I recommend making a copy of the file before doing any editting and putting it in a separate directory.
 

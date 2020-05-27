@@ -24,8 +24,7 @@ Sprites take on the roles of objects in the game rather than pieces of the terra
 
 Mechanically they exist on the same layer as tiles and liquids, meaning they can not “share” space with tiles (or indeed, other sprites), but unlike tiles they can share share space with a liquid.
 
-Wire
-----
+## Wire
 
 There are (currently) four differently coloured [wires](http://terraria.gamepedia.com/Wire); red, blue, green, and yellow. Each type of wire is on its own layer and does not interfere with each other (although they can visually obscure each other). They can be placed anywhere without restrictions both in the editor and Terraria and they do not adhere to gravity.
 
@@ -33,13 +32,11 @@ Wires have distance limitations when connecting things (I've heard varying limit
 
 When connecting wires to tiles/sprites make sure they share at least one space together or they wont be counted as connecting.
 
-Actuators
----------
+## Actuators
 
 [Actuators](http://terraria.gamepedia.com/Actuator) can be used to toggle the state of a tile (but not sprites). This makes the tile they are placed on non-solid when toggled (using wire and a switch of some form). They exist on a separate layer to anything else and can be placed with no restrictions, just like wires.
 
-Points
-------
+## Points
 
 Points are a little different than the rest. You wont see points in Terraria because they are invisible. Nevertheless, points are just as important and they can be used to shape your world in different ways.
 

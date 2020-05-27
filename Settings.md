@@ -14,7 +14,6 @@ It is highly recommended you exit the Terraria game, not just the player/world, 
 
 ## Shortcut Keys
 
-
 The default keys for shortcuts are defined in the lines between `<ShortCutKeys>...</ShortCutKeys>`. For example:
 
 `<Shortcut Key="`**A**`" Tool="Arrow" />`
@@ -23,7 +22,7 @@ By changing the "A" in the example above, you can change the shortcut key for th
 
 ## Tools
 
-The default settings for different Tools are defined in the lines between <Tools>...</Tools>
+The default settings for different Tools are defined in the lines between `...`
 
 ### Paint Mode
 
@@ -32,6 +31,7 @@ The default settings for different Tools are defined in the lines between <Tools
 Valid Paint Modes are **Tile**, **Wall**, **TileAndWall**, **Wire** and **Liquid**.
 
 ### Tiles, Walls, Masks
+
 `<Tool Name="Tile" Tile="`**0**`" Mask="`**0**`" Mode="Off" />`  
 `<Tool Name="Wall" Wall="`**0**`" Mask="`**0**`" Mode="Off" />`  
 You can change the default Tiles, Walls and Masks by changing the bolded values above. You can get those values by looking at the dropdowns within the tool.

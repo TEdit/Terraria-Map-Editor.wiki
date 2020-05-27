@@ -6,5 +6,5 @@ Ambiguous prefixes are differentiated as (A)ccessory, (C)ommon weapon or (R)ange
 
 **Save** saves any changes you've made to the contents of the chest, but it does *not* save the world! **Cancel** discards any changes you've made.
 
-  [storage containers]: http://wiki.terrariaonline.com/Storage_items
-  [prefix]: http://wiki.terrariaonline.com/Prefix
+* [storage containers](https://terraria.gamepedia.com/Storage_items)
+* [prefix](https://terraria.gamepedia.com/Modifiers)

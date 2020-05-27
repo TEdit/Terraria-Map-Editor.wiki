@@ -68,17 +68,17 @@ The brush tool uses the [Paint Mode Tray](Active-Tray#wiki-Paint_Mode_Tray) to s
 
 The fill tool looks like tipped bucket with paint coming out.
 
-![](images/TEdit_Fill_Tool.png)
+![TEdit_Fill_Tool](images/TEdit_Fill_Tool.png)
 
 The fill tool replaces tiles/walls/liquids/emptyspace with other tiles/walls/liquids. Currently, you can do a contiguous fill. This means that all tiles/walls/liquids/whatever of the type you have clicked on will be replaced as long as there is a connection to the original.
 
-![](images/TEdit_Fill_Contiguous_Before.png)
+![TEdit_Fill_Contiguous_Before](images/TEdit_Fill_Contiguous_Before.png)
 
-![](images/TEdit_Fill_Contiguous_After.png)
+![TEdit_Fill_Contiguous_After](images/TEdit_Fill_Contiguous_After.png)
 
 You can also use the selection tool to contain a fill action.
 
-![](images/TEdit_Fill_Selection.png)
+![TEdit_Fill_Selection](images/TEdit_Fill_Selection.png)
 
 The fill tool use the [Paint Mode Tray](Active-Tray#wiki-Paint_Mode_Tray) to select what to paint.
 
@@ -88,7 +88,7 @@ This tool looks like a world.
 
 This tool places points on the map by chooses the point from the drop down menu and left-clicking on the map where you want it. The points that the tool places look like this on the map:
 
-![](images/TEdit_Spawn_Point_Drawing.png)
+![TEdit_Spawn_Point_Drawing](images/TEdit_Spawn_Point_Drawing.png)
 
 The spawn point is where people first load up (if they have not set a bed). This tool is useful if your town is not near the default spawn point, or if you are doing a custom map and want them to start in a particular place. Make sure it is not placed on/near any tiles you wish to keep however, since the game destroys any tiles (but not sprites or walls) that are located at the spawn point when someone enters the game there.
 
@@ -110,4 +110,4 @@ The morph tool will change whatever it is used on into the biome that is selecte
 
 The tool will work differently at different heights. Try it out! Note that if you create enough of a biome the music will change to that biome type and monsters of that biome will spawn.
 
-The morph tool uses the [https://github.com/tedit/Terraria-Map-Editor/wiki/Active-Tray#wiki-Size_Tray Size Tray] to select the size and shape of your brush strokes, and also uses the same line-drawing functions as the pencil and brush tools.
+The morph tool uses the [[/Active-Tray#wiki-Size_Tray Size Tray]] to select the size and shape of your brush strokes, and also uses the same line-drawing functions as the pencil and brush tools.

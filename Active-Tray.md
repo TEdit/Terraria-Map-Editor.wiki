@@ -39,4 +39,3 @@ The dropdown menu at the bottom is the shape. Currently you can choose between r
 The point tool uses just a simple dropdown menu. There isn't much to say about this other than that the dropdown menu for the point tool will show only what makes sense at that time - i.e., No nurse? No option to move the nurse. See the [World Properties](World Properties) page for adding NPCs.
 
 The morph tool does use the Size tray but it does not use the Paint Mode tray. Instead it has a dropdown menu to choose from what you want to paint.
-

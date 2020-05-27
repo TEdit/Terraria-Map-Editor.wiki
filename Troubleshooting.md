@@ -12,19 +12,17 @@ Logs are located in **"My Documents"\My Games\Terraria\TEditLog.txt**
 * If you have a blank window, try re-installing Terraria through Steam.
 
 ### Program does not open
+
 Try the general troubleshooting first. If no luck, try these:
 
-- Open task manager (<kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>ESC</kbd>), switch to the processes tab, sort by name and watch for TEditXna.exe to verify the process starts.
-- Check your program files for the TEdit folder and attempt to launch the exe directly from there.
-  - `C:\Program Files (x86)\TEdit 3\TEditXna.exe`
-  - `C:\Program Files\TEdit 3\TEditXna.exe`
+* Open task manager (<kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>ESC</kbd>), switch to the processes tab, sort by name and watch for TEditXna.exe to verify the process starts.
+* Check your program files for the TEdit folder and attempt to launch the exe directly from there.
+  * `C:\Program Files (x86)\TEdit 3\TEditXna.exe`
+  * `C:\Program Files\TEdit 3\TEditXna.exe`
 
-## What now?
+## What now
 
 If it still doesn't work, create a ticket with the contents/link of your error log [here](http://github.com/BinaryConstruct/Terraria-Map-Editor/issues).
-
-- http://gist.github.com/
-- http://pastebin.com/
 
 Include in your ticket any further information you can give that leads up to the problem as this may help narrow down the issue.
 

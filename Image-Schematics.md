@@ -1,10 +1,10 @@
 ## Warning
+
 These schematics do not contain all data for a tile. Only use them if there is no other option or you want an image to display.
 
 File Format: 24 bit PNG Image
 
-Examples
---------
+## Examples
 
 False Color
 
@@ -18,22 +18,22 @@ False color png uses color channels to store tile data, so you can add liquid, w
 
 Channel Data:
 
--   Red: Tile ID (0 = dirt, etc) - accepts 0-149
--   Green: Wall ID - accepts 0-32
--   Blue: Liquid Level - accepts 0-255
--   Alpha: Flags
+* Red: Tile ID (0 = dirt, etc) - accepts 0-149
+* Green: Wall ID - accepts 0-32
+* Blue: Liquid Level - accepts 0-255
+* Alpha: Flags
 
-Alpha Channel
--------------
+## Alpha Channel
 
 Alpha channel is used to store tile flags, e.g. is active (there is a brick here), is lava, and has wire. The bitmask for the alpha byte is as follows:
 
--   0x80 (10000000) = Always on, so you can see stuff
--   0x40 (01000000) = IsActive (tile has a brick)
--   0x20 (00100000) = IsLava
--   0x10 (00010000) = Has Wire
+* `0x80 (10000000)` = Always on, so you can see stuff
+* `0x40 (01000000)` = IsActive (tile has a brick)
+* `0x20 (00100000)` = IsLava
+* `0x10 (00010000)` = Has Wire
 
 ### Alpha Values
+
 | IsActive | IsLava | HasWire | Binary   | Decimal | Notes                                                                               |
 |----------|--------|---------|----------|---------|-------------------------------------------------------------------------------------|
 |          |        |         | 10000000 | 128     | Default                                                                             |

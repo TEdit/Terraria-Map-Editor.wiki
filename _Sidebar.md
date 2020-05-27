@@ -1,24 +1,26 @@
 ## Using TEdit 
-* [[Home]]
-* [Terraria Basics](Basics)
-* [[Getting Started]]
-* [[Toolbar]]
-* [[Active Tray]]
-* [[Menu and Info Bars]]
-* [[Shortcuts and Keybindings]]
-* Panels
-    * [[World Properties]]
-    * [[Chest Editor]]
-    * [[Clipboard]]
-* [[Tips]]
 
+* [Home](home)
+* [Basics](Basics)
+* [Getting Started](Getting-Started)
+* [Toolbar](Toolbar)
+* [Active Tray](Active-Tray)
+* [Menu and Info Bars](Menu-and-Info-Bars)
+* [Shortcuts and Keybindings](Shortcuts-and-Keybindings)
+* Panels
+  * [World Properties](World-Properties)
+  * [Chest Editor](Chest-Editor)
+  * [Clipboard](Clipboard)
+* [Tips](Tips)
 
 ## Troubleshooting
-* [[Install Requirements]]
-* [[Troubleshooting]]
-* [[Known Limitations]]
+
+* [Install Requirements](Install-Requirements)
+* [Troubleshooting](Troubleshooting)
+* [Known Limitations](Known-Limitations)
 
 ## Advanced Topics
-* [[Settings]]
-* [[Saves and Backups]]
-* [[Image Schematics]]
+
+* [Settings](Settings)
+* [Saves and Backups](Saves-and-Backups)
+* [Image Schematics](Image-Schematics)

@@ -1,18 +1,18 @@
-[[http://tedit.github.com/Terraria-Map-Editor/images/wiki/TEdit_Clipboard_Empty.png]]
+![empty clipboard](/images/TEdit_Clipboard_Empty.png)
 
 Note: If you do not see the clipboard (located on the right-hand side of the editor) you may have to click the utilities button (also located on the right) to make it 'pop out'.
 
-[[http://tedit.github.com/Terraria-Map-Editor/images/wiki/TEdit_Utilities_Button.png]]
+![empty clipboard](/images/TEdit_Utilities_Button.png)
 
 == Empty Clipboard ==
 
-[[http://tedit.github.com/Terraria-Map-Editor/images/wiki/TEdit_Empty_Clipboard.png]]
+![empty clipboard](/images/TEdit_Empty_Clipboard.png)
 
 This button removes all loaded schematics. Handy!
 
 == Import Schematic ==
 
-[[http://tedit.github.com/Terraria-Map-Editor/images/wiki/TEdit_Import_Schematic.png]]
+![empty clipboard](/images/TEdit_Import_Schematic.png)
 
 By clicking the Import Schematic button you can load up schematics you have made permanent copies of. Once you have clicked the button just navigate to where you put the .TEditSch file(s). You can load multiple schematics into the clipboard at the same time if you want.
 
@@ -20,20 +20,20 @@ Schematic packs can be found all over the Terraria Online forums but a popular t
 
 == Schematic Viewing Area ==
 
-[[http://tedit.github.com/Terraria-Map-Editor/images/wiki/TEdit_Clipboard_Loaded.png]]
+![empty clipboard](/images/TEdit_Clipboard_Loaded.png)
 
 Schematics are stored here temporarily when you press Ctrl+C while using the selection tool. 
 
 You can export the schematics to make permanent saves of them (and share them with others) by clicking on the Export button located underneath the schematic portrait.
 
-[[http://tedit.github.com/Terraria-Map-Editor/images/wiki/TEdit_Schematic_Export.png]]
+![empty clipboard](/images/TEdit_Schematic_Export.png)
 
 You can paste the schematic by clicking the Paste button underneath the schematic, or using Ctrl+V to paste the last schematic in the copy history.
 
-[[http://tedit.github.com/Terraria-Map-Editor/images/wiki/TEdit_Schematic_Paste.png]]
+![empty clipboard](/images/TEdit_Schematic_Paste.png)
 
 If you want to paste multiple copies of the same schematic you can use Ctrl+V to do this rapidly. If using Ctrl+V brings up the wrong schematic try clicking the paste button for the right schematic; the one you want paste. This will place it as the last item in the copy history making Ctrl+V paste that instead.
 
 You can also remove individual schematics from the clipboard by clicking the remove button.
 
-[[http://tedit.github.com/Terraria-Map-Editor/images/wiki/TEdit_Schematic_Remove.png]]
+![empty clipboard](/images/TEdit_Schematic_Paste.png)

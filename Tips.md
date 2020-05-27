@@ -1,4 +1,5 @@
 ## Replacing All Tiles Of One Type
+
 You can use masks to easily replace all tiles of one type in your world.
 
 * Use the [brush tool](Toolbar#wiki-Brush_Tool)
