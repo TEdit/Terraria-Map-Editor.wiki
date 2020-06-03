@@ -106,6 +106,11 @@ The sprite placer tool is used with the panel on the right of the editor to plac
 
 ![sprite-tool](images/sprite%20tool.png)
 
+## Sprite Tool (New)
+
+Use the drop down to select a tile type, then the grid to select a style. All styles should be available. 
+![sprite-tool](images/sprite-tool.png)
+
 ## Morph Tool
 
 The morph tool will change whatever it is used on into the biome that is selected in the dropdown menu. It will only paint over existing tiles/walls and not empty spaces. It will only change certain types of types of tiles/walls, leaving things like ore untouched. Edge tiles will be converted into grass if applicable.
