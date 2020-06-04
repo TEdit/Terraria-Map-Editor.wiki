@@ -1,3 +1,14 @@
+## Load a Backup
+Do you have a broken world file? Try your backup first.
+Terraria and TEdit both make backups of world files, Try locating your .wld, .bak and .TEdit files the following locations:
+
+* `%USERPROFILE%\Documents\My Games\Terraria\Worlds`
+* [Steam Cloud Support](https://support.steampowered.com/kb_article.php?ref=6736-QEIG-8941)
+  * **Windows**: `C:\Program Files (x86)\Steam\userdata\<userID>\105600\remote\worlds`
+  * **Mac**: `~/Library/Application Support/Steam/userdata/<userID>/105600/remote/worlds`
+  * **Linux**: `~/.local/share/Steam/userdata/<userID>/105600/remote/worlds`
+
+## TEdit Recovery Process
 TEdit has the capability to load partial or corrupted world files due to bad saves, crashes or power outages. You can use this feature to recover parts of your world if you have a bad file that will not load in Terraria. 
 
 Note: .bak files are nearly always better to use as a recovery, but in the case you don't have the .bak or otherwise need to recover a file you may use this method.
