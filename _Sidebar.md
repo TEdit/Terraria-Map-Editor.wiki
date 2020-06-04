@@ -18,6 +18,7 @@
 * [Install Requirements](Install-Requirements)
 * [Troubleshooting](Troubleshooting)
 * [Known Limitations](Known-Limitations)
+* [[Corrupted World Recovery]]
 
 ## Advanced Topics
 
