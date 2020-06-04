@@ -7,3 +7,5 @@ Note: .bak files are nearly always better to use as a recovery, but in the case 
 1. TEdit will load what data is available and render the map. This may result in some portions of the map not being rendered if they are missing from the file. Here is an example where the file was cut off mid save, and only some of the tile data was in the file.  
 ![partial world](images/recovery-render.png)
 1. Note: file data has tiles before chests, so if your file is cut off mid-tile stream bestiary, signs, chests, mannequin, items frames, etc will be empty. 
+1. Once you locate the data you wish to recovery, use the clipboard to copy/paste your build to a new world. You can use Terraria to regenerate the terrian by copying the seed from TEdit.  
+![](images/recovery-seed.png)
