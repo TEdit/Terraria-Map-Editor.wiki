@@ -1,3 +1,10 @@
+## Mouse Buttons
+* Left mouse - free drawing
+* Right mouse - horizontal line
+* Left + Right mouse - vertical line drawing
+* Middle mouse - pan map
+* Mouse wheel - zoom in/out on hovered tile
+
 ## General shortcuts
 
 * Ctrl+A - Select All  
