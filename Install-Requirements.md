@@ -3,8 +3,7 @@
 * Latest DotNet Framework https://www.microsoft.com/net
 * DirectX 11: https://support.microsoft.com/en-us/kb/179113
 * Update your Graphics Driver to latests release (not beta) version
-
-Windows XP is **not** officially supported. http://windows.microsoft.com/en-us/eos
+* Only Windows 10 has been tested, previous versions (XP, 7, 8) are NOT guaranteed to work and support will be limited.
 
 ## For Sprite Viewing
 
