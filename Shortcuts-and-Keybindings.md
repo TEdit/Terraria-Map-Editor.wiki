@@ -17,10 +17,8 @@
 * Ctrl+S - Save  
 * Ctrl+O - Open  
 * Esc - Clear current paste buffer or clear selection  
-* Up Arrow - Pans Up  
-* Down Arrow - Pans Down  
-* Left Arrow - Pans Left  
-* Right Arrow - Pans Right  
+* Arrow Keys - Pan Map
+* Shift + Arrow Key - Pan Map Fast
 * Ctrl+= - Zoom In  
 * Ctrl+- - Zoom Out  
 
