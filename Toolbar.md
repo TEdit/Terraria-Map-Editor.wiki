@@ -46,7 +46,13 @@ The pencil tool paints only one tile at a time. This makes it exceptionally usef
 
 ![](images/TEdit_Pencil_Drawing.png)
 
-If you hold down left-click you will have free drawing - i.e. you can draw in any way you like. If you hold down right-click you can draw a straight horizontal line, perfect for bridges, tunnels, buildings, etc. If you hold down left ''and'' right-click at the same time you can draw vertical straight lines. You can also draw a line from one point to another by clicking your starting point, holding Shift and clicking on your end point.
+* **Left Mouse Button**: you will have free drawing - i.e. you can draw in any way you like.
+* **Hold Right Mouse Button**: you can draw a straight horizontal line, perfect for bridges, tunnels, buildings, etc.
+* **Hold Left AND Right Mouse Button**: at the same time you can draw vertical straight lines. 
+
+### Line Drawing
+* Click start position, hold shift, click end position
+You can also draw a line from one point to another by clicking your starting point, holding Shift and clicking on your end point.
 
 The pencil tool uses the [Paint Mode Tray](Active-Tray#wiki-Paint_Mode_Tray) to select what you paint.
 
