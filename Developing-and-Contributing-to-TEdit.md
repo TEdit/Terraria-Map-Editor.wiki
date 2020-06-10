@@ -1,6 +1,6 @@
 To modify TEdit source you will need three things:
 
-* C# IDE such as Visual Studio or limited debugging with VSCode. 
+* C# IDE such as Visual Studio or limited debugging with VSCode. [Download Visual Studio Free](https://visualstudio.microsoft.com/vs/community/)
 * [Dotnet Core SDK](https://dotnet.microsoft.com/download)
 * [.Net Framework Developer Pack](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net48-developer-pack-offline-installer)  
 ![dotnet downloads](images/dev/dotnet-download.png)
