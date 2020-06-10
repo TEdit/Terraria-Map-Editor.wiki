@@ -13,6 +13,9 @@
   * [Clipboard](Clipboard)
 * [Tips](Tips)
 
+## Contributing
+* [[Developing and Contributing to TEdit]]
+
 ## Troubleshooting
 
 * [Install Requirements](Install-Requirements)
