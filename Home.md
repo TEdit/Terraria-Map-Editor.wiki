@@ -11,7 +11,7 @@ Please read the [[Install Requirements]]!
 
 ## Contributing
 
-Fork the master branch and create a pull request. Be sure to request merging into the “Master” branch. Read this for more info: <http://help.github.com/pull-requests/>.
+Fork the master branch and create a pull request. Be sure to request merging into the `master` branch. Read this for more info: [[Developing and Contributing to TEdit]]. 
 
 ## Issues
 
