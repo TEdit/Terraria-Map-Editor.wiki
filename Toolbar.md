@@ -117,6 +117,7 @@ Use the drop down to select a tile type, then the grid to select a style. All st
 3. Select the tile type.
 4. Select the tile style.
 5. place the tile in the map.
+
 ![sprite-tool](images/sprite-tool2.png)
 
 ## Morph Tool
