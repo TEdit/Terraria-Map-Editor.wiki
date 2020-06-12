@@ -110,10 +110,6 @@ This tool looks like a black square with an 'S' in the middle.
 
 The sprite placer tool is used with the panel on the right of the editor to place sprites. While most sprites can only be placed one at a time, small, 1x1 sprites such as grasses and platforms can be drawn in strokes, much like when using the pencil or brush tools. And like those tools, you can use the same straight line drawing functions for drawing horizontal (right-click), vertical (left-click + right-click) or point-to-point (Shift + left-click) lines.
 
-![sprite-tool](images/sprite%20tool.png)
-
-## Sprite Tool
-
 Use the drop down to select a tile type, then the grid to select a style. All styles should be available. 
 
 1. Select the sprite tool.
