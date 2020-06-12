@@ -112,10 +112,16 @@ The sprite placer tool is used with the panel on the right of the editor to plac
 
 ![sprite-tool](images/sprite%20tool.png)
 
-## Sprite Tool (New)
+## Sprite Tool
 
 Use the drop down to select a tile type, then the grid to select a style. All styles should be available. 
-![sprite-tool](images/sprite-tool.png)
+
+1. Select the sprite tool.
+2. Type a filter in the sprite tab.
+3. Select the tile type.
+4. Select the tile style.
+5. place the tile in the map.
+![sprite-tool](images/sprite-tool2.png)
 
 ## Morph Tool
 
