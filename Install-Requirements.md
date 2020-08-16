@@ -1,3 +1,5 @@
+Unzip the download to a folder **with write access**, such as `c:\games\TEdit`.
+
 ## REQUIRED - You MUST do these, if you are having issues please uninstall/reinstall the following.
 
 * Latest DotNet Framework https://www.microsoft.com/net
