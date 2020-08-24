@@ -37,3 +37,8 @@ Follow the instructions here for how to submit your changes back to your fork of
 ## Submit a Pull Request
 
 Finally, submit a pull request back to the master TEdit repo: [Submit a Pull Request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork)
+
+## Localization and Languages
+
+Please see this PR for an example of the edits needed to add your own language: 
+https://github.com/TEdit/Terraria-Map-Editor/pull/1391
