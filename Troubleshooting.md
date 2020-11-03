@@ -11,6 +11,7 @@ Logs are located in **"My Documents"\My Games\Terraria\TEditLog.txt**
 * Make sure you have the latest version.
 * If you have a blank window, try re-installing Terraria through Steam.
 
+### Application Launch or Map Loading Issue
 1. Delete the cache folder %appdata%\tedit
 1. Delete the settings folder %localappdata%\tedit
 1. Delete the folder you have unzipped TEdit into and download a fresh copy.
