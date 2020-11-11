@@ -1,7 +1,7 @@
 The Tips page can be used to share any general tips with others on how to use the editor in particular ways.
 
 
-### Application Launch or Map Loading Issue
+# Application Launch or Map Loading Issue
 1. Delete the cache folder `%appdata%\tedit`
 1. Delete the settings folder `%localappdata%\tedit`
 1. Delete the folder you have unzipped TEdit into and download a fresh copy from [releases](https://github.com/TEdit/Terraria-Map-Editor/releases).
