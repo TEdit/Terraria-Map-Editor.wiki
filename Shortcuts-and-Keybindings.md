@@ -35,6 +35,6 @@
 * Z - Toggle Eraser (Toggles erase mode for bucket, pencil and brush)
 * X - Swap (Swaps Tiles/Walls & Masks, Liquids based on current Paint Mode; also Shift-X when in Tile & Wall mode)
 * Q - Toggle Tiles when using Picker, Pencil, Brush, and Fill.
-* E - Toggle Walls when using Picker, Pencil, Brush, and Fill.
+* W - Toggle Walls when using Picker, Pencil, Brush, and Fill.
 
 These keybindings may be changed by editing your [settings.xml](Settings) file.
