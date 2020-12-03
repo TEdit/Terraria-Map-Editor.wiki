@@ -1,4 +1,4 @@
-# TEdit Wiki
+## TEdit Wiki
 
 ![te4-icon](images/te4.png)
 
