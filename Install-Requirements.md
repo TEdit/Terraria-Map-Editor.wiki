@@ -1,4 +1,4 @@
-* Unzip the download to a folder **with write access**, such as `c:\games\TEdit`.
+* Unzip the download to an _empty_ folder **with write access**, such as `c:\games\TEdit`.
 * NOTE: you may need to delete OLD versions of files from this folder first.
 
 ## REQUIRED - You MUST do these, if you are having issues please uninstall/reinstall the following.
