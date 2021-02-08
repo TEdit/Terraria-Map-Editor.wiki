@@ -9,7 +9,7 @@ Welcome to the Terraria Map Editor (TEdit 3) wiki!
 The latest downloads, content files and schematics can be found here: <http://binaryconstruct.com/games/tedit>
 Please read the [[Install Requirements]]!
 
-## Linux? Mac?
+## Linux? Mac? Don't want to download files?
 
 Try out this web-based editor by [@cokolele](https://github.com/cokolele): [https://terraria-map-editor.com/](https://terraria-map-editor.com/)
 
