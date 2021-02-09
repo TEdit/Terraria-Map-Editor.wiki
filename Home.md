@@ -2,7 +2,7 @@
 
 ![te4-icon](images/te4.png)
 
-Welcome to the Terraria Map Editor (TEdit 3) wiki!
+Welcome to the Terraria Map Editor (TEdit 4) wiki!
 
 ## Downloading TEdit
 
